@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+      # Для git pull через SSH — раскомментировать:
+      # - ~/.ssh:/root/.ssh:ro
+    environment:
+      # Нужно для Windows (Docker Desktop) — polling вместо inotify
+      - CHOKIDAR_USEPOLLING=true
+      - CHOKIDAR_INTERVAL=300
+      - GIT_TERMINAL_PROMPT=0
+    restart: unless-stopped
