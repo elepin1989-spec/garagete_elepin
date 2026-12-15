@@ -145,6 +145,13 @@ function initLanguageToggle() {
   const switches = [...document.querySelectorAll(".gt-switch a, a.lang-toggle")];
   const languageOf = link => link.hreflang || link.textContent.trim().toLowerCase();
 
+  const heading = document.querySelector(".gt-hero h1[data-ru][data-ro]");
+  function showHeading(language) {
+    if (!heading) return;
+    heading.textContent = heading.dataset[language];
+    heading.lang = language;
+  }
+
   function updateLinks() {
     for (const link of switches) {
       const url = new URL(link.href);
@@ -155,6 +162,7 @@ function initLanguageToggle() {
   }
 
   function followPreference() {
+    showHeading(current);
     let preferred;
     try {
       preferred = localStorage.getItem(key);
@@ -165,6 +173,7 @@ function initLanguageToggle() {
     const link = switches.find(item => languageOf(item) === preferred);
     if (!link) return;
     updateLinks();
+    showHeading(preferred);
     location.replace(link.href);
   }
 
@@ -173,6 +182,9 @@ function initLanguageToggle() {
       updateLinks();
       const language = languageOf(link);
       if (event.defaultPrevented || !["ru", "ro"].includes(language)) return;
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+        showHeading(language);
+      }
       try {
         localStorage.setItem(key, language);
       } catch {
