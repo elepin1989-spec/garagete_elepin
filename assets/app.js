@@ -46,29 +46,6 @@ function setContacts() {
   }
 }
 
-function updateLanguage(lang) {
-  currentLang = lang;
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-ru][data-ro]").forEach((el) => {
-    const value = el.dataset[lang];
-    if (value) el.textContent = value;
-  });
-  document.querySelectorAll("[data-placeholder-ru][data-placeholder-ro]").forEach((el) => {
-    const value = el.dataset[`placeholder${lang.charAt(0).toUpperCase() + lang.slice(1)}`];
-    if (value) el.placeholder = value;
-  });
-  document.querySelectorAll("select option[data-ru][data-ro]").forEach((option) => {
-    option.textContent = option.dataset[lang];
-  });
-  const toggle = document.querySelector(".lang-toggle");
-  if (toggle) {
-    toggle.dataset.lang = lang;
-    toggle.textContent = lang === "ru" ? "RO" : "RU";
-  }
-  setContacts();
-  calculateRoi();
-}
-
 function calculateRoi() {
   const carsPerDay = Number(document.getElementById("carsPerDay")?.value || 0);
   const avgTicket = Number(document.getElementById("avgTicket")?.value || 0);
@@ -86,7 +63,7 @@ function calculateRoi() {
   const monthlyEl = document.getElementById("monthlyRevenue");
   const paybackEl = document.getElementById("payback");
   if (monthlyEl) monthlyEl.textContent = valid ? formatMdl(monthlyRevenue) : "—";
-  if (paybackEl) paybackEl.textContent = payback === null ? "—" : `${i18n[currentLang].roiApprox} ${payback.toFixed(1)} ${i18n[currentLang].roiPaybackMonths}`;
+  if (paybackEl) paybackEl.textContent = payback === null ? "—" : `${i18n[currentLang].roiApprox} ${payback.toLocaleString(currentLang === "ro" ? "ro-MD" : "ru-MD", {minimumFractionDigits: 1, maximumFractionDigits: 1})} ${i18n[currentLang].roiPaybackMonths}`;
 }
 
 function initTabs() {
@@ -114,7 +91,12 @@ function initLeadForm() {
     const need = data.get("need") || "";
     const message = data.get("message") || i18n[currentLang].formFallbackMessage;
 
-    const text = `${i18n[currentLang].whatsappLeadTitle}\n\nИмя / Nume: ${name}\nТелефон / Telefon: ${phone}\nГород / Oraș: ${city}\nИнтерес / Interes: ${need}\nКомментарий / Comentariu: ${message}`;
+    const labels = currentLang === "ro"
+      ? ["Nume", "Telefon", "Oraș", "Interes", "Comentariu"]
+      : ["Имя", "Телефон", "Город", "Интерес", "Комментарий"];
+    const fields = [name, phone, city, need, message];
+    const lines = fields.map((value, index) => `${labels[index]}: ${value}`);
+    const text = [i18n[currentLang].whatsappLeadTitle, "", ...lines].join("\n");
     const status = document.getElementById("leadStatus");
     if (!/^373\d{8}$/.test(SITE_CONFIG.whatsappNumber)) {
       if (status) status.textContent = currentLang === "ro" ? "Contactul WhatsApp nu este încă configurat. Cererea nu a fost trimisă." : "WhatsApp ещё не настроен. Заявка не отправлена.";
@@ -158,16 +140,164 @@ function initReveal() {
 }
 
 function initLanguageToggle() {
-  const toggle = document.querySelector(".lang-toggle");
-  if (!toggle || toggle.tagName === "A") return;
-  toggle.addEventListener("click", () => {
-    updateLanguage(currentLang === "ru" ? "ro" : "ru");
-    try { localStorage.setItem("garagetech-language", currentLang); } catch {}
+  const key = "garagetech-language";
+  const current = document.documentElement.lang;
+  const switches = [...document.querySelectorAll(".gt-switch a, a.lang-toggle")];
+  const languageOf = link => link.hreflang || link.textContent.trim().toLowerCase();
+
+  function updateLinks() {
+    for (const link of switches) {
+      const url = new URL(link.href);
+      url.search = location.search;
+      url.hash = location.hash;
+      link.href = url.href;
+    }
+  }
+
+  function followPreference() {
+    let preferred;
+    try {
+      preferred = localStorage.getItem(key);
+    } catch {
+      return;
+    }
+    if (preferred === current || !["ru", "ro"].includes(preferred)) return;
+    const link = switches.find(item => languageOf(item) === preferred);
+    if (!link) return;
+    updateLinks();
+    location.replace(link.href);
+  }
+
+  for (const link of switches) {
+    link.addEventListener("click", event => {
+      updateLinks();
+      const language = languageOf(link);
+      if (event.defaultPrevented || !["ru", "ro"].includes(language)) return;
+      try {
+        localStorage.setItem(key, language);
+      } catch {
+        return; // The ordinary link still works with storage disabled.
+      }
+      if (language === current) event.preventDefault();
+    });
+  }
+  window.addEventListener("hashchange", updateLinks);
+  window.addEventListener("pageshow", followPreference);
+  window.addEventListener("storage", event => {
+    if (event.key === key) followPreference();
   });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) followPreference();
+  });
+  updateLinks();
+  followPreference();
+}
+
+function localizeCatalog(translations) {
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const source = node.data.trim();
+    if (!Object.hasOwn(translations, source)) continue;
+    if (node.parentElement.closest("script, style, textarea, [contenteditable]")) continue;
+    node.data = node.data.replace(source, translations[source]);
+    if (node.parentElement.lang === "ru") node.parentElement.lang = "ro";
+  }
+  for (const attribute of ["aria-label", "placeholder", "alt", "title"]) {
+    for (const element of document.querySelectorAll(`[${attribute}]`)) {
+      const source = element.getAttribute(attribute);
+      if (Object.hasOwn(translations, source)) {
+        element.setAttribute(attribute, translations[source]);
+      }
+    }
+  }
+  document.querySelectorAll(".hunter-brochure-intro, .hunter-brochure-gallery").forEach(section => {
+    section.lang = "ro";
+  });
+}
+
+function rememberPanel() {
+  const buttons = [...document.querySelectorAll(".tab-button")];
+  if (!buttons.length) return;
+  const key = "garagetech-panel";
   try {
-    if (localStorage.getItem("garagetech-language") === "ro") updateLanguage("ro");
+    const selected = sessionStorage.getItem(key);
+    buttons.find(button => button.dataset.target === selected)?.click();
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        try { sessionStorage.setItem(key, button.dataset.target); } catch {}
+      });
+    }
   } catch {}
 }
+
+async function translateTechnicalDetails() {
+  const main = document.querySelector(".maha-detail-main, .hunter-product-main");
+  if (!main || currentLang !== "ro") return;
+  const russian = /[а-яё]/i;
+  const entries = new Map();
+  function register(source, apply) {
+    if (!source || !russian.test(source)) return;
+    if (!entries.has(source)) entries.set(source, []);
+    entries.get(source).push(apply);
+  }
+
+  const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (node.parentElement.closest("script, style, textarea, input, [contenteditable]")) continue;
+    register(node.data.trim(), value => { node.data = value; });
+  }
+  for (const image of main.querySelectorAll("img[alt]")) {
+    register(image.alt, value => { image.alt = value; });
+  }
+  if (!entries.size) return;
+  const notice = document.createElement("p");
+  notice.className = "gt-language-note";
+  notice.setAttribute("role", "status");
+  main.querySelector("#brochure, .maha-detail-main > section:nth-of-type(2)")?.before(notice);
+  if (!notice.isConnected) main.append(notice);
+  const fallback = "Unele detalii tehnice sunt disponibile în limba rusă.";
+  notice.textContent = fallback;
+  if (!window.Translator) return;
+  const options = { sourceLanguage: "ru", targetLanguage: "ro" };
+  async function translate() {
+    let translator;
+    try {
+      notice.textContent = "Se traduc detaliile tehnice…";
+      translator = await Translator.create(options);
+      for (const [source, applyAll] of entries) {
+        const value = await translator.translate(source);
+        if (!value.trim() || russian.test(value)) continue;
+        for (const apply of applyAll) apply(value);
+        entries.delete(source);
+      }
+      if (entries.size) notice.textContent = fallback;
+      else notice.remove();
+    } catch {
+      notice.textContent = fallback;
+    } finally {
+      translator?.destroy();
+    }
+  }
+  try {
+    const status = await Translator.availability(options);
+    if (status === "available") await translate();
+    else if (status === "downloadable" || status === "downloading") {
+      const button = document.createElement("button");
+      button.className = "btn btn-primary";
+      button.textContent = "Descarcă pachetul de limbă și tradu detaliile";
+      button.addEventListener("click", translate, { once: true });
+      notice.replaceChildren(button);
+    }
+  } catch {
+    notice.textContent = fallback;
+  }
+}
+
+// The shared script follows the navigation markup on every page.
+const appScriptUrl = document.currentScript.src;
+initLanguageToggle();
 
 document.addEventListener("DOMContentLoaded", () => {
   currentLang = document.documentElement.lang === "ro" ? "ro" : "ru";
@@ -176,7 +306,17 @@ document.addEventListener("DOMContentLoaded", () => {
   initTabs();
   initLeadForm();
   initReveal();
-  initLanguageToggle();
+  rememberPanel();
+  if (currentLang === "ro") {
+    const catalog = document.createElement("script");
+    catalog.src = new URL("catalog-ro.js", appScriptUrl).href;
+    catalog.onload = () => {
+      document.querySelector(".gt-language-note")?.remove();
+      localizeCatalog(romanianCatalog);
+      translateTechnicalDetails();
+    };
+    document.head.append(catalog);
+  }
   const params = new URLSearchParams(window.location.search);
   const requestedModel = params.get("model");
   const allowedBrands = ["Hunter", "MAHA"];
@@ -195,4 +335,3 @@ document.addEventListener("DOMContentLoaded", () => {
   calculateRoi();
 });
 
-document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll("a.lang-toggle").forEach(a=>{const u=new URL(a.href,location.href);u.search=location.search;u.hash=location.hash;a.href=u.href;});});
