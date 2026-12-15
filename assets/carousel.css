@@ -1,0 +1,53 @@
+.gt-carousel {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  min-height: 28vw;
+  background: #202224;
+  color: white;
+}
+.gt-carousel [hidden] { display: none }
+.gt-slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 18px;
+  color: white;
+  text-decoration: none;
+  font: bold 22px/58px Arial, sans-serif;
+}
+.gt-slide img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: calc(100% - 58px);
+  object-fit: contain;
+  background: #f7f8f8;
+}
+.gt-slide:first-child img { object-fit: cover }
+.gt-slide:nth-child(2) img { background: linear-gradient(#ddd, #eee) }
+.gt-slide b { color: #ff812d }
+.gt-controls { position: absolute; bottom: 7px; right: 10px; display: flex; gap: 4px }
+.gt-controls button {
+  width: 44px;
+  height: 44px;
+  background: #36393b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0;
+  cursor: pointer;
+  font: 28px/1 Arial, sans-serif;
+}
+.gt-controls button:nth-child(2) { font-size: 16px }
+.gt-controls button:hover { background: #525558 }
+.gt-carousel :focus-visible { outline: 3px solid #ff812d; outline-offset: -3px }
+@media (max-width:650px) {
+  .gt-carousel { height: calc(min(64vw, 310px) + 58px) }
+  .gt-slide { padding: 0 10px; font-size: 19px }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .gt-slide img { animation: gt-appear .35s ease-out }
+  @keyframes gt-appear { from { opacity: .45 } to { opacity: 1 } }
+}
