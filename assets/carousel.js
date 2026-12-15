@@ -1,24 +1,49 @@
 (() => {
-  const root = document.querySelector('.gt-carousel');
+  const root = document.querySelector('.showcase .gt-hero');
   if (!root) return;
-  const slides = [...root.querySelectorAll('.gt-slide')];
-  const controls = root.querySelector('.gt-controls');
+  const stage = root.querySelector('.stage');
+  const panels = [...stage.querySelectorAll('.panel')];
+  const tabs = [...root.querySelectorAll('.selectors button')];
+  const controls = stage.querySelector('.gt-controls');
   const [prev, toggle, next] = controls.querySelectorAll('button');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = !motion.matches;
-  let index = 0;
-  let timer;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !reduced.matches, index = 0, timer, touch;
+  let animations = [];
 
   function schedule() {
     clearTimeout(timer);
-    if (playing && !document.hidden) timer = setTimeout(() => move(1), 5000);
+    if (playing && !document.hidden && !touch) {
+      timer = setTimeout(() => move(1), 2000);
+    }
+  }
+
+  function show(target, direction) {
+    schedule();
+    if (target === index) return;
+    animations.forEach(animation => animation.cancel());
+    animations = [];
+    const old = panels[index], current = panels[target];
+    old.setAttribute('inert', '');
+    old.setAttribute('aria-hidden', 'true');
+    current.removeAttribute('inert');
+    current.removeAttribute('aria-hidden');
+    tabs[index].setAttribute('aria-pressed', 'false');
+    tabs[target].setAttribute('aria-pressed', 'true');
+    const position = i => 'translateX(' + i * 100 + '%)';
+    indicator.style.transform = position(target);
+    if (!reduced.matches && old.animate) {
+      const timing = {duration: 900, easing: 'cubic-bezier(.37,0,.63,1)'};
+      animations = [
+        old.animate({transform:[position(0),position(-direction)], visibility:['visible','visible']}, timing),
+        current.animate({transform:[position(direction),position(0)]}, timing),
+        indicator.animate({transform:[position(index),position(target)]}, timing)
+      ];
+    }
+    index = target;
   }
 
   function move(step) {
-    slides[index].hidden = true;
-    index = (index + step + slides.length) % slides.length;
-    slides[index].hidden = false;
-    schedule();
+    show((index + step + panels.length) % panels.length, step);
   }
 
   function setPlaying(value) {
@@ -28,14 +53,31 @@
     schedule();
   }
 
+  const indicator = document.createElement('span');
+  indicator.className = 'indicator';
+  root.querySelector('.selectors').append(indicator);
+  tabs.forEach((tab, i) => tab.addEventListener('click', () => show(i, Math.sign(i - index))));
   prev.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
   toggle.addEventListener('click', () => setPlaying(!playing));
   root.addEventListener('focusin', event => {
-    if (event.target.closest('.gt-slide')) setPlaying(false);
+    if (event.target.closest('.panel')) setPlaying(false);
   });
+  stage.addEventListener('touchstart', event => {
+    touch = event.touches[0];
+    schedule();
+  }, {passive:true});
+  stage.addEventListener('touchend', event => {
+    if (!touch) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - touch.clientX, dy = end.clientY - touch.clientY;
+    touch = null;
+    if (Math.abs(dx) > Math.max(40, Math.abs(dy))) move(dx < 0 ? 1 : -1);
+    else schedule();
+  });
+  stage.addEventListener('touchcancel', () => { touch = null; schedule(); });
   document.addEventListener('visibilitychange', schedule);
-  motion.addEventListener('change', () => setPlaying(!motion.matches));
-  setPlaying(playing);
+  reduced.addEventListener('change', () => setPlaying(!reduced.matches));
   controls.hidden = false;
+  setPlaying(playing);
 })();
