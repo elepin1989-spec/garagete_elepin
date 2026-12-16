@@ -1,0 +1,113 @@
+/* Blend the Hunter catalogue into its graphite canvas. */
+main.hunter-page {
+  --canvas: #292b2e;
+  background: var(--canvas);
+  padding-bottom: clamp(28px, 4vw, 60px);
+}
+.hunter-page .hunter-hero {
+  background: linear-gradient(#000 0 68%, var(--canvas));
+}
+.hunter-banner-photo {
+  mask-image: linear-gradient(#000 76%, transparent);
+}
+.hunter-page .hunter-tools {
+  border-color: #ffffff24;
+}
+
+/* Keep equipment at its original aspect ratio and fade the studio backdrop. */
+.hunter-page .hunter-grid .hunter-card {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.hunter-page .hunter-model-tile {
+  color: #fafafa;
+  padding: 0 0 12px;
+  gap: 6px;
+  text-align: center;
+  isolation: isolate;
+}
+.hunter-photo-blend {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  isolation: isolate;
+  background: radial-gradient(ellipse, #f0f2f4 12%, #c6cacf 48%, #74787d 76%, var(--canvas));
+  mask-image: linear-gradient(90deg, transparent, #000 13% 87%, transparent),
+              linear-gradient(transparent, #000 13% 84%, transparent);
+  mask-composite: intersect;
+}
+.hunter-page .hunter-model-tile img {
+  object-fit: contain;
+  padding: 5%;
+  mix-blend-mode: multiply;
+}
+.hunter-model-tile h3 {
+  grid-area: 2 / 1;
+  padding-inline: 8px;
+  color: inherit;
+  transition: color .25s ease;
+}
+.hunter-model-tile:is(:hover,:focus-visible) h3 {color:#ff995f}
+
+/* Keep text, navigation and video controls outside the image masks. */
+.hunter-page .alignment-videos,
+.hunter-page .quickgrip,
+.hunter-page .qg-overview {
+  background: transparent;
+  color: #f5f6f7;
+  border-radius: 0;
+}
+.hunter-page .video-slide {
+  background: #212326;
+  box-shadow: 0 10px 26px #0003;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.video-slide button img {mask-image:linear-gradient(#000 80%, #0009)}
+.hunter-page .video-count,
+.hunter-page .quickgrip p {color:#e1e4e8}
+.hunter-page :is(.video-prev,.video-next) {
+  background: #1a1c1fc9;
+  border-radius: 50%;
+  height: 44px;
+  color: white;
+}
+.hunter-page .qg-gallery button {color:#fafafa}
+.hunter-page :is(.video-prev,.video-next,.qg-gallery button):hover {color:#ff914f}
+.qg-wheel {
+  mask-image: linear-gradient(90deg,transparent,#000 14% 84%,transparent),
+              linear-gradient(transparent,#000 9% 88%,transparent);
+  mask-composite: intersect;
+}
+.hunter-page .qg-card {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.hunter-page .qg-photo {
+  mask-image: linear-gradient(90deg,transparent,#000 10% 90%,transparent),
+              linear-gradient(transparent,#000 10% 76%,transparent);
+  mask-composite: intersect;
+}
+.hunter-page .he-toggle:target ~ #hunter-alignment-models > .he-features {
+  background: transparent;
+  border-radius: 0;
+  margin-top: clamp(28px, 4vw, 60px);
+}
+.hunter-page .he-photo {
+  mask-image: linear-gradient(90deg,transparent,#000 30% 84%,transparent),
+              linear-gradient(transparent,#000 18% 80%,transparent);
+  mask-composite: intersect;
+}
+.hunter-page .he-text :is(li,span,b) {color:#f1f3f5}
+.hunter-page .he-text li {margin:0}
+@media (max-width:800px) {
+  .hunter-page .he-photo {
+    mask-image: linear-gradient(90deg,transparent,#000 12% 88%,transparent),
+                linear-gradient(transparent,#000 12% 70%,transparent);
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hunter-model-tile h3 {transition:none}
+}
