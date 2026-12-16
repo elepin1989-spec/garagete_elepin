@@ -1,0 +1,76 @@
+(() => {
+  const nav = document.querySelector('.hunter-categories, .maha-nav, .ceegos-categories');
+  const search = document.querySelector('#hunter-search, #maha-search, #ceegos-search');
+  const empty = document.querySelector('.hunter-no-results, .maha-empty, .ceegos-empty');
+  const info = document.querySelector('.hunter-info');
+  const normalize = text => text.toLowerCase().normalize('NFD')
+    .replace(/\p{Mark}/gu, '').replace(/[^\p{Letter}\p{Number}]/gu, '');
+
+  function indexCard(card) {
+    const subgroup = card.closest('.maha-subgroup')?.querySelector('h3');
+    const fields = [card.dataset.search, card.dataset.modelCodes, card.dataset.model,
+      card.dataset.code, card.textContent, subgroup?.dataset.ru, subgroup?.dataset.ro];
+    for (const node of card.querySelectorAll('[data-ru], [data-ro]')) {
+      fields.push(node.dataset.ru, node.dataset.ro);
+    }
+    return { card, terms: normalize(fields.join(' ')) };
+  }
+
+  const sections = [...nav.querySelectorAll('a[href^="#"]')].map(link => {
+    const section = document.getElementById(link.hash.slice(1));
+    const subgroups = [...section.querySelectorAll('.maha-subgroup')];
+    const groups = (subgroups.length ? subgroups : [section]).map(group => ({
+      group,
+      cards: [...group.querySelectorAll('.hunter-card, .maha-card, .ceegos-product')].map(indexCard)
+    }));
+    return { section, link, groups };
+  });
+
+  let selected;
+  function filter() {
+    const query = normalize(search.value);
+    let found = false;
+    for (const item of sections) {
+      if (selected && item !== selected) {
+        item.section.hidden = true;
+        continue;
+      }
+      let visible = false;
+      for (const {group, cards} of item.groups) {
+        for (const {card, terms} of cards) card.hidden = !terms.includes(query);
+        group.hidden = !cards.some(({card}) => !card.hidden);
+        visible ||= !group.hidden;
+      }
+      item.section.hidden = !visible;
+      found ||= visible;
+    }
+    empty.hidden = found;
+    if (info) info.hidden = Boolean(selected || query);
+  }
+
+  function selectCategory(event) {
+    const target = document.getElementById(location.hash.slice(1));
+    selected = target && sections.find(item => item.section.contains(target));
+    for (const item of sections) {
+      if (item === selected) item.link.setAttribute('aria-current', 'true');
+      else item.link.removeAttribute('aria-current');
+    }
+    search.value = '';
+    filter();
+    // The destination may have been hidden during native fragment navigation.
+    if (selected) target.scrollIntoView({block:'start', behavior:'instant'});
+    else if (event && !location.hash) window.scrollTo({top:0, behavior:'instant'});
+  }
+
+  search.closest('.hunter-search, .maha-search, .ceegos-search').hidden = false;
+  search.addEventListener('input', filter);
+  window.addEventListener('hashchange', selectCategory);
+  nav.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (link && link.hash === location.hash && !event.ctrlKey && !event.metaKey) {
+      event.preventDefault();
+      selectCategory();
+    }
+  });
+  selectCategory();
+})();
