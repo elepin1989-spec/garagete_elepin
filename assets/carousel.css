@@ -131,3 +131,18 @@
  .stage .panel img{height:53%}
 }
 @media(prefers-reduced-motion:reduce){.category-grid a:hover img{transform:none}}
+
+/* Allow the full Russian equipment names to wrap at word boundaries. */
+:lang(ru) .category-grid strong { text-wrap:balance; font-size:clamp(14px,1.55vw,27px) }
+:lang(ru) .shop-side a:not(.wordmark) { font-size:clamp(14px,1.22vw,21px) }
+:lang(ru) .gt-hero .panel-1 h2 { font-size:4.45cqw }
+@media(max-width:650px){
+  :lang(ru) .gt-hero .panel-1 h2 { font-size:6.5cqw }
+  :lang(ru) .category-grid strong { font-size:clamp(12px,3.35vw,19px) }
+  :lang(ru) .shop-side a:not(.wordmark) { font-size:clamp(12px,3.35vw,16px) }
+}
+@media(max-width:390px){
+  :lang(ru) .shop-side { grid-template-columns:1fr }
+  :lang(ru) .shop-side a:not(.wordmark) { font-size:15px }
+  :lang(ru) .category-grid strong:after { display:none }
+}

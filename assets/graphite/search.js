@@ -9,7 +9,11 @@
     results.replaceChildren();
     results.hidden = !words.length;
     if (!words.length) return;
-    const matches = window.gtCatalog.filter(([name]) => words.every(word => normalize(name).includes(word)));
+    const matches = window.gtCatalog.filter(([name, url]) => {
+      const aliases = !ro && url === 'hunter.html#hunter-balance' ? ' балансировка балансировки' : '';
+      const terms = normalize(name + aliases);
+      return words.every(word => terms.includes(word));
+    });
     for (const [name, url] of matches) {
       const link = document.createElement('a');
       link.href = url;
