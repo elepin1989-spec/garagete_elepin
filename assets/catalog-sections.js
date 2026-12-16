@@ -17,13 +17,19 @@
   }
 
   const sections = [...nav.querySelectorAll('a[href^="#"]')].map(link => {
-    const section = document.getElementById(link.hash.slice(1));
+    const section = document.getElementById(link.dataset?.section || link.hash.slice(1));
     const subgroups = [...section.querySelectorAll('.maha-subgroup')];
     const groups = (subgroups.length ? subgroups : [section]).map(group => ({
       group,
       cards: [...group.querySelectorAll('.hunter-card, .maha-card, .ceegos-product')].map(indexCard)
     }));
     return { section, link, groups };
+  });
+
+  const toggle = document.querySelector('.he-toggle');
+  if (toggle) toggle.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
   });
 
   let selected;
@@ -50,7 +56,8 @@
 
   function selectCategory(event) {
     const target = document.getElementById(location.hash.slice(1));
-    selected = target && sections.find(item => item.section.contains(target));
+    selected = target && sections.find(item => item.link.hash === location.hash || item.section.contains(target));
+    toggle?.setAttribute('aria-expanded', 'false');
     for (const item of sections) {
       if (item === selected) item.link.setAttribute('aria-current', 'true');
       else item.link.removeAttribute('aria-current');
