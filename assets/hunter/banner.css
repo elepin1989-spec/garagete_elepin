@@ -36,3 +36,24 @@
     padding: 16px 0 24px;
   }
 }
+
+.hunter-hero .hawkeye-mark {
+  grid-area: 1 / 1;
+  place-self: start;
+  position: relative;
+  width: min(32vw, 390px);
+  height: auto;
+  margin: clamp(12px, 1.7vw, 32px);
+  pointer-events: none;
+  filter: contrast(1.25);
+}
+
+.hunter-hero .hunter-hero-inner {
+  padding-top: calc(min(10.1vw, 123px) + clamp(12px, 1.7vw, 32px));
+}
+
+@media (max-width: 760px) {
+  .hunter-hero .hunter-banner-photo { grid-area: 1 / 1; }
+  .hunter-hero .hunter-hero-inner { grid-area: 2 / 1; padding-top: 0; }
+  .hunter-hero .hawkeye-mark { width: 43vw; margin: 3vw; }
+}
