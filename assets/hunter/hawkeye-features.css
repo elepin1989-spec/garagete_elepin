@@ -1,5 +1,5 @@
 .he-features,.he-toggle {display:none}
-.he-features:target {
+.he-toggle:target ~ #hunter-alignment-models > .he-features {
   position:relative;
   display:grid;
   overflow:hidden;
@@ -32,7 +32,7 @@
 .he-text ul {margin:0;padding:0;list-style:none;display:grid;gap:14px}
 .he-text li {display:flex;align-items:flex-start;gap:12px;font-size:clamp(15px,1.16vw,18px);line-height:1.4}
 .he-text svg {width:21px;height:21px;flex:none;fill:none;stroke:#ff812d;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
-.he-features:target + .he-toggle {
+.he-toggle:target {
   display:flex;align-items:center;gap:12px;
   margin-top:14px;padding:10px 15px;min-height:44px;
   background:#25282b;color:white;border:1px solid #696b6c;
@@ -40,7 +40,7 @@
 }
 .he-toggle:after {content:'+';color:#ff812d;font-size:22px;line-height:1}
 .he-toggle[aria-expanded=true]:after {content:'−'}
-.he-features:target + .he-toggle[aria-expanded=false] + .hunter-tools {display:none}
+.he-toggle:target[aria-expanded=false] + .hunter-tools {display:none}
 @media(max-width:800px){
   .he-photo {position:relative;width:100%;aspect-ratio:2.1;mask-image:linear-gradient(#000 68%,transparent)}
   .he-text {width:100%;padding:8px 18px 24px}
