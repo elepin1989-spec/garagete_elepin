@@ -140,3 +140,11 @@ main.hunter-page {
 @media (prefers-reduced-motion:reduce) {
   .hunter-model-tile h3 {transition:none}
 }
+
+.hunter-page .hunter-photo-blend.hunter-photo-cutout {
+  background: none;
+  mask-image: none;
+}
+.hunter-page .hunter-photo-cutout img {
+  mix-blend-mode: normal;
+}
