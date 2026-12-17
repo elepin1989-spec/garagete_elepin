@@ -1,3 +1,4 @@
+@import url("./phone.css");
 :root{--primary:#ff6817;--primary-2:#ff812d;--dark:#191b1d;--dark-2:#292c2e;--radius:12px;--radius-sm:8px}
 html{scroll-padding-top:85px}
 .site-header,.hunter-product-top,.maha-detail-top,.gt-contact-strip,.site-footer{background:#202224;color:white}

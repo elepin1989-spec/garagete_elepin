@@ -1,0 +1,10 @@
+a[href^="tel:"] {
+  color: #66d4ff !important;
+}
+.gt-home a.gt-phone, .call a.phone {
+  background: #19262e !important;
+  box-shadow: inset 0 0 0 1px #66d4ff;
+}
+a[href^="tel:"]:hover {
+  color: #aceaff !important;
+}
