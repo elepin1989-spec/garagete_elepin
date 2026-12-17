@@ -56,13 +56,16 @@ main.hunter-page {
   box-shadow: inset 0 0 0 1px var(--alignment-tile-outline, transparent);
 }
 #hunter-alignment-models > .hunter-grid .hunter-model-tile:focus-visible {
-  --alignment-tile-bg: #ff741d12;
-  --alignment-tile-outline: #ff995f99;
+  --alignment-tile-bg: #14d8db12;
+  --alignment-tile-outline: #14d8db;
+}
+#hunter-alignment-models > .hunter-grid .hunter-model-tile:is(:hover, :focus-visible) h3 {
+  color: #14d8db;
 }
 @media (hover: hover) and (pointer: fine) {
   #hunter-alignment-models > .hunter-grid .hunter-model-tile:hover {
-    --alignment-tile-bg: #ff741d12;
-    --alignment-tile-outline: #ff995f99;
+    --alignment-tile-bg: #14d8db12;
+    --alignment-tile-outline: #14d8db;
     --alignment-photo-scale: 1.06;
   }
 }
