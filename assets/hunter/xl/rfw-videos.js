@@ -1,5 +1,5 @@
 (() => {
-  const gallery = document.querySelector('[data-rfw-videos]');
+  const gallery = document.querySelector('[data-hunter-videos]');
   if (!gallery) return;
 
   const links = [...gallery.querySelectorAll('.rfw-video-list a')];
