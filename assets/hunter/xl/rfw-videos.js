@@ -3,86 +3,88 @@
   if (!gallery) return;
 
   const links = [...gallery.querySelectorAll('.rfw-video-list a')];
-  const deck = gallery.querySelector('.rfw-video-deck');
+  const stage = gallery.querySelector('.stage');
+  const dots = gallery.querySelector('.dots');
   const count = gallery.querySelector('.rfw-video-count');
-  const cards = [...deck.querySelectorAll('.rfw-video-card')];
   const watch = gallery.querySelector('.rfw-video-watch');
-  const playback = gallery.dataset.play;
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const description = gallery.querySelector('.rfw-video-description');
   let active = 0;
   let player;
   let touch;
-  let transition;
+
+  const cards = links.map((link, index) => {
+    const title = link.textContent.trim();
+    const clip = document.createElement('button');
+    const image = document.createElement('img');
+    const icon = document.createElement('span');
+    const caption = document.createElement('b');
+    clip.type = 'button';
+    clip.className = 'clip';
+    image.alt = '';
+    image.loading = 'lazy';
+    image.src = 'https://i.ytimg.com/vi/' + link.dataset.video + '/hqdefault.jpg';
+    icon.textContent = '▶';
+    icon.setAttribute('aria-hidden', 'true');
+    caption.textContent = title;
+    clip.append(image, icon, caption);
+    clip.addEventListener('click', () => index === active ? play() : show(index));
+    stage.append(clip);
+
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', title);
+    dot.addEventListener('click', () => show(index));
+    dots.append(dot);
+    return {clip, dot, title};
+  });
 
   function show(index) {
     player?.remove();
     player = null;
-    active = (index + links.length) % links.length;
-    cards.forEach((card, offset) => {
-      const link = links[(active + offset - 1 + links.length) % links.length];
-      const title = link.textContent.trim();
-      const button = card.querySelector('button');
-      card.querySelector('img').src = 'https://i.ytimg.com/vi/' + link.dataset.video + '/hqdefault.jpg';
-      card.querySelector('strong').textContent = title;
-      card.querySelector('p').textContent = link.dataset.description;
-      button.hidden = false;
-      button.setAttribute('aria-label', offset === 1 ? playback + ' ' + title : title);
-      button.tabIndex = offset === 1 ? 0 : -1;
+    active = (index + cards.length) % cards.length;
+    cards.forEach(({clip, dot, title}, i) => {
+      const offset = (i - active + cards.length) % cards.length;
+      const position = offset > cards.length / 2 ? offset - cards.length : offset;
+      const visible = Math.abs(position) <= 1;
+      clip.dataset.pos = position === 0 ? '0' : String(Math.sign(position) * (visible ? 1 : 2));
+      clip.tabIndex = position === 0 ? 0 : -1;
+      clip.setAttribute('aria-hidden', String(!visible));
+      clip.setAttribute('aria-label', position === 0 ? gallery.dataset.play + ' ' + title : title);
+      dot.setAttribute('aria-pressed', String(i === active));
     });
     watch.href = links[active].href;
-    count.textContent = (active + 1) + ' / ' + links.length;
-  }
-
-  function move(step) {
-    transition?.cancel();
-    show(active + step);
-    if (reducedMotion.matches) return;
-
-    transition = deck.animate(
-      [
-        {transform: `translateX(${step * 24}px)`, opacity: 0.65},
-        {transform: 'translateX(0)', opacity: 1}
-      ],
-      {duration: 320, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'}
-    );
+    description.textContent = links[active].dataset.description;
+    count.textContent = (active + 1) + ' / ' + cards.length;
   }
 
   function play() {
     if (player) return;
-    const link = links[active];
-    const button = cards[1].querySelector('button');
     const frame = document.createElement('iframe');
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video +
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + links[active].dataset.video +
       '?autoplay=1&playsinline=1&rel=0';
-    frame.title = link.textContent.trim();
+    frame.title = cards[active].title;
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    button.after(frame);
-    button.hidden = true;
+    stage.append(frame);
     player = frame;
     frame.focus();
   }
 
-  cards.forEach((card, offset) => {
-    card.querySelector('button').addEventListener('click', () => {
-      if (offset === 1) play();
-      else move(offset - 1);
-    });
-  });
-  gallery.querySelector('.rfw-video-prev').addEventListener('click', () => move(-1));
-  gallery.querySelector('.rfw-video-next').addEventListener('click', () => move(1));
+  gallery.querySelector('.rfw-video-prev').addEventListener('click', () => show(active - 1));
+  gallery.querySelector('.rfw-video-next').addEventListener('click', () => show(active + 1));
   gallery.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey ||
         !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
-    move(event.key === 'ArrowLeft' ? -1 : 1);
+    show(active + (event.key === 'ArrowLeft' ? -1 : 1));
+    if (event.target.classList.contains('clip')) cards[active].clip.focus();
   });
-  deck.addEventListener('touchstart', event => {
+  stage.addEventListener('touchstart', event => {
     touch = event.touches.length === 1 ? event.touches[0] : null;
   }, {passive: true});
-  deck.addEventListener('touchcancel', () => { touch = null; });
-  deck.addEventListener('touchend', event => {
+  stage.addEventListener('touchcancel', () => { touch = null; });
+  stage.addEventListener('touchend', event => {
     if (!touch) return;
     const end = event.changedTouches[0];
     const dx = end.clientX - touch.clientX;
@@ -90,8 +92,8 @@
     touch = null;
     if (Math.abs(dx) <= Math.max(38, Math.abs(dy))) return;
     event.preventDefault();
-    move(dx < 0 ? 1 : -1);
-  });
+    show(active + (dx < 0 ? 1 : -1));
+  }, {passive: false});
 
   show(0);
   gallery.querySelector('.rfw-video-controls').hidden = false;
