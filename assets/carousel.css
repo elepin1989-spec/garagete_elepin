@@ -47,10 +47,9 @@
 .categories h2{margin:1.6vw 0 1.3vw}
 .category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35vw}
 .category-grid a{position:relative;border:1px solid #67696b;border-radius:14px;overflow:hidden;aspect-ratio:1.17;background:#242628}
-.category-grid img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.category-grid img{width:100%;height:100%;object-fit:cover}
 .category-grid strong{position:absolute;inset:auto 0 0;display:flex;align-items:end;justify-content:space-between;padding:20% 5% 6%;font-size:clamp(16px,1.72vw,29px);color:white;letter-spacing:-.045em;line-height:1.1;background:linear-gradient(transparent,#111e)}
 .category-grid strong:after{content:'→';color:#ff741d}
-.category-grid a:hover img{transform:scale(1.05)}
 .shop-grid+.gt-catalog:not(:has(:target)){padding:0}
 .category-grid .studio-card{
   display:grid;
@@ -74,8 +73,34 @@
   align-items:center;
   overflow-wrap:anywhere;
 }
-.category-grid .studio-card:hover img{transform:none}
-.category-grid .studio-card:hover{border-color:#ff741d}
+#equipment .category-grid > a:focus-visible {
+  border-color: #14d8db;
+  outline: 2px solid #14d8db;
+  outline-offset: 3px;
+}
+#equipment .category-grid > a:focus-visible strong,
+#equipment .category-grid > a:focus-visible strong::after {
+  color: #14d8db;
+}
+@media (hover: hover) and (pointer: fine) {
+  #equipment .category-grid > a:hover {
+    border-color: #14d8db;
+    box-shadow: 0 0 16px #14d8db22;
+  }
+  #equipment .category-grid > a:hover strong,
+  #equipment .category-grid > a:hover strong::after {
+    color: #14d8db;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #equipment .category-grid > a:hover img { transform: scale(1.06); }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #equipment .category-grid > a { transition: border-color .2s ease, box-shadow .2s ease; }
+  #equipment .category-grid img { transition: transform .2s ease; }
+  #equipment .category-grid strong,
+  #equipment .category-grid strong::after { transition: color .2s ease; }
+}
 @media(max-width:1000px){
  .shop-grid{grid-template-columns:1fr}
  .shop-side{order:2;display:grid;grid-template-columns:1fr 1fr;column-gap:16px;padding:18px}
@@ -130,7 +155,6 @@
  .stage{height:102cqw}
  .stage .panel img{height:53%}
 }
-@media(prefers-reduced-motion:reduce){.category-grid a:hover img{transform:none}}
 
 /* Allow the full Russian equipment names to wrap at word boundaries. */
 :lang(ru) .category-grid strong { text-wrap:balance; font-size:clamp(14px,1.55vw,27px) }
