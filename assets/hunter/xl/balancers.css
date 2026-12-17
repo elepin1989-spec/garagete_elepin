@@ -1,0 +1,45 @@
+.hunter-balancer-page .xl-hero {
+  gap: clamp(12px, 3vw, 38px);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+.hunter-balancer-page .xl-hero h1 {
+  font-size: clamp(32px, 4.5vw, 62px);
+  overflow-wrap: anywhere;
+}
+.hunter-balancer-page #videos,
+.hunter-balancer-page .balancer-info {
+  margin-block: clamp(24px, 5vw, 60px);
+}
+.hunter-balancer-page #videos p {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 16px;
+}
+.hunter-balancer-page #videos a {
+  color: #ffbd8d;
+  text-decoration: underline;
+}
+.hunter-balancer-page .hunter-product-content,
+.hunter-balancer-page .hunter-brochure-columns {
+  display: block;
+}
+.hunter-balancer-page .balancer-details > .hunter-product-block {
+  margin: 0 0 18px;
+  background: transparent;
+  border: 0;
+}
+.hunter-balancer-page .balancer-details summary:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: -2px;
+}
+@media (max-width: 760px) {
+  .hunter-balancer-page .xl-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hunter-balancer-page .balancer-details dl > div {
+    flex-wrap: wrap;
+  }
+  .hunter-balancer-page .balancer-details dd {
+    text-align: start;
+  }
+}
