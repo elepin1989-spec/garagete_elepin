@@ -8,9 +8,11 @@
   const cards = [...deck.querySelectorAll('.rfw-video-card')];
   const watch = gallery.querySelector('.rfw-video-watch');
   const playback = gallery.dataset.play;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0;
   let player;
   let touch;
+  let transition;
 
   function show(index) {
     player?.remove();
@@ -29,6 +31,20 @@
     });
     watch.href = links[active].href;
     count.textContent = (active + 1) + ' / ' + links.length;
+  }
+
+  function move(step) {
+    transition?.cancel();
+    show(active + step);
+    if (reducedMotion.matches) return;
+
+    transition = deck.animate(
+      [
+        {transform: `translateX(${step * 24}px)`, opacity: 0.65},
+        {transform: 'translateX(0)', opacity: 1}
+      ],
+      {duration: 320, easing: 'cubic-bezier(0.22, 1, 0.36, 1)'}
+    );
   }
 
   function play() {
@@ -51,16 +67,16 @@
   cards.forEach((card, offset) => {
     card.querySelector('button').addEventListener('click', () => {
       if (offset === 1) play();
-      else show(active + offset - 1);
+      else move(offset - 1);
     });
   });
-  gallery.querySelector('.rfw-video-prev').addEventListener('click', () => show(active - 1));
-  gallery.querySelector('.rfw-video-next').addEventListener('click', () => show(active + 1));
+  gallery.querySelector('.rfw-video-prev').addEventListener('click', () => move(-1));
+  gallery.querySelector('.rfw-video-next').addEventListener('click', () => move(1));
   gallery.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey ||
         !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
-    show(active + (event.key === 'ArrowLeft' ? -1 : 1));
+    move(event.key === 'ArrowLeft' ? -1 : 1);
   });
   deck.addEventListener('touchstart', event => {
     touch = event.touches.length === 1 ? event.touches[0] : null;
@@ -74,7 +90,7 @@
     touch = null;
     if (Math.abs(dx) <= Math.max(38, Math.abs(dy))) return;
     event.preventDefault();
-    show(active + (dx < 0 ? 1 : -1));
+    move(dx < 0 ? 1 : -1);
   });
 
   show(0);
