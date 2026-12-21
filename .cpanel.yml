@@ -3,3 +3,4 @@ deployment:
   tasks:
     - /bin/cp -R assets hunter maha ro /home3/garagete/public_html/
     - /bin/cp ceegos.html hunter.html index.html maha.html robots.txt sitemap.xml /home3/garagete/public_html/
+    - /bin/rm -f /home3/garagete/public_html/hunter/tc37.html /home3/garagete/public_html/hunter/tcx70.html /home3/garagete/public_html/hunter/tcx53.html /home3/garagete/public_html/hunter/tcx59.html /home3/garagete/public_html/ro/hunter/tc37.html /home3/garagete/public_html/ro/hunter/tcx70.html /home3/garagete/public_html/ro/hunter/tcx53.html /home3/garagete/public_html/ro/hunter/tcx59.html
