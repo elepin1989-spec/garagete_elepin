@@ -1,0 +1,38 @@
+.tyre.guide .xl-hero{background:radial-gradient(ellipse at 75% 60%,#393d43,#131619 67%);padding:clamp(20px,3vw,44px);margin:14px 0 0}
+.tyre.guide .xl-hero img{position:static;mask-image:none;width:100%;max-height:440px;aspect-ratio:1.25;object-fit:contain;background:#fff;margin:0;z-index:auto}
+.tyre.guide .xl-hero h1{font-size:clamp(32px,4vw,64px);overflow-wrap:normal;hyphens:auto}
+.tyre.guide .xl-hero p{font-size:clamp(16px,1.3vw,21px);line-height:1.45}
+.guide .rev-links{justify-content:flex-start;gap:12px 24px;margin:24px 0}
+.guide .rev-links a{padding:6px 0}
+.guide .rev-features article{background:#191b1e;border-radius:14px;overflow:hidden}
+.guide .rev-features article img{aspect-ratio:1.65;object-position:center;border-radius:0;background:white}
+.guide .rev-features article h3,.guide .rev-features article p{padding-inline:clamp(16px,2vw,28px)}
+.guide .rev-features article p{padding-bottom:26px}
+.guide #videos .clip img{background:#f5f6f7;object-fit:contain}
+.guide #videos .clip span{box-shadow:0 6px 24px #0005}
+.guide .related{padding:16px 0;border-top:1px solid #ffffff36}
+.tyre.guide main p.guide-note,.tyre .truck-compare p{font-size:14px;color:#cfd1d4;line-height:1.5}
+.guide .facts{margin-bottom:14px}
+.guide .facts div{padding-inline:5px}
+.guide .facts b{font-size:clamp(16px,2.65vw,40px)}
+.guide .hunter-product-summary {color:white}
+.guide :is(#specifications,#videos,#functions),.truck-compare{scroll-margin-top:20px}
+.truck-compare{margin:36px 0}
+.truck-compare>div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.truck-compare a{background:#15171a;border-radius:12px;display:grid;gap:6px;overflow:hidden;padding-bottom:16px}
+.truck-compare a:is(:hover,:focus-visible,[aria-current]){outline:2px solid #ff781f}
+.truck-compare img{width:100%;aspect-ratio:1.35;background:white;object-fit:contain;padding:6px}
+.truck-compare b,.truck-compare span{padding:0 12px}
+.truck-compare b{color:#ff913b;font-size:clamp(16px,1.6vw,22px);margin-top:6px}
+.truck-compare span{color:#ddd;font-size:14px}
+@media(max-width:940px){.truck-compare>div{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.tyre.guide .xl-hero img{height:auto;max-height:310px}.tyre.guide .xl-hero{gap:24px}.guide .rev-links{gap:6px 16px}.guide .facts b{font-size:clamp(14px,3.8vw,24px)}.guide #videos .bar{gap:8px}.tyre.guide #videos h2{font-size:22px}}
+@media(max-width:600px){.truck-compare>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cc .rev-links,.cc .rev-caption{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin:20px 0}
+.cc .rev-caption{justify-content:space-between}
+.cc #videos{margin:30px 0}
+.cc #videos .clip img{object-fit:contain;background:#fff}
+.cc .rev-links a,.cc .rev-caption a{font-weight:bold;color:#ff964d}
+.cc #videos .controls{flex-shrink:0}
+.guide .xl-hero .action,.guide .call .action{white-space:normal}
+.guide .xl-hero .action:after,.guide .call .action:after,.guide .related a:after{content:"";display:inline-block;width:.45em;height:.45em;transform:rotate(45deg);border:solid currentColor;border-width:2px 2px 0 0;margin:0 3px 1px 8px}
