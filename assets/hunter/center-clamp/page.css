@@ -1,0 +1,27 @@
+.tyre .cc .xl-hero {background:linear-gradient(110deg,#121417 46%,#36393e);grid-template-columns:1.15fr 1fr;padding:0 0 0 5%;border-radius:16px;overflow:hidden}
+.tyre .cc .xl-hero img {height:100%;width:100%;max-height:590px;object-fit:contain;background:#fff;border-radius:0}
+.cc .xl-hero>div {padding-block:34px}
+.tyre .cc .xl-hero h1 {font-size:clamp(36px,5.1vw,78px)}
+.tyre .cc .xl-hero p {max-width:38ch;margin-bottom:0}
+.cc .xl-hero strong,.cc .cc-link {color:var(--orange);font-weight:750}
+.cc .cc-link {display:inline-block;padding:14px 0;margin:10px 18px 0 0}
+.cc .xl-hero .action {margin-right:16px}
+.cc .cc-link:hover {text-decoration:underline}
+.cc .cc-grid {display:grid;grid-template-columns:1fr 1fr;gap:34px 4%;margin-bottom:54px}
+.cc .cc-grid img,.cc .cc-kit img {display:block;width:100%;border-radius:11px;aspect-ratio:1.68;object-fit:cover;margin-bottom:18px}
+.tyre .cc .cc-grid p,.tyre .cc .cc-kit p {font-size:clamp(16px,1.3vw,20px);line-height:1.55}
+.tyre .cc .cc-grid h3 {margin-bottom:8px}
+.cc .cc-kit {display:grid;grid-template-columns:1fr 1.12fr;gap:4%;align-items:start}
+.cc .cc-kit img {object-fit:contain;background:#eee}
+.cc .cc-kit li {line-height:1.45}
+.cc .cc-kit code {display:block;color:#ffad70;font-size:1em}
+.cc .cc-kit summary {color:white}
+.cc #models {margin-top:50px}
+.cc .hunter-product-content {grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+@media(max-width:760px){
+ .tyre .cc .xl-hero,.cc .cc-grid,.cc .cc-kit,.cc .hunter-product-content {grid-template-columns:100%;gap:18px;padding:0}
+ .cc .xl-hero>div {padding:24px 20px 0}
+ .tyre .cc .xl-hero img {height:clamp(310px,96vw,430px)}
+ .cc .cc-grid {gap:28px;margin-bottom:28px}
+ .tyre .cc .facts {font-size:12px}
+}
