@@ -1,0 +1,8 @@
+.tyre .rev-features article:first-of-type img {object-position:50% 78%}
+.tyre .rev-features article:nth-of-type(4) img {object-position:50% 40%}
+.tyre #controls b {font-size:clamp(36px,5vw,76px);margin-block:12px}
+.tyre #versions .hunter-brochure-gallery-grid img {object-fit:contain;background:#fff}
+@media(min-width:1000px){
+ .tyre #versions .hunter-brochure-gallery-grid {grid-template-columns:repeat(5,1fr)}
+ .tyre #overview>div:first-child {grid-template-columns:repeat(2,1fr)}
+}
