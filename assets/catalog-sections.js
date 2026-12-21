@@ -65,7 +65,16 @@
     search.value = '';
     filter();
     // The destination may have been hidden during native fragment navigation.
-    if (selected) target.scrollIntoView({block:'start', behavior:'instant'});
+    if (target?.id === 'hunter-tyre' && selected) {
+      const showBanner = () => {
+        if (location.hash === '#hunter-tyre') window.scrollTo({top:0, behavior:'instant'});
+      };
+      showBanner();
+      if (document.readyState !== 'complete') {
+        window.addEventListener('load', () => requestAnimationFrame(showBanner), {once:true});
+      }
+    }
+    else if (selected) target.scrollIntoView({block:'start', behavior:'instant'});
     else if (event && !location.hash) window.scrollTo({top:0, behavior:'instant'});
   }
 

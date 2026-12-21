@@ -57,3 +57,30 @@
   .hunter-hero .hunter-hero-inner { grid-area: 2 / 1; padding-top: 0; }
   .hunter-hero .hawkeye-mark { width: 43vw; margin: 3vw; }
 }
+
+/* Revolution is specific to the tyre changer catalogue. */
+.rev-banner {display:none}
+.hunter-page:has(#hunter-tyre:target,#hunter-tyre :target) .hunter-hero {display:none}
+.hunter-page:has(#hunter-tyre:target,#hunter-tyre :target) .rev-banner {
+ display:grid;grid-template-columns:1fr 1fr;align-items:center;
+ background:#0e121b;color:white;padding:0;overflow:hidden
+}
+.rev-banner img {width:100%;height:auto;display:block}
+.rev-copy {padding:clamp(24px,4vw,86px);padding-right:0}
+.rev-copy strong {display:flex;align-items:center;gap:10px;font-size:clamp(13px,1vw,18px);text-transform:uppercase}
+.rev-copy strong::before {content:"";height:20px;width:5px;background:#ed291b;transform:skew(-14deg)}
+.rev-copy h1 {color:white;font-size:clamp(31px,3.9vw,88px);line-height:1.04;letter-spacing:-.055em;text-transform:uppercase;margin:22px 0;font-weight:950}
+.rev-copy sup {font-size:.45em;vertical-align:top;top:0}
+.rev-copy p {color:#edf0f5;line-height:1.52;font-size:clamp(16px,1.12vw,22px);max-width:54ch;margin:0}
+.rev-copy div {display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.rev-copy a {background:white;color:#151923;padding:14px 17px;font-size:clamp(14px,.95vw,19px);font-weight:750;border-radius:4px}
+.rev-copy a:first-child {background:#c91d0c;color:white}
+.rev-copy a:is(:hover,:focus-visible) {background:#ff802e;color:#111}
+@media(max-width:760px){
+ .hunter-page:has(#hunter-tyre:target,#hunter-tyre :target) .rev-banner {grid-template-columns:100%}
+ .rev-copy {padding:26px 5% 16px}
+ .rev-copy h1 {font-size:7.7vw;margin:16px 0}
+ .rev-copy div {margin-top:18px}
+ .rev-copy a {text-align:center;flex:1 1 275px}
+ .rev-banner img {max-height:340px;object-fit:contain}
+}
