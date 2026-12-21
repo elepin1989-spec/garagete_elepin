@@ -88,3 +88,74 @@ body.gt-home{font-family:Arial,Helvetica,sans-serif;color:#f6f6f5;--bg:#242628;-
 .ceegos-page .ceegos-categories a {
   color: #000;
 }
+
+/* Product pages share the alignment catalogue's reading order and palette. */
+.maha-detail-top .lang-toggle {width:auto;min-width:44px;min-height:40px}
+.maha-detail-top .container {flex-wrap:wrap}
+.maha-detail-breadcrumbs,.maha-detail-breadcrumbs a,.maha-detail-page .maha-detail-bottom a {color:#ffbe94}
+.maha-detail-breadcrumbs span:last-child {color:#fff;overflow-wrap:anywhere}
+:is(.maha-detail-page,.hunter-product-page) :is(.maha-detail-intro,.hunter-product-intro) {
+  background:#1e2022;color:#fff;border:none;gap:clamp(18px,4vw,54px);padding:clamp(18px,3vw,40px);
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+:is(.maha-detail-intro,.hunter-product-intro)>figure {order:2;background:white;border-radius:12px;padding:10px;min-width:0}
+:is(.maha-detail-intro,.hunter-product-intro)>div {min-width:0}
+:is(.maha-detail-intro,.hunter-product-intro) :is(.maha-detail-summary,.hunter-product-summary) {color:#e2e4e6;line-height:1.55}
+.maha-detail-intro .maha-detail-code {color:#ffac76}
+:is(.maha-detail-intro,.hunter-product-intro) h1 {color:white;letter-spacing:-.045em;overflow-wrap:anywhere}
+:is(.maha-detail-intro,.hunter-product-intro,.maha-card-actions) .btn-primary,.ceegos-actions .ceegos-price,.gt-quote-again {
+  display:inline-flex;align-items:center;justify-content:center;background:#ff791f;color:#171717;font-weight:750;border-radius:7px;min-height:44px;padding:10px 16px;box-shadow:none
+}
+.gt-product-end {display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:28px;border-top:1px solid #ffffff30;padding-top:22px}
+.gt-product-end a.gt-quote-again {color:#171717}
+.gt-product-end a:not(.gt-quote-again) {color:#ffbe94}
+.gt-section-jump {display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0}
+.gt-section-jump a {color:#ffb687;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+:is(.maha-detail-content,.hunter-product-content) section {scroll-margin-top:20px}
+.maha-detail-page .maha-detail-content>section,.hunter-product-page:has(.hunter-product-intro) .hunter-product-block {background:#202326;color:#fff;border-color:#ffffff1e}
+.maha-detail-content>section :is(h2,h3,li,p,dt,dd),.hunter-product-page:has(.hunter-product-intro) .hunter-product-block :is(ul,p,dt,dd,h2,h3) {color:#ebebeb}
+.maha-detail-content>section p.maha-detail-note,.hunter-product-page:has(.hunter-product-intro) p.hunter-brochure-note {background:#37312b;color:#ffdcbb}
+.maha-detail-specs>div {border-color:#ffffff26}
+:is(.maha-page,.ceegos-page) :is(.maha-card,.ceegos-product) {box-shadow:none;border-radius:14px;border:1px solid #ffffff25;overflow:hidden}
+:is(.maha-card,.ceegos-product):is(:hover,:focus-within,:target),.hunter-card:target {outline:2px solid #14d8db;outline-offset:-2px}
+:is(.maha-card,.ceegos-product,.hunter-card) {scroll-margin-top:22px}
+.ceegos-page .ceegos-download {color:#ffbb8e}
+.ceegos-page .ceegos-intro {min-width:0}
+.ceegos-page .ceegos-intro h1 {font-size:clamp(28px,7.9vw,70px);overflow-wrap:anywhere}
+.ceegos-page .ceegos-hero>* {min-width:0}
+.gt-home .cases-section .case-card {display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:24px;color:white}
+.gt-home .cases-section .case-card b {margin-top:auto;color:#ffb482}
+.gt-home .cases-section .case-card:is(:hover,:focus-visible) {outline:2px solid #14d8db}
+@media(max-width:760px){
+  :is(.maha-detail-page,.hunter-product-page) :is(.maha-detail-intro,.hunter-product-intro) {grid-template-columns:minmax(0,1fr)}
+  .maha-detail-top .container {gap:8px}
+  .maha-detail-top .container>a:nth-child(2) {margin-left:auto;font-size:13px}
+  .maha-detail-top .brand {gap:7px}
+  .maha-detail-top .brand-text strong {font-size:21px}
+  .maha-detail-top .lang-toggle {padding:7px}
+  .ceegos-page .ceegos-hero {grid-template-columns:minmax(0,1fr)}
+}
+.gt-filter-button {display:none}
+button.gt-filter-button.gt-filter-active {
+ display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:10px 16px;min-height:44px;scroll-margin-top:12px;
+ background:#25282b;color:#fff;border:1px solid #727578;font:700 16px/1.25 Arial,sans-serif;border-radius:8px;cursor:pointer
+}
+.gt-filter-button:after {content:'+';color:#ff812d;font-size:22px}
+.gt-filter-button[aria-expanded=true]:after {content:'−'}
+.gt-filter-button.gt-filter-active[aria-expanded=false]+.gt-filter-panel {display:none}
+.gt-filter-panel nav a {min-height:40px;display:inline-flex;align-items:center}
+.gt-filter-panel label,.gt-filter-panel label span {color:#eee}
+.gt-filter-panel input[type=search] {font-size:16px;min-height:42px}
+.gt-preview {margin:0 0 14px}
+.gt-preview summary {cursor:pointer;font-weight:700;padding-block:8px;color:#293c50}
+.gt-preview summary::marker {color:#bb4b00}
+.ceegos-product>a:focus-visible {outline-offset:-3px}
+.ceegos-product-body .ceegos-description {margin:6px 0}
+.maha-page .maha-card-actions,.ceegos-page .ceegos-actions {justify-content:space-between}
+.maha-page .maha-card .maha-code {margin-bottom:2px}
+.maha-page .maha-subgroup h3 {color:#eee}
+.hunter-product-top .lang-toggle {width:auto;min-width:44px;min-height:40px}
+.gt-home .cases-section .case-card {border:1px solid #ffffff24;min-height:0;justify-content:flex-start;overflow:hidden;padding:0 20px 22px;border-radius:16px}
+.gt-home .cases-section .case-card img {width:calc(100% + 40px);max-width:none;margin:0 -20px;aspect-ratio:1.75;object-fit:contain;background:#fff}
+.gt-home .cases-section .case-card span {margin:0;color:#ffbc91}
+.gt-home .cases-section .case-card h3 {color:white;margin:0}

@@ -8,7 +8,9 @@
 
   function indexCard(card) {
     const subgroup = card.closest('.maha-subgroup')?.querySelector('h3');
-    const fields = [card.dataset.search, card.dataset.modelCodes, card.dataset.model,
+    const brand = card.matches('.hunter-card') ? 'Hunter' : card.matches('.maha-card') ? 'MAHA' : 'Ceegos';
+    const category = card.closest('.hunter-group,.maha-group,.ceegos-group')?.querySelector('h2');
+    const fields = [brand, category?.textContent, category?.dataset.ru, category?.dataset.ro, card.dataset.search, card.dataset.modelCodes, card.dataset.model,
       card.dataset.code, card.textContent, subgroup?.dataset.ru, subgroup?.dataset.ro];
     for (const node of card.querySelectorAll('[data-ru], [data-ro]')) {
       fields.push(node.dataset.ru, node.dataset.ro);
@@ -26,7 +28,43 @@
     return { section, link, groups };
   });
 
-  const toggle = document.querySelector('.he-toggle');
+  const ro = document.documentElement.lang === 'ro';
+  const panel = nav.parentElement;
+  const toggle = document.querySelector('.he-toggle') || document.createElement('button');
+  if (!toggle.isConnected) {
+    toggle.type = 'button';
+    toggle.textContent = ro ? 'Categorii și căutare' : 'Рубрики и поиск';
+    panel.id ||= 'gt-filters';
+    toggle.setAttribute('aria-controls', panel.id);
+    panel.before(toggle);
+  }
+  toggle.classList.add('gt-filter-button');
+  panel.classList.add('gt-filter-panel');
+  const all = document.createElement('a');
+  all.href = location.pathname + location.search;
+  all.textContent = ro ? 'Toate categoriile' : 'Все рубрики';
+  nav.prepend(all);
+  for (const card of document.querySelectorAll('.maha-card, .ceegos-product')) {
+    const description = card.querySelector('.maha-description, .ceegos-description');
+    if (!description) continue;
+    const details = document.createElement('details');
+    details.className = 'gt-preview';
+    const summary = document.createElement('summary');
+    summary.textContent = ro ? 'Descriere' : 'Описание';
+    description.before(details);
+    details.append(summary,description);
+    const specs = card.querySelector('.maha-specs');
+    if (specs) details.append(specs);
+    if (card.matches('.ceegos-product')) {
+      const image = card.querySelector('.ceegos-product-image');
+      const link = document.createElement('a');
+      link.href = '#'+card.id;
+      link.setAttribute('aria-label', (ro ? 'Detalii ' : 'Подробнее ') + card.dataset.model);
+      image.before(link);
+      link.append(image);
+      link.addEventListener('click', () => details.open = true);
+    }
+  }
   if (toggle) toggle.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') === 'true';
     toggle.setAttribute('aria-expanded', String(!open));
@@ -34,7 +72,8 @@
 
   let selected;
   function filter() {
-    const query = normalize(search.value);
+    const words = search.value.trim().split(/\s+/).map(normalize).filter(Boolean);
+    const query = words.length;
     let found = false;
     for (const item of sections) {
       if (selected && item !== selected) {
@@ -43,7 +82,7 @@
       }
       let visible = false;
       for (const {group, cards} of item.groups) {
-        for (const {card, terms} of cards) card.hidden = !terms.includes(query);
+        for (const {card, terms} of cards) card.hidden = !words.every(word => terms.includes(word));
         group.hidden = !cards.some(({card}) => !card.hidden);
         visible ||= !group.hidden;
       }
@@ -57,7 +96,11 @@
   function selectCategory(event) {
     const target = document.getElementById(location.hash.slice(1));
     selected = target && sections.find(item => item.link.hash === location.hash || item.section.contains(target));
-    toggle?.setAttribute('aria-expanded', 'false');
+    toggle.classList.toggle('gt-filter-active', Boolean(selected));
+    toggle.setAttribute('aria-expanded', String(!selected));
+    all.hidden = !selected;
+    const preview = target?.querySelector(':scope > .ceegos-product-body .gt-preview');
+    if (preview) preview.open = true;
     for (const item of sections) {
       if (item === selected) item.link.setAttribute('aria-current', 'true');
       else item.link.removeAttribute('aria-current');
@@ -74,7 +117,7 @@
         window.addEventListener('load', () => requestAnimationFrame(showBanner), {once:true});
       }
     }
-    else if (selected) target.scrollIntoView({block:'start', behavior:'instant'});
+    else if (selected) (target === selected.section ? toggle : target).scrollIntoView({block:'start', behavior:'instant'});
     else if (event && !location.hash) window.scrollTo({top:0, behavior:'instant'});
   }
 

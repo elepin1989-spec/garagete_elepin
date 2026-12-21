@@ -50,30 +50,30 @@ main.hunter-page {
 }
 .hunter-model-tile:is(:hover,:focus-visible) h3 {color:#ff995f}
 
-:is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-model-tile {
+.hunter-group > .hunter-grid .hunter-model-tile {
   border-radius: 12px;
   background-color: var(--alignment-tile-bg, transparent);
   box-shadow: inset 0 0 0 1px var(--alignment-tile-outline, transparent);
 }
-:is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-model-tile:focus-visible {
+.hunter-group > .hunter-grid .hunter-model-tile:focus-visible {
   --alignment-tile-bg: #14d8db12;
   --alignment-tile-outline: #14d8db;
 }
-:is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-model-tile:is(:hover, :focus-visible) h3 {
+.hunter-group > .hunter-grid .hunter-model-tile:is(:hover, :focus-visible) h3 {
   color: #14d8db;
 }
 @media (hover: hover) and (pointer: fine) {
-  :is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-model-tile:hover {
+  .hunter-group > .hunter-grid .hunter-model-tile:hover {
     --alignment-tile-bg: #14d8db12;
     --alignment-tile-outline: #14d8db;
     --alignment-photo-scale: 1.06;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  :is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-model-tile {
+  .hunter-group > .hunter-grid .hunter-model-tile {
     transition: background-color .2s ease, box-shadow .2s ease;
   }
-  :is(#hunter-alignment-models, #hunter-balance, #hunter-tyre) > .hunter-grid .hunter-photo-blend img {
+  .hunter-group > .hunter-grid .hunter-photo-blend img {
     transform: scale(var(--alignment-photo-scale, 1));
     transition: transform .2s ease;
   }

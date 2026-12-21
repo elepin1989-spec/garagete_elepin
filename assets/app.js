@@ -336,7 +336,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const requestedBrand = allowedBrands.includes(brand) ? brand : "Ceegos";
   const message = document.querySelector("#leadForm textarea[name='message']");
   if (requestedModel && message && !message.value) {
-    message.value = `${requestedBrand} — ${requestedModel.slice(0, 180)}`;
+    const model = requestedModel.slice(0, 180).replace(new RegExp('^' + requestedBrand + '\\s+', 'i'), '');
+    message.value = `${requestedBrand} — ${model}`;
     const brandOption = document.querySelector(`#leadForm option[data-brand="${requestedBrand}"]`);
     if (brandOption) brandOption.selected = true;
   }
@@ -347,3 +348,52 @@ document.addEventListener("DOMContentLoaded", () => {
   calculateRoi();
 });
 
+
+// Give product pages a common route from the overview to details, quote and catalogue.
+function productNavigation() {
+  const main = document.querySelector('.maha-detail-main, .hunter-product-main');
+  if (!main) return;
+  const ro = document.documentElement.lang === 'ro';
+  const end = main.querySelector('.maha-detail-bottom, .hunter-product-return');
+  const quote = main.querySelector('a[href*="model="][href$="#contact"]');
+  if (end && quote && main.querySelectorAll('a[href*="model="][href$="#contact"]').length === 1) {
+    const repeat = document.createElement('a');
+    repeat.className = 'gt-quote-again';
+    repeat.href = quote.href;
+    repeat.textContent = ro ? 'Solicită prețul' : 'Запросить цену';
+    end.classList.add('gt-product-end');
+    end.append(repeat);
+  }
+  const intro = main.querySelector('.maha-detail-intro, .hunter-product-intro');
+  if (!intro) return;
+  const sections = main.querySelectorAll('.maha-detail-content > section,.hunter-product-content > div > section,.hunter-brochure-intro');
+  const nav = document.createElement('nav');
+  nav.className = 'gt-section-jump';
+  nav.setAttribute('aria-label',ro ? 'Secțiuni produs' : 'Разделы модели');
+  sections.forEach((section,i) => {
+    const heading = section.querySelector('h2,h3');
+    if (!heading) return;
+    section.id ||= 'gt-details-'+i;
+    const link = document.createElement('a');
+    link.href = '#'+section.id;
+    link.textContent = section.matches('.hunter-brochure-intro') ? (ro ? 'Broșură' : 'Брошюра') : heading.textContent.trim();
+    nav.append(link);
+  });
+  if (nav.children.length) intro.after(nav);
+}
+window.addEventListener('load', productNavigation, { once:true });
+
+// If a remote thumbnail is unavailable, the same product's local image remains available.
+function localProductImage(image) {
+  if (!(image instanceof HTMLImageElement) || !image.closest('.hunter-product-main')) return;
+  if (!image.src.startsWith('https://') || new URL(image.src).origin === location.origin) return;
+  const hero = document.querySelector('.xl-hero img, .hunter-product-intro img');
+  if (!hero || hero === image || new URL(hero.src).origin !== location.origin) return;
+  image.alt = image.closest('button') ? '' : hero.alt;
+  image.src = hero.src;
+  image.style.objectFit = 'contain';
+}
+document.addEventListener('error', event => localProductImage(event.target), true);
+for (const image of document.images) {
+  if (image.complete && !image.naturalWidth) localProductImage(image);
+}
