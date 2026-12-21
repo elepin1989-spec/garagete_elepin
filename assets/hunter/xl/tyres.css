@@ -1,0 +1,37 @@
+/* Shared HawkEye XL layout, adapted for tyre changer photos and specification tables. */
+.tyre main {overflow-wrap:anywhere}
+.tyre .hunter-product-crumb,.tyre .hunter-product-return {color:#d5d9de}
+.tyre .xl-hero {padding-block:clamp(20px,4vw,64px);gap:4%;grid-template-columns:minmax(0,44fr) minmax(0,52fr)}
+.tyre .xl-hero h1 {font-size:clamp(36px,4.5vw,72px);line-height:1.04;text-wrap:balance}
+.tyre .xl-hero p {font-size:clamp(17px,1.45vw,23px);line-height:1.42;max-width:42ch}
+.tyre .xl-hero img {max-height:clamp(320px,36vw,540px);border-radius:12px;justify-self:center;width:auto;max-width:100%}
+.tyre .facts {grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);padding-block:28px;margin:0 0 36px}
+.tyre .facts b {font-size:clamp(20px,3vw,46px)}
+.tyre .facts div {display:flex;flex-direction:column;justify-content:center}
+.tyre .hunter-product-block {background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;color:white;padding:24px 0}
+.tyre .hunter-product-block:has(dl) {background:#16181a;padding:clamp(14px,2vw,32px);border:0;border-radius:12px}
+.tyre main :is(h2,h3) {color:white;margin:0 0 18px;font-size:clamp(21px,2vw,32px);line-height:1.15;letter-spacing:-.025em}
+.tyre main :is(ul,dt,figcaption,p) {color:#dce0e5}
+.tyre main li {margin-bottom:10px}
+.tyre main li::marker,.tyre main dd {color:#ff994f}
+.tyre main dl>div {border-color:var(--line);padding-block:12px}
+.tyre .hunter-brochure-gallery-grid figure {border:0;padding:0}
+.tyre .hunter-brochure-gallery-grid img {border-radius:8px;background:#181a1d;margin-bottom:10px}
+.tyre main :is(.hunter-brochure-source,.hunter-brochure-note,.hunter-product-sources) {font-size:14px;color:#c6ccd2;margin-top:14px}
+.tyre .hunter-brochure-links a,.tyre .hunter-product-return a {color:var(--orange);background:transparent}
+.tyre .call {display:flex;align-items:center;justify-content:space-between;margin:38px 0 20px}
+.tyre .call strong {font-size:clamp(22px,3vw,42px);letter-spacing:-.04em}
+@media(min-width:761px){
+ .tyre :is(.hunter-brochure-columns,.hunter-product-content) {column-gap:4%}
+}
+@media(max-width:760px){
+ .tyre :is(.xl-hero,.hunter-brochure-columns,.hunter-product-content) {grid-template-columns:minmax(0,1fr);gap:22px}
+ .tyre .xl-hero img {max-height:300px}
+ .tyre .facts {font-size:13px;line-height:1.3;padding-block:18px;margin-bottom:18px}
+ .tyre .facts b {font-size:clamp(16px,4.4vw,24px)}
+ .tyre .hunter-product-block {padding-block:16px}
+}
+.tyre main .hunter-brochure-note {background:#332a22}
+.tyre .facts .wide b {font-size:clamp(15px,1.9vw,26px)}
+.tyre .call .action {margin:0}
+.tyre .hunter-product-block .hunter-configuration-grid > * {background:#202224;color:white}
