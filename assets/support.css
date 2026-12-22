@@ -1,0 +1,17 @@
+#service{padding:clamp(18px,2.2vw,34px) 0;background:#191b1d}
+#service ul{display:grid;grid-template-columns:repeat(4,1fr);margin:0;list-style:none;padding:21px 0;border:1px solid #46484a;border-radius:15px;background:#27292b}
+#service li{margin:0;display:flex;gap:14px;align-items:center;padding:7px clamp(14px,1.6vw,26px);color:#d1d3d5;font-size:14px;line-height:1.4}
+#service li+li{border-left:1px solid #494b4d}
+#service strong{display:block;color:white;font-size:17px;letter-spacing:-.02em;margin-bottom:4px}
+#service svg{flex:none;width:46px;height:46px;padding:10px;box-sizing:border-box;border-radius:50%;background:#392e26;border:1px solid #734326;stroke:#ff812b;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(max-width:1050px){
+ #service ul{grid-template-columns:repeat(2,1fr);padding:0 10px}
+ #service li{padding:16px}
+ #service li:nth-child(odd){border-left:0}
+ #service li:nth-child(n+3){border-top:1px solid #494b4d}
+}
+@media(max-width:580px){
+ #service ul{grid-template-columns:1fr;padding:0 16px}
+ #service li{padding:14px 0}
+ #service li+li{border-left:0;border-top:1px solid #494b4d}
+}
