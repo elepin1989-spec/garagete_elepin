@@ -1,6 +1,7 @@
+.gt-planning > .plan-grid, #visit > .container{width:100%;max-width:none;padding-inline:clamp(12px,1.5vw,32px);box-sizing:border-box}
 .gt-planning{background:#242729;padding:clamp(28px,4vw,60px) 0}
 .gt-planning .plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
-.gt-planning .section{padding:0;min-width:0;scroll-margin-top:90px;display:grid;grid-template-columns:1fr;gap:20px}
+.gt-planning .section{padding:0;min-width:0;scroll-margin-top:90px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .gt-planning :is(.section-heading,.contact-copy){margin:0;max-width:none}
 .gt-planning h2{font-size:clamp(26px,2.6vw,38px);line-height:1.1;margin:10px 0 14px}
 .gt-planning form{min-width:0;padding:clamp(18px,2vw,30px);align-self:stretch;align-content:start}
@@ -11,6 +12,6 @@
  .gt-planning #contact{grid-column:2}
 }
 @media(max-width:899px){
- .gt-planning .plan-grid{grid-template-columns:minmax(0,1fr);max-width:660px}
+ .gt-planning .plan-grid{grid-template-columns:minmax(0,1fr)}
  .gt-planning .section{grid-template-columns:minmax(0,1fr)}
 }
