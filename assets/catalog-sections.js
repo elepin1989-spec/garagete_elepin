@@ -29,12 +29,6 @@
   });
 
   const ro = document.documentElement.lang === 'ro';
-  if (nav.matches('.ceegos-categories')) {
-    const welders = document.createElement('a');
-    welders.href = 'welding.html';
-    welders.textContent = ro ? 'Aparate de sudură' : 'Сварочные аппараты';
-    nav.append(welders);
-  }
   const panel = nav.parentElement;
   const toggle = document.querySelector('.he-toggle') || document.createElement('button');
   if (!toggle.isConnected) {
