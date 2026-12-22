@@ -1,0 +1,16 @@
+h1{font-size:clamp(32px,8vw,84px);font-style:italic}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+nav a{padding:12px 15px;background:#393b3e;border-radius:6px;font-weight:bold}
+nav a[aria-current]{background:#ff781f;color:#151617}
+.group{scroll-margin-top:110px;border-top:1px solid #555;padding-top:20px}
+.group>a,.source{color:#ff914d}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.copy p{margin:0;line-height:1.5}
+.copy dl{margin-bottom:20px}
+.source{font-size:14px;margin-top:auto;margin-bottom:16px}
+.source+.price{margin-top:0}
+.placeholder{height:clamp(210px,18vw,290px);flex:none;display:grid;place-items:center;font-size:clamp(32px,4vw,64px);background:linear-gradient(125deg,#101214,#44474a);font-weight:bold;font-style:italic;color:#ff812d}
+img{padding:12px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:730px){.grid{grid-template-columns:1fr}}
+@media(max-width:380px){dt,dd{font-size:13px}}
