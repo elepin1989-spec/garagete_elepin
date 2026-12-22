@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+<defs>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#252830"/><stop offset=".27" stop-color="#bcc7d0"/><stop offset=".37" stop-color="#fff"/><stop offset=".6" stop-color="#47525c"/><stop offset=".92" stop-color="#151c26"/><stop offset="1" stop-color="#abb3bd"/></linearGradient>
+<linearGradient id="grip" x2="0" y2="1"><stop stop-color="#151a22"/><stop offset=".25" stop-color="#48505b"/><stop offset=".4" stop-color="#303743"/><stop offset="1" stop-color="#090c13"/></linearGradient>
+<radialGradient id="bg" cx=".43" cy=".78" r=".8"><stop stop-color="#567fa1"/><stop offset=".43" stop-color="#20374c"/><stop offset="1" stop-color="#080d16"/></radialGradient>
+<radialGradient id="arc"><stop stop-color="white"/><stop offset=".15" stop-color="#e5feff"/><stop offset=".45" stop-color="#4bc7ff" stop-opacity=".7"/><stop offset="1" stop-color="#3688ff" stop-opacity="0"/></radialGradient>
+<path id="spark" d="M0 0L-1.8 -90 0 -175 2 -90Z" fill="#ffc36c"/>
+</defs>
+<path fill="url(#bg)" d="M0 0h800v540H0z"/>
+<path fill="#111822" d="M0 465L800 384V540H0Z"/>
+<path stroke="#7ab5ec" stroke-width="4" d="M0 465L800 384"/>
+<g transform="translate(347 383) rotate(-57)">
+<path stroke="#161c22" stroke-width="49" fill="none" d="M0 0H152Q208 0 244 36L325 117"/>
+<path stroke="#98a3ab" stroke-width="8" fill="none" d="M0 -12H152Q208 -12 244 24L325 105"/>
+<rect x="-10" y="-38" width="115" height="76" rx="5" fill="url(#metal)"/>
+<rect x="101" y="-34" width="48" height="68" rx="6" fill="url(#grip)"/>
+<path stroke="#de8648" stroke-width="6" d="M-10 0h-36"/>
+<g transform="translate(275 67) rotate(45)">
+<rect x="-48" y="-37" width="68" height="74" rx="10" fill="url(#metal)"/>
+<rect x="30" y="20" width="150" height="63" rx="17" fill="#ca4e11"/>
+<rect x="-6" y="-64" width="450" height="128" rx="42" fill="url(#grip)"/>
+<path d="M16 -38H435L425 -53H24Z" fill="#ff7620"/>
+<path stroke="#161922" stroke-width="13" d="M180 50l25-70m10 70 25-70m10 70 25-70m10 70 25-70m10 70 25-70"/>
+</g></g>
+<g transform="translate(321 423)">
+<circle r="185" fill="url(#arc)"/>
+<g transform="scale(1.45)"><use href="#spark" transform="rotate(-79)"/><use href="#spark" transform="rotate(-62) scale(.82)"/><use href="#spark" transform="rotate(-53) scale(1.16)"/><use href="#spark" transform="rotate(-39) scale(.53)"/><use href="#spark" transform="rotate(-20) scale(.9)"/><use href="#spark" transform="rotate(4) scale(.53)"/><use href="#spark" transform="rotate(62) scale(.7)"/><use href="#spark" transform="rotate(78) scale(1.4)"/><use href="#spark" transform="rotate(103) scale(.67)"/></g>
+<ellipse rx="150" ry="9" fill="white" opacity=".68"/><circle r="41" fill="url(#arc)"/>
+</g></svg>

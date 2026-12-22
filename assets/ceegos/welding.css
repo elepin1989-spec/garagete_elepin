@@ -1,0 +1,8 @@
+.weld-hero{margin:24px 0;display:grid;grid-template-columns:1fr 44%;background:#101924;align-items:center;overflow:hidden;border:1px solid #53565a;border-radius:16px}
+.weld-hero div{padding:clamp(20px,4vw,64px)}
+.weld-hero img{height:100%;object-fit:cover}
+.weld-hero h1{font-size:clamp(32px,5vw,76px)}
+.weld-hero small,article small{font-size:18px;letter-spacing:.07em;font-style:italic}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+article h2{margin-bottom:24px}
+@media(max-width:720px){.weld-hero,.grid{grid-template-columns:1fr}.weld-hero img{max-height:210px;object-position:center 65%}}

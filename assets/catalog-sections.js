@@ -29,6 +29,12 @@
   });
 
   const ro = document.documentElement.lang === 'ro';
+  if (nav.matches('.ceegos-categories')) {
+    const welders = document.createElement('a');
+    welders.href = 'welding.html';
+    welders.textContent = ro ? 'Aparate de sudură' : 'Сварочные аппараты';
+    nav.append(welders);
+  }
   const panel = nav.parentElement;
   const toggle = document.querySelector('.he-toggle') || document.createElement('button');
   if (!toggle.isConnected) {
@@ -160,7 +166,7 @@
   window.addEventListener('hashchange', selectCategory);
   nav.addEventListener('click', event => {
     const link = event.target.closest('a');
-    if (link && link.hash === location.hash && !event.ctrlKey && !event.metaKey) {
+    if (link && link.hash && link.hash === location.hash && !event.ctrlKey && !event.metaKey) {
       event.preventDefault();
       selectCategory();
     }
