@@ -13,3 +13,6 @@
 #visit .entrance{display:block;margin:0 0 20px;border-radius:10px;overflow:hidden}
 #visit .entrance img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 56%}
 @media(max-width:780px){#visit .visit-grid{grid-template-columns:1fr}#visit iframe{min-height:315px}#visit .routes a{padding-inline:10px;font-size:15px}}
+#visit .entrance{position:relative}
+#visit .entrance span{position:absolute;bottom:10px;right:10px;padding:6px 11px;border-radius:6px;color:white;background:#121416dc;font-size:13px;font-weight:600}
+#visit .entrance:is(:hover,:focus-visible) span{background:#ff791f;color:#141619}
