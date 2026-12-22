@@ -70,7 +70,34 @@
     toggle.setAttribute('aria-expanded', String(!open));
   });
 
+  const lifts = document.getElementById('maha-lifts');
+  const typeLinks = new Map();
+  if (lifts) {
+    const menu = document.createElement('nav');
+    menu.className = 'maha-lift-types';
+    menu.setAttribute('aria-label', ro ? 'Tipuri de elevatoare' : 'Типы подъёмников');
+    // Both catalog languages include the same Russian subgroup metadata.
+    const types = [
+      ['-two', 'Двухстоечные', 'Cu două coloane', 'двухстоечные'],
+      ['-four', 'Четырёхстоечные', 'Cu patru coloane', 'четырёхстоечные'],
+      ['-scissor', 'Ножничные', 'Tip foarfecă', 'ножни'],
+      ['-inground', 'Заглублённые', 'Îngropate', 'заглублённые'],
+      ['-mobile', 'Мобильные колонны', 'Coloane mobile', 'подъёмные колонны'],
+      ['', 'Все модели', 'Toate modelele', ''],
+    ];
+    for (const [suffix, ruLabel, roLabel, term] of types) {
+      const link = document.createElement('a');
+      link.href = '#' + lifts.id + suffix;
+      if (suffix) link.id = lifts.id + suffix;
+      link.textContent = ro ? roLabel : ruLabel;
+      typeLinks.set(link.hash, {link, term});
+      menu.append(link);
+    }
+    lifts.querySelector('.maha-title').after(menu);
+  }
+
   let selected;
+  let liftTerm;
   function filter() {
     const words = search.value.trim().split(/\s+/).map(normalize).filter(Boolean);
     const query = words.length;
@@ -82,11 +109,13 @@
       }
       let visible = false;
       for (const {group, cards} of item.groups) {
-        for (const {card, terms} of cards) card.hidden = !words.every(word => terms.includes(word));
+        const excluded = liftTerm && item.section === lifts &&
+          !group.querySelector('h3').dataset.ru.toLowerCase().includes(liftTerm);
+        for (const {card, terms} of cards) card.hidden = excluded || !words.every(word => terms.includes(word));
         group.hidden = !cards.some(({card}) => !card.hidden);
         visible ||= !group.hidden;
       }
-      item.section.hidden = !visible;
+      item.section.hidden = !visible && !(selected && item.section === lifts);
       found ||= visible;
     }
     empty.hidden = found;
@@ -96,6 +125,11 @@
   function selectCategory(event) {
     const target = document.getElementById(location.hash.slice(1));
     selected = target && sections.find(item => item.link.hash === location.hash || item.section.contains(target));
+    liftTerm = typeLinks.get(location.hash)?.term;
+    for (const {link, term} of typeLinks.values()) {
+      if (term === (liftTerm || '')) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
     toggle.classList.toggle('gt-filter-active', Boolean(selected));
     toggle.setAttribute('aria-expanded', String(!selected));
     all.hidden = !selected;
@@ -117,7 +151,7 @@
         window.addEventListener('load', () => requestAnimationFrame(showBanner), {once:true});
       }
     }
-    else if (selected) (target === selected.section ? toggle : target).scrollIntoView({block:'start', behavior:'instant'});
+    else if (selected) (target === selected.section || liftTerm ? toggle : target).scrollIntoView({block:'start', behavior:'instant'});
     else if (event && !location.hash) window.scrollTo({top:0, behavior:'instant'});
   }
 

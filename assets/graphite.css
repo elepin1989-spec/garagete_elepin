@@ -159,3 +159,7 @@ button.gt-filter-button.gt-filter-active {
 .gt-home .cases-section .case-card img {width:calc(100% + 40px);max-width:none;margin:0 -20px;aspect-ratio:1.75;object-fit:contain;background:#fff}
 .gt-home .cases-section .case-card span {margin:0;color:#ffbc91}
 .gt-home .cases-section .case-card h3 {color:white;margin:0}
+
+.maha-lift-types {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+.maha-lift-types a {display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:5px;background:#303235;color:white;font-weight:bold}
+.maha-lift-types a:is(:hover,:focus-visible,[aria-current]) {background:#ff751f;color:#171719}
