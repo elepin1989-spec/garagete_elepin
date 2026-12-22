@@ -41,7 +41,13 @@
 <link rel="stylesheet" href="../assets/support.css"/>
 <link rel="stylesheet" href="../assets/planning.css?v=aligned"/>
 <style>.gt-home .site-header a.gt-phone[href^="tel:"]{color:#ff812b!important;border-color:currentColor!important;background:#202224!important}.gt-home .site-header a.gt-phone[href^="tel:"]:hover{color:#ffa565!important}</style>
-</head>
+<style>
+.category-grid .maha-tile{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;background:#ededed}
+.category-grid .maha-tile img{min-height:0;object-fit:cover}
+.category-grid .maha-tile[href$="maha-emissions"] img{object-fit:contain;background:white}
+.category-grid .maha-tile strong{position:relative;align-items:center;background:linear-gradient(#242628,#191b1c);padding:3.5% 5% 5%}
+@media(max-width:650px){.category-grid .maha-tile strong{overflow-wrap:anywhere}}
+</style></head>
 <body class="gt-home">
 <header class="site-header" id="top">
 <div class="container nav-wrap">
@@ -62,9 +68,13 @@
 <a href="#lift-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21V3m20 18V3M1 21h5m12 0h5M5 15v-4l3-5h8l3 5v4zM5 11h14M8 15v2m8-2v2"/></svg>Elevatoare</a>
 <a href="#balance-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21v-4m14 4v-4M12 2a8 8 0 1 0 .01 0M12 7a3 3 0 1 0 .01 0"/></svg>Echilibrare</a>
 <a href="#tyre-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3H7C0 3 0 21 7 21h10c7 0 7-18 0-18zm7 0c-7 0-7 18 0 18M9 3C3 3 3 21 9 21"/></svg>Vulcanizare</a>
-<a href="maha.html#maha-inspection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17V4h18v13zM1 20h22M5 11h3l2-4 4 7 2-3h3"/></svg>Diagnosticare</a>
+<a href="hunter.html#hunter-inspection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17V4h18v13zM1 20h22M5 11h3l2-4 4 7 2-3h3"/></svg>Diagnosticare rapidă Hunter</a>
 <a href="mzb.html"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="10" width="20" height="9" rx="4"/><path d="M6 19v2m12-2v2M6 10V5h6v5m3 0V3h4v7M5 3h8"/></svg>Compresoare de aer</a>
 <a href="maha.html#maha-brakes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3a9 9 0 1 0 8 12M12 9a3 3 0 1 0 .01 0M16 3v8h6c0-4-2-7-6-8z"/></svg>Standuri de frânare</a>
+<a href="maha.html#maha-inspection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 17V4h20v13H2ZM8 21h8M12 17v4M5 11h3l2-4 4 7 2-3h3"/></svg>Diagnosticarea vehiculelor</a>
+<a href="maha.html#maha-performance"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19a10 10 0 1 1 16 0H4ZM12 15l5-6M6 13H4M12 7V5M18 13h2"/></svg>Măsurarea puterii</a>
+<a href="maha.html#maha-emissions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9h5l4-3v12l-4-3H2zM14 8h4a3 3 0 1 0-3-3M14 12h8M14 16h4a3 3 0 1 1-3 3"/></svg>Controlul emisiilor</a>
+<a href="maha.html#maha-headlights"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5q10 0 10 7t-10 7Q9 12 12 5ZM8 6 2 8m6 2-6 2m6 2-6 2m6 2-6 2"/></svg>Verificarea farurilor</a>
 <h2 id="brands">Mărci</h2>
 <a class="wordmark" href="hunter.html">Hunter</a>
 <a class="wordmark" href="maha.html">MAHA</a>
@@ -107,10 +117,14 @@
 <div class="category-grid"><a class="studio-card" href="hunter.html#hunter-alignment"><img src="../assets/graphite/hunter-hawkeye.webp" alt=""><strong>Geometrie roți</strong></a>
 <a class="studio-card" href="#balance-brands"><img src="../assets/graphite/hunter-road-force.webp" alt=""><strong>Echilibrare</strong></a>
 <a class="studio-card" href="#tyre-brands"><img src="../assets/graphite/hunter-revolution.webp" alt=""><strong>Vulcanizare</strong></a>
-<a href="maha.html#maha-inspection"><img src="../assets/graphite/workshop.webp" alt=""><strong>Diagnosticare</strong></a>
+<a href="hunter.html#hunter-inspection"><img src="../assets/graphite/workshop.webp" alt=""><strong>Diagnosticare rapidă Hunter</strong></a>
 <a href="#lift-brands"><img src="../assets/graphite/lifts.webp" alt=""><strong>Elevatoare</strong></a>
 <a class="studio-card" style="background:white" href="mzb.html"><img style="object-fit:contain" src="../assets/mzb/130.jpg" alt=""><strong style="background:#262829">Compresoare de aer</strong></a>
-<a href="maha.html#maha-brakes"><img src="../assets/graphite/brakes.webp" alt=""><strong>Standuri de frânare</strong></a></div></section></div></div>
+<a href="maha.html#maha-brakes"><img src="../assets/graphite/brakes.webp" alt=""><strong>Standuri de frânare</strong></a>
+<a class="maha-tile" href="maha.html#maha-inspection"><img loading="lazy" src="../assets/maha/p1956.webp" alt="MAHA MTL 15"><strong>Diagnosticarea vehiculelor</strong></a>
+<a class="maha-tile" href="maha.html#maha-performance"><img loading="lazy" src="../assets/maha/p27452.webp" alt="MAHA MSR 5000"><strong>Măsurarea puterii</strong></a>
+<a class="maha-tile" href="maha.html#maha-emissions"><img loading="lazy" src="../assets/maha/p25333.webp" alt="MAHA MCT CT"><strong>Controlul emisiilor</strong></a>
+<a class="maha-tile" href="maha.html#maha-headlights"><img loading="lazy" src="../assets/maha/p27475.webp" alt="MAHA MLT 3000 2.0"><strong>Verificarea farurilor</strong></a></div></section></div></div>
 <div class="gt-catalog"><section class="lift-chooser wheel-choice" id="tyre-brands"><h2>Mașini de dejantat</h2><div class="lift-options"><article class="lift-option"><img loading="lazy" src="../assets/graphite/hunter-revolution.webp" alt="Hunter"><div class="lift-copy"><h3>Hunter</h3><a href="hunter.html#hunter-tyre">Vezi modelele →</a></div></article>
 <article class="lift-option"><img loading="lazy" src="../assets/trommelberg/1887ITR.webp" alt="Trommelberg"><div class="lift-copy"><h3>Trommelberg</h3><a href="trommelberg.html#tyre">Vezi modelele →</a></div></article>
 </div></section>
@@ -246,5 +260,5 @@
 </footer>
 <script src="../assets/site-config.js"></script><script src="../assets/app.js?v=catalog-v4"></script>
 <script defer="True" src="../assets/analytics.js"></script><script defer src="../assets/graphite/search-ro.js?v=catalog-v4"></script><script defer src="../assets/mzb/search-ro.js"></script>
-<script defer src="../assets/trommelberg/search-ro.js"></script><script defer src="../assets/graphite/search.js?v=catalog-v4"></script></body>
+<script defer src="../assets/trommelberg/search-ro.js"></script><script defer src="../assets/maha/home-ro.js"></script><script defer src="../assets/graphite/search.js?v=catalog-v4"></script></body>
 </html>
