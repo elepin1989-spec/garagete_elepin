@@ -1,9 +1,9 @@
 (() => {
-  const modal = document.querySelector('#modal');
-  const query = modal.querySelector('#query');
-  const cards = [...modal.querySelectorAll('.model')];
+  const section = document.querySelector('#models');
+  const query = section.querySelector('#query');
+  const cards = [...section.querySelectorAll('.model')];
   const tiles = [...document.querySelectorAll('.tile')];
-  const pdf = modal.querySelector('#pdf');
+  const pdf = section.querySelector('#pdf');
   const ro = document.documentElement.lang === 'ro';
   const normalize = value => value.toLowerCase().replace(/[\s.\-\/]/g,'');
   let category;
@@ -15,7 +15,7 @@
         !normalize(card.dataset.model).includes(term);
       if (!card.hidden) matches++;
     }
-    modal.querySelector('#empty').hidden = matches > 0;
+    section.querySelector('#empty').hidden = matches > 0;
   }
   function render() {
     const hash = location.hash.slice(1);
@@ -23,39 +23,30 @@
     category = model?.dataset.group || hash;
     const tile = tiles.find(link => link.hash === '#' + category);
     if (!tile && hash !== 'all') {
-      if (modal.open) modal.close();
+      section.hidden = true;
+      tiles.forEach(item => item.removeAttribute('aria-current'));
       return;
     }
     if (!tile) category = '';
-    modal.querySelector('h2').textContent = tile?.dataset.title ||
+    section.querySelector('h2').textContent = tile?.dataset.title ||
       (ro ? 'Toate modelele CEEGOS' : 'Все модели CEEGOS');
     pdf.hidden = !tile;
     if (tile) pdf.href = tile.dataset.pdf;
     query.value = '';
     filter();
-    if (!modal.open) modal.showModal();
-    modal.scrollTop = 0;
-    if (model) requestAnimationFrame(() => model.scrollIntoView({block:'center',behavior:'instant'}));
-  }
-  function close() {
-    if (history.state?.ceegosModal) history.back();
-    else {
-      history.replaceState(null,'','#catalog');
-      modal.close();
-      document.querySelector('#catalog').scrollIntoView();
+    section.hidden = false;
+    for (const item of tiles) {
+      if (item === tile) item.setAttribute('aria-current', 'true');
+      else item.removeAttribute('aria-current');
     }
+    (model || section).scrollIntoView({block: model ? 'center' : 'start'});
   }
+  query.oninput = filter;
   for (const link of [...tiles, ...document.querySelectorAll('a[href="#all"]')]) {
     link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      history.pushState({ceegosModal:true},'',link.hash);
-      window.dispatchEvent(new Event('hashchange'));
+      if (link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey) render();
     });
   }
-  modal.querySelector('.close').onclick = close;
-  modal.oncancel = event => { event.preventDefault(); close(); };
-  query.oninput = () => {filter(); modal.scrollTop = 0;};
   window.addEventListener('hashchange', render);
   render();
 })();
