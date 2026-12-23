@@ -31,9 +31,11 @@
     const hash = location.hash.slice(1);
     const target = document.getElementById(hash);
     const model = target?.closest('.maha-card');
-    const lifts = find('#maha-lifts');
-    const kind = hash.startsWith('maha-lifts-') ? hash.slice(11) : '';
-    const selected = kind ? lifts : target?.closest('.maha-group');
+    const root = groups.find(group => group.querySelector('.mx-types') && hash.startsWith(group.id+'-'));
+    const kind = root ? hash.slice(root.id.length+1) : '';
+    const selected = root || target?.closest('.maha-group');
+    const matchesType = card => !kind || kind === 'all' ||
+      card.closest('[data-type]')?.dataset.type.split(' ').includes(kind);
     const home = !selected && hash !== 'all';
     find('.mx-hero').hidden = find('#catalog').hidden = !home;
     find('.maha-page > .container').hidden = home;
@@ -45,25 +47,26 @@
     }
     const back = find('.mx-back');
     const ro = document.documentElement.lang === 'ro';
-    back.href = kind || model && selected === lifts ? '#maha-lifts' : '#catalog';
-    back.textContent = back.hash === '#maha-lifts' ? (ro ? '← Tipuri de elevatoare' : '← Типы подъёмников') : (ro ? '← Toate categoriile' : '← Все категории');
+    const types = selected?.querySelector('.mx-types');
+    const nested = types && (kind || model);
+    back.href = nested ? '#'+selected.id : '#catalog';
+    back.textContent = nested ? '← '+selected.querySelector('h2').textContent :
+      (ro ? '← Toate categoriile' : '← Все категории');
     const words = input.value.split(/\s+/).map(normalize).filter(Boolean);
-    const chooser = hash === 'maha-lifts' && !words.length;
-    find('.mx-types').hidden = !chooser;
-    find('.mx-more').hidden = selected !== lifts;
+    const chooser = types && !nested && !words.length;
+    list('.mx-types').forEach(menu => menu.hidden = menu !== types || !chooser);
+    list('.mx-more').forEach(menu => menu.hidden = menu.parentElement !== selected || kind === 'all');
     const exactModel = words.length && entries.some(e => (!selected || e.group === selected) &&
-      (!kind || kind === 'all' || e.el.dataset.type?.split(' ').includes(kind)) &&
-      e.cards.some(([card]) => normalize(card.dataset.model).includes(words.join(''))));
+      e.cards.some(([card]) => matchesType(card) && normalize(card.dataset.model).includes(words.join(''))));
     let total = 0;
     for (const group of groups) {
       let found = false;
       for (const e of entries) {
         if (e.group !== group) continue;
-        const eligible = (!selected || selected === group) && !chooser &&
-          (!kind || kind==='all' || e.el.dataset.type?.split(' ').includes(kind));
+        const eligible = (!selected || selected === group) && !chooser;
         let matches = 0;
         for (const [card,text] of e.cards) {
-          card.hidden = !eligible || (exactModel ? !normalize(card.dataset.model).includes(words.join('')) :
+          card.hidden = !eligible || !matchesType(card) || (exactModel ? !normalize(card.dataset.model).includes(words.join('')) :
             !words.every(word => text.includes(word)));
           if (!card.hidden) matches++;
         }
@@ -71,9 +74,9 @@
         found ||= !!matches;
         total += matches;
       }
-      group.hidden = !found && !(chooser && group === lifts);
+      group.hidden = !found && !(chooser && group === selected);
     }
-    find('.maha-empty').hidden = chooser || !!total;
+    find('.maha-empty').hidden = !!chooser || !!total;
     list('.maha-nav a').forEach(a => {
       if (a.hash.slice(1) === selected?.id) a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');

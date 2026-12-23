@@ -71,3 +71,7 @@ body .maha-page{background:#191b1d;color:white;min-height:75vh;font-family:Arial
 .maha-page .maha-nav a:hover{border-color:#ff781f}
 .mx-detail .maha-detail-intro>div,.mx-stats>div{overflow-wrap:anywhere;min-width:0}
 @media(max-width:680px){.mx-hero h1{font-size:9vw}.mx-types{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mx-types span{font-size:clamp(13px,3.55vw,19px);line-height:1.2;padding:12px 6px;gap:2px;overflow-wrap:anywhere}.mx-types i{font-size:16px}.mx-types img{aspect-ratio:1.12}.mx-more a{font-size:14px;padding:10px}}
+.mx-brake a{display:flex;flex-direction:column}
+.mx-brake span{flex:1;line-height:1.15}
+.mx-brake img{object-fit:contain}
+@media(max-width:680px){.mx-brake span{overflow-wrap:anywhere;hyphens:auto}.mx-brake i{display:none}}
