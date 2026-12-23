@@ -1,0 +1,73 @@
+.maha-page [hidden]{display:none!important}
+body .maha-page{background:#191b1d;color:white;min-height:75vh;font-family:Arial,sans-serif}
+.mx-hero{background:linear-gradient(90deg,#101316 28%,#101316e6 38%,#10131644 63%,#10131605),linear-gradient(0deg,#10131655,transparent 42%),url(b3.webp) right 54%/72% auto no-repeat #101316;padding:5vw 6%}
+.mx-logo,.mx-buttons,.mx-title,.mx-tiles span,.mx-more,.mx-film div{display:flex;align-items:center;gap:12px}
+.mx-logo{font-weight:bold;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+.mx-logo img{width:130px}
+.mx-logo span:before{content:'';display:inline-block;width:23px;height:15px;background:linear-gradient(#000 33%,#e02d32 33% 66%,#ffc442 66%);margin-right:9px;vertical-align:-3px}
+.mx-hero h1{font:bold clamp(46px,4.6vw,98px)/1.01 Arial;letter-spacing:-.055em;margin:32px 0 22px;color:#fff}
+.mx-hero h1 span,.mx-tiles i,.mx-title a,.mx-back,.mx-kind{color:#ff812e}
+.mx-hero p{font-size:clamp(17px,1.32vw,26px);line-height:1.45;color:#e2e4e6;max-width:26em}
+.mx-buttons{margin-top:32px}
+.mx-buttons a,.mx-more a,.mx-film button,.mx-film select{padding:14px 17px;font-weight:bold;font-size:15px;border-radius:6px;border:1px solid #ffffff80;color:white}
+.mx-buttons a:first-child,.mx-buttons a:hover,.mx-more a:hover{background:#ff781f;color:#141517;border-color:#ff781f}
+.mx-land{padding:50px 6% 62px;scroll-margin-top:72px}
+.mx-title,.mx-tiles span{justify-content:space-between}
+.mx-title{margin-bottom:26px;font-weight:bold}
+.mx-title h2{font-size:clamp(32px,3vw,60px);letter-spacing:-.045em;margin:0;color:white}
+.mx-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.mx-tiles a{background:#25282b;border-radius:12px;border:1px solid #44474a;overflow:hidden;transition:.2s;color:white}
+.mx-tiles a:hover,.maha-page .maha-card:hover{border-color:#ff781f;transform:translateY(-3px)}
+.mx-tiles img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover}
+.mx-tiles span{padding:18px 5%;font-weight:bold;font-size:clamp(18px,1.52vw,34px);letter-spacing:-.035em}
+.mx-tiles i{font:normal 30px/1 Arial}
+.mx-types img{object-fit:contain;background:white;aspect-ratio:1.55}
+.mx-more{flex-wrap:wrap;margin:22px 0}
+.mx-back{display:inline-block;margin-top:24px;font-weight:700}
+.maha-page>.container{width:88%;max-width:1550px;padding-bottom:50px}
+.maha-page .maha-card{transition:.2s;scroll-margin-top:95px}
+.maha-page .maha-card:target{outline:2px solid #ff781f}
+.maha-page .maha-card-body{padding:21px}
+.maha-page .maha-grid{gap:22px}
+.maha-page .maha-photo img{height:clamp(190px,17vw,330px)}
+.maha-page .maha-card h4{font-size:1.45rem}
+.maha-page .maha-card-actions{justify-content:space-between;padding-top:12px}
+.maha-page .maha-code{display:none}
+.maha-page .maha-subgroup h3{color:white}
+.maha-page .maha-search input{min-height:44px}
+.mx-detail main.maha-detail-main{width:90%;max-width:1600px}
+.mx-detail .maha-detail-intro{padding:0;overflow:hidden;gap:0;border-radius:16px}
+.mx-detail .maha-detail-intro>div{padding:clamp(20px,3vw,54px)}
+.mx-detail .maha-detail-intro figure{padding:0;margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-radius:0}
+.mx-detail .maha-detail-intro figure>img{width:100%;height:auto;max-height:540px;object-fit:contain}
+.mx-detail .maha-detail-intro h1{margin:15px 0;overflow-wrap:anywhere}
+.mx-kind{font-weight:700;font-size:.88rem}
+.mx-thumbs,.mx-stats{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px}
+.mx-thumbs button{padding:2px;border:2px solid #ddd;border-radius:7px;background:white;cursor:pointer}
+.mx-thumbs button[aria-pressed=true]{border-color:#ff781f}
+.mx-thumbs button img{width:clamp(42px,4vw,78px);height:43px;object-fit:contain}
+.mx-stats{justify-content:start;padding:0;gap:18px}
+.mx-stats dt{font-size:.86rem}
+.mx-stats dd{margin:0;font-weight:bold;color:#ff994d;font-size:1.15rem}
+.mx-film{padding:26px 0;text-align:center}
+.mx-film video{display:block;width:100%;aspect-ratio:16/9;background:black;max-height:68vh}
+.mx-film div{justify-content:center;margin-top:14px}
+.mx-film button,.mx-film select{background:#212427;cursor:pointer;padding:10px;max-width:65%}
+.mx-film button{font-size:25px;line-height:1;width:46px}
+@media(max-width:1000px){.mx-tiles{grid-template-columns:1fr 1fr}.mx-hero{background-size:cover,cover,auto 100%;background-position:center,center,55% center}}
+@media(max-width:680px){
+.mx-hero{background:linear-gradient(0deg,#101316 53%,transparent 80%),url(b3.webp) top center/100% auto no-repeat,#101316;padding:51vw 5% 30px}
+.mx-logo img{width:96px}.mx-logo{font-size:10px}.mx-hero h1{font-size:9.3vw;margin:20px 0 14px}.mx-hero p{font-size:15px;margin:0}.mx-buttons{gap:8px;margin-top:22px;align-items:stretch}.mx-buttons a{font-size:13px;text-align:center;padding:14px 10px;flex:1;display:grid;place-items:center}
+.mx-land{padding:32px 5%}.mx-title{display:block;margin-bottom:16px}.mx-title a{display:inline-block;font-size:14px;margin-top:12px}.mx-tiles{grid-template-columns:1fr;gap:16px}.mx-tiles span{font-size:20px;padding:14px 16px}.mx-title h2{font-size:29px}
+.maha-page>.container{width:90%}.maha-page .maha-search{width:100%}.mx-detail .maha-detail-intro figure{order:-1}
+}
+.maha-page .maha-card{background:#292c2f;color:#fff}
+.maha-page .maha-card:is(:hover,:focus-within,:target){outline:2px solid #ff781f}
+.maha-page .maha-card .maha-description,.maha-page .maha-specs dt{color:#d0d4d9}
+.maha-page .maha-specs div{border-color:#ffffff25}
+.maha-page .maha-detail-link,.maha-page .maha-empty{color:#ffab69}
+.maha-page .maha-card h4 a{color:white}
+.maha-page .maha-nav a:not([aria-current]){background:#2d3033;color:#fff;border-color:#505356}
+.maha-page .maha-nav a:hover{border-color:#ff781f}
+.mx-detail .maha-detail-intro>div,.mx-stats>div{overflow-wrap:anywhere;min-width:0}
+@media(max-width:680px){.mx-hero h1{font-size:9vw}.mx-types{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mx-types span{font-size:clamp(13px,3.55vw,19px);line-height:1.2;padding:12px 6px;gap:2px;overflow-wrap:anywhere}.mx-types i{font-size:16px}.mx-types img{aspect-ratio:1.12}.mx-more a{font-size:14px;padding:10px}}
