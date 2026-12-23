@@ -8,5 +8,5 @@ window.GT_CONFIG = {
   "address": "Mun. Chisinau, s. Stauceni, str. A. Mateevici 99/A",
   "domain": "https://garagetech.md",
   "eurToMdl": 20,
-  "gaId": ""
+  "gaId": "G-GNX8TGBFDF"
 };
