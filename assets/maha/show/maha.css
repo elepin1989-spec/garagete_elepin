@@ -75,3 +75,6 @@ body .maha-page{background:#191b1d;color:white;min-height:75vh;font-family:Arial
 .mx-brake span{flex:1;line-height:1.15}
 .mx-brake img{object-fit:contain}
 @media(max-width:680px){.mx-brake span{overflow-wrap:anywhere;hyphens:auto}.mx-brake i{display:none}}
+@media(min-width:1200px){.mx-emissions{grid-template-columns:repeat(4,minmax(0,1fr))}.mx-emissions span{font-size:clamp(18px,1.34vw,27px)}}
+@media(max-width:1199px){.mx-emissions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mx-emissions span{hyphens:auto;overflow-wrap:anywhere}
