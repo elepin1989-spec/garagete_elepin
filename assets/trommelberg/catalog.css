@@ -54,12 +54,12 @@ a:hover,.tabs a:hover,article a:hover h3{color:var(--o)}
 article a{display:block}
 article img{transition:transform .2s}
 article a:hover img{transform:scale(1.05)}
-article:target h3,.source,.return{color:var(--o)}
+article:target h3,.spec-link,.return{color:var(--o)}
 article,.group{scroll-margin-top:90px}
 .hero{min-height:365px}
 .hero .btn{font-size:clamp(13px,1.2vw,16px);padding:15px 1.35vw}
 .hero .studio img:first-child{right:46%}
-.phone a:hover,.source:hover,.return:hover{color:white}
+.phone a:hover,.spec-link:hover,.return:hover{color:white}
 .product{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding-top:50px}
 .product h1{font-size:clamp(38px,5vw,88px)}
 .product figure{height:38vw}
@@ -88,3 +88,8 @@ dt{color:#ced1d4}dd{text-align:right;font-weight:bold}
  .logo{font-size:18px}
 }
 .line{scroll-margin-top:75px}.group section{display:flow-root}.group:target{scroll-margin-top:90px}
+.product dl{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);line-height:1.4;overflow-wrap:anywhere}
+.product dt{padding-right:12px}
+.product dd{font-weight:700}
+.spec-link{display:none}
+@media(max-width:800px){.spec-link{display:block;text-align:center;font-weight:bold}.product dl{font-size:15px}}
