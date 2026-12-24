@@ -17,34 +17,34 @@ window.gtCatalog.unshift(...[
   ],
   [
     "Trommelberg 1887ITR · Автомат",
-    "trommelberg.html#1887ITR"
+    "trommelberg/1887itr.html"
   ],
   [
     "Trommelberg 1885 · Автомат",
-    "trommelberg.html#1885"
+    "trommelberg/1885.html"
   ],
   [
     "Trommelberg 1850B · Полуавтомат",
-    "trommelberg.html#1850B"
+    "trommelberg/1850b.html"
   ],
   [
     "Trommelberg 1590 · Грузовой станок",
-    "trommelberg.html#1590"
+    "trommelberg/1590.html"
   ],
   [
     "Trommelberg PL1390H · Аксессуар · «Третья рука»",
-    "trommelberg.html#PL1390H"
+    "trommelberg/pl1390h.html"
   ],
   [
     "Trommelberg CB1990B · Автоввод данных",
-    "trommelberg.html#CB1990B"
+    "trommelberg/cb1990b.html"
   ],
   [
     "Trommelberg CB1950B · Балансировочные стенды",
-    "trommelberg.html#CB1950B"
+    "trommelberg/cb1950b.html"
   ],
   [
     "Trommelberg CB1448 · Для тяжёлых колёс",
-    "trommelberg.html#CB1448"
+    "trommelberg/cb1448.html"
   ]
 ]);

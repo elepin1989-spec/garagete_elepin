@@ -19,8 +19,8 @@
 <link href="assets/improvements.css" rel="stylesheet"/><link href="https://garagetech.md/index.html" hreflang="ru" rel="alternate"/><link href="https://garagetech.md/ro/index.html" hreflang="ro" rel="alternate"/><link href="https://garagetech.md/index.html" hreflang="x-default" rel="alternate"/><link href="https://garagetech.md/index.html" rel="canonical"/><meta content="ru_MD" property="og:locale"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "GarageTech Moldova", "legalName": "\"Protrack\" SRL", "url": "https://garagetech.md", "telephone": "+37378222266", "email": "logistic.protrack@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "str. A. Mateevici 99/A", "addressLocality": "Stauceni", "addressRegion": "Chisinau", "addressCountry": "MD"}}</script>
 <style>.gt-company-contact{display:flex;flex-wrap:wrap;gap:.55rem 1rem;align-items:center;overflow-wrap:anywhere}.gt-contact-strip{padding:1rem;background:#17212b;color:#fff}.gt-contact-strip a{color:#fff;text-decoration:underline}.site-footer .gt-company-contact{display:grid;gap:.35rem}</style>
 <link rel="stylesheet" href="assets/graphite.css"/>
-<link rel="stylesheet" href="assets/carousel.css?v=equipment-hover"/>
-<script defer src="assets/carousel.js?v=shop2"></script>
+
+
 <style>
 .selectors button,.selectors .indicator{width:20%}
 .selectors button.wordmark{font-size:2.8cqw}
@@ -47,88 +47,38 @@
 .category-grid .maha-tile[href$="maha-emissions"] img{object-fit:contain;background:white}
 .category-grid .maha-tile strong{position:relative;align-items:center;background:linear-gradient(#242628,#191b1c);padding:3.5% 5% 5%}
 @media(max-width:650px){.category-grid .maha-tile strong{overflow-wrap:anywhere}}
-</style></head>
+</style><link rel="stylesheet" href="assets/storefront.css">
+<script defer src="assets/storefront.js"></script></head>
 <body class="gt-home">
-<header class="site-header" id="top">
-<div class="container nav-wrap">
-<a aria-label="GarageTech Moldova home" class="brand" href="#top">
-<span class="brand-mark">GT</span>
-<span class="brand-text">
-<strong>GarageTech</strong>
-<small>Moldova</small>
-</span>
-</a>
-<form role="search" id="gt-search"><input id="gt-query" type="search" aria-label="Поиск по модели или категории" placeholder="Поиск по модели или категории" autocomplete="off"/><button aria-label="Найти" type="submit"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><div class="gt-results" id="gt-results" hidden></div></form><a class="shop-jump" href="#catalog">☰ Каталог</a><div class="gt-switch"><a href="index.html" lang="ru" hreflang="ru" aria-current="page">RU</a> / <a href="ro/index.html" lang="ro" hreflang="ro" >RO</a></div><a class="gt-phone" href="tel:+37378222266"><span aria-hidden="true">☎</span> +373 78 2222 66</a>
-</div>
+<header id="top" class="store-head">
+<a class="store-logo" href="#top">GarageTech<small>MOLDOVA</small></a>
+<nav id="store-nav"><a href="#equipment">Оборудование</a><a href="#brands">Бренды</a><a href="#service">Сервис</a><a href="#visit">Как нас найти</a></nav>
+<a class="store-phone" href="tel:+37378222266">+373 78 2222 66</a>
+<div class="gt-switch"><a href="ro/index.html" hreflang="ro" lang="ro">RO</a></div>
+<button class="store-menu" aria-expanded="false" aria-controls="store-nav" aria-label="Меню">☰</button>
 </header>
 <main>
-<div class="shop-grid"><aside class="shop-side" id="catalog">
-<h2>Каталог</h2>
-<a href="hunter.html#hunter-alignment"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h4v12H3zM17 6h4v12h-4zM7 12h10"/></svg>Развал-схождение</a>
-<a href="hunter/ultimate-adas.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v12M6 12h12M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg>Система ADAS</a>
-<a href="#lift-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21V3m20 18V3M1 21h5m12 0h5M5 15v-4l3-5h8l3 5v4zM5 11h14M8 15v2m8-2v2"/></svg>Автоподъёмники</a>
-<a href="#balance-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21v-4m14 4v-4M12 2a8 8 0 1 0 .01 0M12 7a3 3 0 1 0 .01 0"/></svg>Балансировочные стенды</a>
-<a href="#tyre-brands"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3H7C0 3 0 21 7 21h10c7 0 7-18 0-18zm7 0c-7 0-7 18 0 18M9 3C3 3 3 21 9 21"/></svg>Шиномонтажные станки</a>
-<a href="hunter.html#hunter-inspection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17V4h18v13zM1 20h22M5 11h3l2-4 4 7 2-3h3"/></svg>Экспресс-диагностика Hunter</a>
-<a href="maha.html#maha-brakes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3a9 9 0 1 0 8 12M12 9a3 3 0 1 0 .01 0M16 3v8h6c0-4-2-7-6-8z"/></svg>Тормозные стенды</a>
-<a href="maha.html#maha-inspection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 17V4h20v13H2ZM8 21h8M12 17v4M5 11h3l2-4 4 7 2-3h3"/></svg>Диагностика автомобиля</a>
-<a href="maha.html#maha-performance"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19a10 10 0 1 1 16 0H4ZM12 15l5-6M6 13H4M12 7V5M18 13h2"/></svg>Измерение мощности</a>
-<a href="maha.html#maha-emissions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9h5l4-3v12l-4-3H2zM14 8h4a3 3 0 1 0-3-3M14 12h8M14 16h4a3 3 0 1 1-3 3"/></svg>Контроль выбросов</a>
-<a href="maha.html#maha-headlights"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5q10 0 10 7t-10 7Q9 12 12 5ZM8 6 2 8m6 2-6 2m6 2-6 2m6 2-6 2"/></svg>Проверка фар</a>
-
-<a href="mzb.html"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="10" width="20" height="9" rx="4"/><path d="M6 19v2m12-2v2M6 10V5h6v5m3 0V3h4v7M5 3h8"/></svg>Воздушные компрессоры</a>
-<h2 id="brands">Бренды</h2>
-<a class="wordmark" href="hunter.html">Hunter</a>
-<a class="wordmark" href="maha.html">MAHA</a>
-<a class="wordmark" href="trommelberg.html" style="container-type:inline-size;white-space:nowrap"><span style="font-size:min(11cqi,clamp(21px,2vw,34px))">Trommelberg</span></a>
-<a class="wordmark" href="mzb.html">MZB</a>
-<a class="wordmark" href="ceegos.html">CEEGOS</a>
-</aside>
-<div class="showcase">
-<section class="gt-hero" aria-label="Оборудование по брендам">
-<div class="stage"><article class="panel panel-0" >
-<img src="assets/banners/hunter.webp" alt="" fetchpriority="high"/>
-<div class="panel-copy"><strong class="wordmark">Hunter</strong>
-<h1 data-ru="Оборудование для вашего автосервиса в Молдове" data-ro="Echipamente pentru service-ul auto din Moldova">Оборудование для вашего автосервиса в Молдове</h1>
-<a class="gt-action" href="hunter.html">Смотреть модели →</a></div></article>
-<article class="panel panel-1" inert aria-hidden="true">
-<img src="assets/banners/maha.webp" alt="" />
-<div class="panel-copy"><strong class="wordmark">MAHA</strong>
-<h2>Автоподъёмники для СТО</h2>
-<a class="gt-action" href="maha.html">Смотреть модели →</a></div></article>
-<article class="panel panel-2" inert aria-hidden="true">
-<img src="assets/banners/ceegos.webp" alt="" />
-<div class="panel-copy"><strong class="wordmark">CEEGOS</strong>
-<h2>L-2040</h2><div>Двухстоечный автоподъёмник</div>
-<a class="gt-action" href="ceegos.html">Смотреть модели →</a></div></article>
-<article class="panel panel-2" inert aria-hidden="true">
-<img style="object-fit:contain;background:white;width:52%" src="assets/mzb/124.jpg" alt="">
-<div class="panel-copy"><strong class="wordmark">MZB</strong><h2>W-0.9/8</h2><div>Воздушные компрессоры</div>
-<a class="gt-action" href="mzb.html">Смотреть модели →</a></div></article>
-<article class="panel panel-2 tb-slide" inert aria-hidden="true">
-<img src="assets/trommelberg/1887ITR.webp" alt="">
-<div class="panel-copy"><strong class="wordmark">Trommelberg</strong><h2>1887ITR</h2><div>Шиномонтажные станки</div>
-<a class="gt-action" href="trommelberg.html">Смотреть модели →</a></div></article>
-<div class="gt-controls" hidden>
-    <button type="button" aria-label="Предыдущий бренд">‹</button>
-    <button type="button" data-play="Запустить показ" data-pause="Приостановить показ"></button>
-    <button type="button" aria-label="Следующий бренд">›</button>
-  </div></div>
-<div class="selectors"><button type="button" class="wordmark" aria-pressed="true">Hunter</button><button type="button" class="wordmark" aria-pressed="false">MAHA</button><button type="button" class="wordmark" aria-pressed="false">CEEGOS</button><button type="button" class="wordmark" aria-pressed="false">MZB</button><button type="button" class="wordmark" aria-pressed="false">Trommel<wbr>berg</button></div></section>
-<section id="equipment" class="categories"><h2>Категории оборудования</h2>
-<div class="category-grid"><a class="studio-card" href="hunter.html#hunter-alignment"><img src="assets/graphite/hunter-hawkeye.webp" alt=""><strong>Развал-схождение</strong></a>
-<a class="studio-card" href="hunter/ultimate-adas.html"><img src="assets/hunter/adas/15.webp" alt="Hunter Ultimate ADAS"><strong>Система ADAS</strong></a>
-<a class="studio-card" href="#balance-brands"><img src="assets/graphite/hunter-road-force.webp" alt=""><strong>Балансировочные стенды</strong></a>
-<a class="studio-card" href="#tyre-brands"><img src="assets/graphite/hunter-revolution.webp" alt=""><strong>Шиномонтажные станки</strong></a>
-<a href="hunter.html#hunter-inspection"><img src="assets/graphite/workshop.webp" alt=""><strong>Экспресс-диагностика Hunter</strong></a>
-<a href="#lift-brands"><img src="assets/graphite/lifts.webp" alt=""><strong>Автоподъёмники</strong></a>
-<a href="maha.html#maha-brakes"><img src="assets/graphite/brakes.webp" alt=""><strong>Тормозные стенды</strong></a>
-<a class="maha-tile" href="maha.html#maha-inspection"><img loading="lazy" src="assets/maha/p1956.webp" alt="MAHA MTL 15"><strong>Диагностика автомобиля</strong></a>
-<a class="maha-tile" href="maha.html#maha-performance"><img loading="lazy" src="assets/maha/p27452.webp" alt="MAHA MSR 5000"><strong>Измерение мощности</strong></a>
-<a class="maha-tile" href="maha.html#maha-emissions"><img loading="lazy" src="assets/maha/p25333.webp" alt="MAHA MCT CT"><strong>Контроль выбросов</strong></a>
-<a class="maha-tile" href="maha.html#maha-headlights"><img loading="lazy" src="assets/maha/p27475.webp" alt="MAHA MLT 3000 2.0"><strong>Проверка фар</strong></a>
-<a class="studio-card" style="background:white" href="mzb.html"><img style="object-fit:contain" src="assets/mzb/130.jpg" alt=""><strong style="background:#262829">Воздушные компрессоры</strong></a>
-</div></section></div></div>
+<section class="store-hero">
+<div class="store-kicker">GarageTech Moldova</div>
+<h1>Оборудование<br>для <span>автосервиса</span></h1>
+<p>Подберём оборудование под ваш пост и бюджет.<br> Доставим, установим и обучим мастеров.</p>
+<div class="store-actions"><a href="#equipment">Открыть каталог　↓</a><a href="#contact">Получить подбор</a></div>
+</section>
+<nav id="brands" class="store-brands" aria-label="Бренды"><a href="hunter.html">HUNTER</a><i></i><a href="maha.html">MAHA</a><i></i><a href="trommelberg.html">TROMMELBERG</a><i></i><a href="ceegos.html">CEEGOS</a><i></i><a href="mzb.html">MZB</a></nav>
+<div id="catalog"><section id="equipment"><div class="store-row"><h2>Каталог оборудования</h2><form id="gt-search" role="search"><input aria-label="Поиск по модели, бренду или категории" autocomplete="off" id="gt-query" placeholder="Поиск по модели, бренду или категории" type="search"/><button aria-label="Найти" type="submit"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="21"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg></button><div class="gt-results" hidden="" id="gt-results"></div></form></div>
+<div class="store-grid"><a href="hunter.html#hunter-alignment"><div class="studio"><img alt="" loading="lazy" src="assets/graphite/hunter-hawkeye.webp"/></div><strong>Развал-схождение<span aria-hidden="true">→</span></strong></a>
+<a href="hunter/ultimate-adas.html"><div class="studio"><img alt="Hunter Ultimate ADAS" loading="lazy" src="assets/hunter/adas/15.webp"/></div><strong>Система ADAS<span aria-hidden="true">→</span></strong></a>
+<a href="#balance-brands"><div class="studio"><img alt="" loading="lazy" src="assets/graphite/hunter-road-force.webp"/></div><strong>Балансировочные стенды<span aria-hidden="true">→</span></strong></a>
+<a href="#tyre-brands"><div class="studio"><img alt="" loading="lazy" src="assets/graphite/hunter-revolution.webp"/></div><strong>Шиномонтажные станки<span aria-hidden="true">→</span></strong></a>
+<a href="hunter.html#hunter-inspection"><div class="scene"><img alt="" loading="lazy" src="assets/graphite/workshop.webp"/></div><strong>Экспресс-диагностика Hunter<span aria-hidden="true">→</span></strong></a>
+<a href="#lift-brands"><div class="scene"><img alt="" loading="lazy" src="assets/graphite/lifts.webp"/></div><strong>Автоподъёмники<span aria-hidden="true">→</span></strong></a>
+<a href="maha.html#maha-brakes"><div class="scene"><img alt="" loading="lazy" src="assets/graphite/brakes.webp"/></div><strong>Тормозные стенды<span aria-hidden="true">→</span></strong></a>
+<a href="maha.html#maha-inspection"><div class="scene"><img alt="MAHA MTL 15" loading="lazy" src="assets/maha/p1956.webp"/></div><strong>Диагностика автомобиля<span aria-hidden="true">→</span></strong></a>
+<a href="maha.html#maha-performance"><div class="scene"><img alt="MAHA MSR 5000" loading="lazy" src="assets/maha/p27452.webp"/></div><strong>Измерение мощности<span aria-hidden="true">→</span></strong></a>
+<a href="maha.html#maha-emissions"><div class="studio"><img alt="MAHA MCT CT" loading="lazy" src="assets/maha/p25333.webp"/></div><strong>Контроль выбросов<span aria-hidden="true">→</span></strong></a>
+<a href="maha.html#maha-headlights"><div class="scene"><img alt="MAHA MLT 3000 2.0" loading="lazy" src="assets/maha/p27475.webp"/></div><strong>Проверка фар<span aria-hidden="true">→</span></strong></a>
+<a href="mzb.html"><div class="studio"><img alt="" loading="lazy" src="assets/mzb/130.jpg" style="object-fit:contain"/></div><strong>Воздушные компрессоры<span aria-hidden="true">→</span></strong></a>
+</div></section></div>
 <div class="gt-catalog"><section class="lift-chooser wheel-choice" id="tyre-brands"><h2>Шиномонтажные станки</h2><div class="lift-options"><article class="lift-option"><img loading="lazy" src="assets/graphite/hunter-revolution.webp" alt="Hunter"><div class="lift-copy"><h3>Hunter</h3><a href="hunter.html#hunter-tyre">Смотреть модели →</a></div></article>
 <article class="lift-option"><img loading="lazy" src="assets/trommelberg/1887ITR.webp" alt="Trommelberg"><div class="lift-copy"><h3>Trommelberg</h3><a href="trommelberg.html#tyre">Смотреть модели →</a></div></article>
 </div></section>
@@ -145,13 +95,8 @@
 </ul></div>
 </section>
 <div class="gt-planning"><div class="container plan-grid">
-<section class="section roi-section" id="roi">
-<div class="section-heading reveal">
-<span class="eyebrow" data-ro="Calculator" data-ru="Калькулятор">Калькулятор</span>
-<h2 data-ro="Calcul estimativ al rentabilității" data-ru="Предварительный расчёт окупаемости">Предварительный расчёт окупаемости</h2>
-<p data-ro="Introdu fluxul estimativ de mașini și prețul mediu. Calculatorul arată potențialul venit lunar. Pentru calcul exact pregătim ofertă comercială." data-ru="Введите примерный поток машин и средний чек. Калькулятор покажет потенциальный месячный оборот услуги. Для точного расчёта мы подготовим коммерческое предложение.">Введите примерный поток машин и средний чек. Калькулятор покажет потенциальный месячный оборот услуги. Для точного расчёта мы подготовим коммерческое предложение.</p>
-</div>
-<form class="roi-card reveal" id="roiForm">
+<section class="section roi-section" id="roi"><div class="store-kicker">Калькулятор</div><h2>Расчёт окупаемости</h2><p>Узнайте, за сколько месяцев окупится оборудование при вашей загрузке и среднем чеке.</p>
+<details class="store-details"><summary>Рассчитать →</summary><form class="roi-card" id="roiForm">
 <label>
 <span data-ro="Mașini pe zi" data-ru="Машин в день">Машин в день</span>
 <input id="carsPerDay" max="100" min="1" required="" type="number" value="5"/>
@@ -171,14 +116,9 @@
 <label><span data-ro="Marja netă a serviciului, % (estimarea dvs.)" data-ru="Доля чистого дохода от услуги, % (ваша оценка)">Доля чистого дохода от услуги, % (ваша оценка)</span><input id="profitMargin" max="100" min="1" required="" type="number" value="40"/></label><div class="roi-result"><small data-ro="Venit lunar" data-ru="Месячный оборот">Месячный оборот</small><strong id="monthlyRevenue">60 000 MDL</strong><small data-ro="Profit net lunar estimativ" data-ru="Оценка месячной чистой прибыли">Оценка месячной чистой прибыли</small><strong id="monthlyProfit">24 000 MDL</strong><small data-ro="Perioada simplă de recuperare" data-ru="Простой срок окупаемости">Простой срок окупаемости</small><strong id="payback">≈ 20.8 мес.</strong></div>
 <p class="note" data-ro="Exemplu: marjă 40%, curs ipotetic 20 MDL/EUR. Introduceți marja după cheltuieli și taxe. Calculul nu garantează recuperarea investiției." data-ru="Пример: маржа 40%, условный курс 20 MDL/EUR. Укажите свою маржу с учётом расходов и налогов. Расчёт не является гарантией окупаемости.">Пример: маржа 40%, условный курс 20 MDL/EUR. Укажите свою маржу с учётом расходов и налогов. Расчёт не является гарантией окупаемости.</p>
 </form>
-</section>
-<section class="section contact-section" id="contact">
-<div class="contact-copy reveal">
-<span class="eyebrow" data-ro="Cerere" data-ru="Заявка">Заявка</span>
-<h2 data-ro="Primește selecția echipamentului pentru service-ul tău" data-ru="Получите подбор оборудования под ваш сервис">Получите подбор оборудования под ваш сервис</h2>
-<p data-ro="Lasă datele — clarificăm necesitatea, pregătim 2–3 variante de echipamente și un calcul estimativ al rentabilității." data-ru="Оставьте данные — мы уточним задачу, подготовим 2–3 варианта оборудования и предварительный расчёт окупаемости.">Оставьте данные — мы уточним задачу, подготовим 2–3 варианта оборудования и предварительный расчёт окупаемости.</p>
-</div>
-<form class="lead-form reveal" id="leadForm">
+</details></section>
+<section class="section contact-section" id="contact"><div class="store-kicker">Консультация</div><h2>Подбор оборудования</h2><p>Расскажите, какие машины обслуживаете и сколько места есть в мастерской. Подберём комплект под ваш бюджет.</p>
+<details class="store-details"><summary>Оставить заявку →</summary><form class="lead-form" id="leadForm">
 <label>
 <span data-ro="Numele dvs." data-ru="Ваше имя">Ваше имя</span>
 <input autocomplete="name" data-placeholder-ro="Ion" data-placeholder-ru="Иван" maxlength="100" name="name" placeholder="Иван" required=""/>
@@ -213,18 +153,18 @@
 <button class="btn btn-primary full" data-ro="Trimite pe WhatsApp" data-ru="Отправить в WhatsApp" type="submit">Отправить в WhatsApp</button>
 <p class="note" data-ro="Formularul deschide WhatsApp. Cererea este trimisă numai după confirmarea în aplicație." data-ru="Форма открывает WhatsApp. Заявка отправляется только после подтверждения в мессенджере.">Форма открывает WhatsApp. Заявка отправляется только после подтверждения в мессенджере.</p>
 <p class="gt-status" id="leadStatus" role="status"></p></form>
-</section>
+</details></section>
 </div></div>
 <section id="visit" aria-labelledby="visit-title">
-<div class="container"><div class="visit-grid">
+<div class="container"><div class="visit-grid"><a class="entrance" href="assets/entrance.webp" target="_blank" rel="noopener">
+<img width="1600" height="1200" loading="lazy" src="assets/entrance.webp" alt="Въезд во двор GarageTech, вывеска Hunter слева от входа ODD Group">
+<span>Увеличить фото ⤢</span></a>
 <div class="visit-copy">
 <span class="eyebrow">GarageTech Moldova</span>
 <h2 id="visit-title">Как нас найти</h2>
 
-<a class="entrance" href="assets/entrance.webp" target="_blank" rel="noopener">
-<img width="1600" height="1200" loading="lazy" src="assets/entrance.webp" alt="Въезд во двор GarageTech, вывеска Hunter слева от входа ODD Group">
-<span>Увеличить фото ⤢</span></a>
-<address>Str. A. Mateevici 99/A<br>Stăuceni, mun. Chișinău</address>
+
+<a class="store-phone" href="tel:+37378222266">+373 78 2222 66</a><address>Str. A. Mateevici 99/A<br>Stăuceni, mun. Chișinău</address>
 <p>Заезжайте во двор через чёрные ворота. Вывеска Hunter находится слева от входа ODD Group.</p>
 <strong>Построить маршрут</strong>
 <div class="routes">
@@ -264,6 +204,6 @@
 </div>
 </footer>
 <script src="assets/site-config.js"></script><script src="assets/app.js?v=catalog-v4"></script>
-<script defer="True" src="assets/analytics.js"></script><script defer src="assets/graphite/search-ru.js?v=catalog-v4"></script><script defer src="assets/mzb/search-ru.js"></script>
-<script defer src="assets/trommelberg/search-ru.js"></script><script defer src="assets/maha/home-ru.js"></script><script defer src="assets/hunter/adas/search-ru.js"></script><script defer src="assets/graphite/search.js?v=catalog-v4"></script></body>
+<script defer="True" src="assets/analytics.js"></script><script defer src="assets/graphite/search-ru.js?v=store1"></script><script defer src="assets/mzb/search-ru.js?v=store1"></script>
+<script defer src="assets/trommelberg/search-ru.js?v=store1"></script><script defer src="assets/maha/home-ru.js"></script><script defer src="assets/hunter/adas/search-ru.js"></script><script defer src="assets/graphite/search.js?v=catalog-v4"></script></body>
 </html>
