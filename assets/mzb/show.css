@@ -1,0 +1,41 @@
+.hero .studio img:first-child{width:78%;height:89%;right:3%;bottom:5%;object-position:center}
+.hero h1{font-size:7vw;margin:14px 0}
+.hero p{font-size:1.64vw}
+.controls{display:flex;gap:14px;margin-bottom:28px}
+select{appearance:none;border:1px solid #595d61;border-radius:6px;background:#303337;color:white;font:inherit;padding:14px 38px 14px 16px;width:100%;cursor:pointer}
+.controls div{position:relative;flex:1;min-width:0}
+.controls div:after{content:'⌄';position:absolute;right:16px;top:9px;color:var(--o);pointer-events:none;font-size:20px}
+.line button,td a{color:var(--o);font-weight:bold}
+.line button{margin-top:18px;background:none;border:0;font-size:16px;cursor:pointer;padding:10px 0}
+.grid figure{height:17vw}
+article span{font-size:16px}
+article span b{padding:0 6px}
+article small,.product small{display:block;color:#bfc2c6;font-size:13px;text-align:center;margin-top:8px}
+details{margin-top:40px;border-top:1px solid #555;padding-top:25px}
+summary{font-size:23px;font-weight:bold;cursor:pointer}
+.scroll{overflow:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;white-space:nowrap}
+td,th{padding:14px 10px;border-bottom:1px solid #48494a;text-align:left}
+th{color:#ccc}
+tr>:first-child{position:sticky;left:0;background:#242629}
+.help p{max-width:850px;font-size:18px;line-height:1.55}
+.product h1{font-size:clamp(32px,4vw,84px)}
+@media(max-width:800px){
+.hero h1{font-size:17vw}
+.hero p,.help p{font-size:16px}
+.hero .btn{font-size:12px;padding:13px 8px}
+.hero .studio img:first-child{width:94%;height:94%;bottom:3%}
+.line{display:flex}
+.line button{font-size:13px;margin-top:8px}
+.line h2{font-size:22px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:15px}
+.controls div:nth-child(2){grid-row:2;grid-column:span 2}
+select{font-size:14px;padding:13px 26px 13px 8px}
+.grid figure{height:36vw}
+article span,article small{font-size:12px}
+article span b{padding:0 1px}
+h3{font-size:16px}
+summary{font-size:17px}
+table{font-size:13px}
+}
+.hero .studio img:first-child{object-position:center bottom;bottom:9%}
