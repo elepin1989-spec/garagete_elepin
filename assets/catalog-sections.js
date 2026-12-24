@@ -96,6 +96,7 @@
     lifts.querySelector('.maha-title').after(menu);
   }
 
+  const landing = document.querySelector('.hunter-page .mx-land');
   let selected;
   let liftTerm;
   function filter() {
@@ -125,6 +126,14 @@
   function selectCategory(event) {
     const target = document.getElementById(location.hash.slice(1));
     selected = target && sections.find(item => item.link.hash === location.hash || item.section.contains(target));
+    if (landing) {
+      const showModels = Boolean(selected || target?.closest('#all'));
+      landing.hidden = showModels;
+      toggle.parentElement.hidden = !showModels;
+      all.href = '#catalog';
+      all.hidden = false;
+      if (target === toggle.parentElement || target === landing) target.scrollIntoView({behavior:'instant'});
+    }
     liftTerm = typeLinks.get(location.hash)?.term;
     for (const {link, term} of typeLinks.values()) {
       if (term === (liftTerm || '')) link.setAttribute('aria-current', 'true');
@@ -132,7 +141,7 @@
     }
     toggle.classList.toggle('gt-filter-active', Boolean(selected));
     toggle.setAttribute('aria-expanded', String(!selected));
-    all.hidden = !selected;
+    if (!landing) all.hidden = !selected;
     const preview = target?.querySelector(':scope > .ceegos-product-body .gt-preview');
     if (preview) preview.open = true;
     for (const item of sections) {
