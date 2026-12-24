@@ -18,7 +18,7 @@
     return { card, terms: normalize(fields.join(' ')) };
   }
 
-  const sections = [...nav.querySelectorAll('a[href^="#"]')].map(link => {
+  const sections = [...nav.querySelectorAll('a[href^="#"], a[data-section]')].map(link => {
     const section = document.getElementById(link.dataset?.section || link.hash.slice(1));
     const subgroups = [...section.querySelectorAll('.maha-subgroup')];
     const groups = (subgroups.length ? subgroups : [section]).map(group => ({
@@ -124,6 +124,10 @@
   }
 
   function selectCategory(event) {
+    if (location.hash === "#hunter-adas" && landing) {
+      location.replace(nav.querySelector('[data-section="hunter-adas"]').href);
+      return;
+    }
     const target = document.getElementById(location.hash.slice(1));
     selected = target && sections.find(item => item.link.hash === location.hash || item.section.contains(target));
     if (landing) {
