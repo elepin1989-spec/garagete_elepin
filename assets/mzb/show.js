@@ -14,18 +14,12 @@
     }
     document.querySelector('#empty').hidden = cards.some(card => !card.hidden);
   }
-  const catalog = document.querySelector('#catalog');
   const models = document.querySelector('#models');
   function follow() {
     document.querySelector('#lang').hash = location.hash;
     const target = document.getElementById(location.hash.slice(1));
     const range = location.hash.match(/^#flow-([123])$/);
-    catalog.hidden = Boolean(range || target === models || target === comparison || cards.includes(target));
-    models.hidden = !catalog.hidden;
-    if (!catalog.hidden) {
-      if (target === catalog) catalog.scrollIntoView();
-      return;
-    }
+    if (!range && target !== models && target !== comparison && !cards.includes(target) && location.hash !== '#catalog') return;
     form.reset();
     fields[1].value = range ? range[1] : '';
     filter();
