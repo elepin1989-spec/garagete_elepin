@@ -9,7 +9,7 @@ a{color:inherit;text-decoration:none}
 .mx-tiles article{background:#25282b;border:1px solid #44474a;border-radius:12px;overflow:hidden}
 .mx-tiles article img{object-fit:contain;background:white}
 .mx-tiles article p{margin:0 5% 20px;color:#cbd0d5}
-#all section+section{margin-top:42px}
+#all>section+section{margin-top:42px}
 .request{display:inline-block;margin-top:32px;font-weight:bold;color:#ff812e}
 @media(max-width:760px){
  .gt-show{height:calc(70vw + 250px)}
@@ -38,3 +38,40 @@ a{color:inherit;text-decoration:none}
 .yk nav,.yk-book nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
 .yk nav a,.yk-book nav a{border:1px solid #62676b;padding:8px 12px;border-radius:6px}
 .yk>div>a,.yk-book a:hover{color:#ff812e;background:none;border:none;font-weight:bold}
+
+#all{scroll-margin-top:100px}
+.yk-focus>section>.mx-title,.yk-focus>section>h3,.yk-focus .mx-tiles:not(:has(.yk[open])),.yk-focus .yk:not([open]),.yk-focus summary{display:none}
+#all.yk-focus>section{margin:0}
+.yk-focus .mx-tiles{display:block}
+.yk-back{display:inline-block;color:#ff812e;margin-bottom:22px;font:bold 17px Arial}
+.yk-back[hidden]{display:none}
+.yk-focus .yk[open]{background:transparent;border:none;border-radius:0}
+.yk-focus .yk>div{padding:0;border:none}
+.yk-lead,.yk-columns{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.yk-lead{background:#24272a;overflow:hidden;border-radius:16px;border:1px solid #3c4043}
+.yk-lead figure{margin:0;background:white;position:relative;align-self:stretch;display:grid;align-items:center}
+.yk-lead figure img{aspect-ratio:1.45;object-fit:contain;padding:6%}
+.yk-lead figcaption{position:absolute;left:4%;bottom:3%;color:#62676b;font-size:13px}
+.yk-lead header{padding:clamp(24px,3vw,64px) 10% clamp(24px,3vw,64px) 0}
+.yk-lead b{font-size:14px;color:#ff812e;letter-spacing:.18em}
+.yk-lead h2{font:bold clamp(30px,3.7vw,80px)/1.05 Arial;letter-spacing:-.045em;margin:14px 0}
+.yk-lead p{font-size:clamp(17px,1.17vw,23px);color:#d7dbdf;margin:20px 0 28px}
+.yk-lead header a{display:inline-block;background:#ff812e;color:#131516;border:none;padding:14px 20px;border-radius:7px;font-weight:bold}
+.yk-lead header a:hover{background:#ff994f}
+.yk-columns{align-items:start;font-size:clamp(16px,1.04vw,21px)}
+#all .yk-columns h3{margin:42px 0 22px}
+.yk-columns dl{display:grid;grid-template-columns:44% 56%}
+.yk-columns dt,.yk-columns dd{padding:14px 6px 14px 0;margin:0;border-top:1px solid #414548;font-size:inherit;overflow-wrap:anywhere}
+.yk-columns ul{padding-left:20px;margin:12px 0;color:#d6dade}
+.yk-columns li{padding-left:6px;margin-bottom:14px}
+.yk-columns li::marker{color:#ff812e}
+.yk-columns aside{background:#25282b;padding:20px;border-left:3px solid #ff812e;margin:26px 0}
+.yk-columns aside li:last-child,.yk-columns aside ul{margin-bottom:0}
+.yk-columns footer{padding-top:20px;border-top:1px solid #414548;margin-top:28px}
+@media(max-width:900px){
+ .yk-lead,.yk-columns{grid-template-columns:100%;gap:0}
+ .yk-lead header{padding:24px}
+ .yk-lead figure img{aspect-ratio:1.65}
+ .yk-columns dt,.yk-columns dd{font-size:15px}
+ #all .yk-columns h3{margin-top:26px}
+}

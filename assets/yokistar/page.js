@@ -13,29 +13,41 @@
   const all = document.querySelector('#all');
   const groups = [...all.children];
   const language = document.querySelector('.gt-switch a');
-  let categoryHash;
-  all.addEventListener('toggle', event => {
-    const card = event.target;
-    if (!card.matches('.yk') || card.closest('[hidden]')) return;
-    if (card.open) language.hash = card.id;
-    else if (language.hash === '#' + card.id) language.hash = categoryHash;
-  }, true);
+  const back = document.createElement('a');
+  back.className = 'yk-back';
+  all.prepend(back);
+  let previous = null;
+  all.addEventListener('click', event => {
+    const summary = event.target.closest('.yk summary');
+    if (!summary) return;
+    event.preventDefault();
+    location.hash = summary.parentNode.id;
+  });
 
   function view() {
     const target = document.getElementById(location.hash.slice(1));
     const model = target?.matches('.yk') ? target : null;
-    const selected = model?.closest("section") || groups.find(group => '#' + group.id === location.hash);
+    const selected = model?.closest('section') || groups.find(group => '#' + group.id === location.hash);
     catalog.hidden = !!selected || location.hash === '#all';
     all.hidden = !catalog.hidden;
     groups.forEach(group => group.hidden = !!selected && group !== selected);
-    categoryHash = model ? '#' + selected.id : location.hash;
     language.hash = location.hash;
+    all.classList.toggle('yk-focus', !!model);
+    back.hidden = !model;
+    if (previous && previous !== model) previous.open = false;
     if (model) {
       model.open = true;
-      model.scrollIntoView({block: 'center'});
-      return;
+      back.href = '#' + selected.id;
+      back.textContent = '← ' + selected.querySelector('h2').textContent;
+      back.focus({preventScroll:true});
     }
-    if (location.hash) (catalog.hidden ? all : catalog).scrollIntoView();
+    if (!model && previous && previous.offsetWidth) {
+      previous.querySelector('summary').focus({preventScroll:true});
+      previous.scrollIntoView({block:'center'});
+    } else if (location.hash) {
+      (catalog.hidden ? all : catalog).scrollIntoView();
+    }
+    previous = model;
   }
   window.addEventListener('hashchange',view);
   view();
