@@ -103,3 +103,11 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
  .check-pair strong{font-size:clamp(12px,7.5cqw,16px);padding:4px 6%;gap:2px}
  .check-pair strong span{font-size:14px}
 }
+
+#lift-brands .lift-origin{display:flex;align-items:center;gap:12px;color:#ff8b40;font:bold 16px Arial;margin:0 0 7px}
+#lift-brands .lift-origin::before{content:"";width:42px;height:26px;background:center/100% 100% no-repeat;border-radius:4px;box-shadow:0 0 0 1px #ffffff22,0 2px 6px #1116}
+#lift-brands .flag-us::before{background-image:url(lift-us.svg)}
+#lift-brands .flag-de::before{background-image:url(lift-de.svg)}
+#lift-brands .flag-cn::before{background-image:url(lift-cn.svg)}
+.lift-oem,.lift-bmw{font-size:clamp(16px,1.05vw,19px)}
+.lift-oem{display:block;margin:14px 0;border-left:3px solid var(--orange);padding-left:12px}
