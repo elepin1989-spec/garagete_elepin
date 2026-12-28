@@ -71,3 +71,6 @@ a{color:inherit;text-decoration:none}
  #all .yk-columns h3{margin-top:26px}
 }
 #catalog .mx-tiles a:is([href="#booths"],[href="#prep"]) img{object-fit:contain;background:#fff;padding:2%}
+#model-ys-d601 summary img,#model-ys-d601 figure img{object-fit:cover;padding:0}
+#model-ys-d601 figure{background:#191b1d}
+#model-ys-d601 figure img{aspect-ratio:4288/2848}
