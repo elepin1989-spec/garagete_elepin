@@ -92,8 +92,14 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 .gt-home a.store-phone[href^="tel:"]{color:var(--orange)!important}
 .gt-home a.store-phone[href^="tel:"]:hover{color:#ffa36a!important}
 
-.store-grid .check-pair{position:relative;display:grid;grid-template-columns:48% 52%;grid-template-rows:100%}
-.store-grid .check-pair img+img{object-fit:cover;padding:0;mix-blend-mode:normal}
-.check-pair small{position:absolute;bottom:6%;left:4%;background:#191b1df2;color:#fff;border-radius:6px;padding:5px 9px;font:bold clamp(11px,.8vw,16px) Arial}
-#maha-checks{scroll-margin-top:90px}
-#maha-checks .lift-copy h3{font-size:clamp(19px,2vw,34px)}
+.store-grid .check-pair{display:grid;grid-template-rows:1fr 1fr;gap:8px;scroll-margin-top:90px;container-type:inline-size}
+.check-pair a{display:grid;grid-template-columns:43% 57%;position:relative}
+.check-pair img{position:absolute;width:43%;height:100%;object-fit:cover;padding:0;mix-blend-mode:normal}
+.check-pair strong{grid-column:2;font-size:clamp(15px,5.3cqw,32px);padding:0 6%;text-wrap:balance}
+.check-pair a:focus-visible{outline:2px solid var(--orange)}
+@container (max-width:245px){
+ .check-pair a{grid-template-columns:36% 64%}
+ .check-pair img{width:36%}
+ .check-pair strong{font-size:clamp(12px,7.5cqw,16px);padding:4px 6%;gap:2px}
+ .check-pair strong span{font-size:14px}
+}
