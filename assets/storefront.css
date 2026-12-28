@@ -1,13 +1,13 @@
 body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Arial,sans-serif}
 .store-head,.store-head nav,.store-brands,.store-row,.store-grid strong,.store-actions,.store-kicker{display:flex;align-items:center;justify-content:space-between}
 .store-head{position:relative;z-index:8;padding:0 5.5%;height:82px;background:#101114;gap:18px}
-.store-logo{font:bold 32px/.95 Arial;letter-spacing:-1.9px}
+.store-logo{font:bold 36px/.95 Arial;letter-spacing:-1.9px}
 .store-logo:before{content:"";display:inline-block;width:9px;height:25px;background:var(--orange);transform:skew(-19deg);margin-right:8px}
-.store-logo small{display:block;font:bold 9px Arial;letter-spacing:4.5px;margin:5px 0 0 17px}
-.store-head nav{gap:2vw;font-weight:bold;font-size:15px;margin:auto}
-.store-phone{color:var(--orange);font-weight:bold;font-size:19px;white-space:nowrap}
+.store-logo small{display:block;font:bold 11px Arial;letter-spacing:4.5px;margin:5px 0 0 17px}
+.store-head nav{gap:2vw;font-weight:bold;font-size:clamp(18px,1.45vw,22px);margin:auto}
+.store-phone{color:var(--orange);font-weight:bold;font-size:clamp(21px,1.7vw,26px);white-space:nowrap}
 .store-head .gt-switch{border:0;padding:0}
-.store-head .gt-switch a{display:block;font:bold 13px Arial;border:1px solid #555;border-radius:30px;padding:10px}
+.store-head .gt-switch a{display:block;font:bold 17px Arial;border:1px solid #555;border-radius:30px;padding:10px}
 .store-menu{display:none}
 .store-head nav a:hover,.store-brands a:hover,.store-grid a:hover strong{color:var(--orange)}
 .store-hero{position:relative;padding:0 4.6%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#101114 41%,#fff 50%)}
@@ -67,8 +67,8 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 @media(max-width:760px){
 .store-head{height:62px;padding:0 4%;gap:8px}
 .store-logo{font-size:21px}.store-logo:before{height:17px;width:6px}.store-logo small{font-size:7px;letter-spacing:3px}
-.store-head .store-phone{font-size:14px}
-.store-head .gt-switch a{font-size:11px;padding:6px}
+.store-head .store-phone{font-size:clamp(14px,4vw,18px)}
+.store-head .gt-switch a{font-size:13px;padding:6px}
 .store-hero{padding:32px 5% 78vw;background:linear-gradient(#101114 calc(100% - 85vw),white calc(100% - 70vw))}
 .store-hero:before{width:100%;top:auto;height:70.84vw}
 .store-hero:after{background:linear-gradient(0deg,transparent 55vw,#10111499 71vw,#101114 86vw),radial-gradient(ellipse 69vw 49vw at 50% calc(100% - 33vw),transparent 45%,#27313d33 74%,#101114a8)}
