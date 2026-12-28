@@ -6,31 +6,38 @@
   const heading = document.querySelector('#heading');
   const title = heading.textContent;
   const normalize = str => str.toLowerCase().replace(/[\s-]/g, '');
-  const mark = () => {
-    const current = groups.filter(g => !g.hidden && g.getBoundingClientRect().top < innerHeight * .4).pop() || groups.find(g => !g.hidden);
-    tabs.forEach(tab => {
-      if (current && tab.hash === '#' + current.id) tab.setAttribute('aria-current','location');
-      else tab.removeAttribute('aria-current');
-    });
-  };
+  const catalog = document.querySelector('#catalog');
+  const models = document.querySelector('#all');
+  let selected;
   function filter() {
     const value = normalize(search.value);
     for (const group of groups) {
       for (const card of group.querySelectorAll('article')) card.hidden = !normalize(card.id).includes(value);
-      group.hidden = !group.querySelector('article:not([hidden])');
+      group.hidden = Boolean(selected && selected !== group) || !group.querySelector('article:not([hidden])');
     }
-    heading.textContent = value ? (document.documentElement.lang === 'ro' ? 'Rezultate' : 'Результаты поиска') : title;
+    heading.textContent = value ? (document.documentElement.lang === 'ro' ? 'Rezultate' : 'Результаты поиска') : selected?.querySelector('h2')?.textContent || title;
     document.querySelector('#empty').hidden = groups.some(g => !g.hidden);
-    mark();
+
   }
   function follow() {
     document.querySelector('#lang').hash = location.hash;
     const target = document.getElementById(location.hash.slice(1));
-    if (!target) return;
+    selected = target?.closest('.group');
+    catalog.hidden = Boolean(selected || target === models);
+    models.hidden = !catalog.hidden;
+    for (const tab of tabs) {
+      if (selected && tab.hash === '#' + selected.id) tab.setAttribute('aria-current','page');
+      else tab.removeAttribute('aria-current');
+    }
+    for (const section of models.querySelectorAll('.group section')) section.hidden = Boolean(selected);
+    if (!catalog.hidden) {
+      if (target === catalog) catalog.scrollIntoView();
+      return;
+    }
     search.value = '';
     filter();
     if (target.matches('article')) target.scrollIntoView({block:'center'});
-    else if (target.matches('.group')) (target === groups[0] ? heading.parentElement : target).scrollIntoView();
+    else models.scrollIntoView();
   }
   search.addEventListener('input',filter);
   for (const a of document.querySelectorAll('a[href^="#"]')) {
@@ -39,7 +46,6 @@
     });
   }
   window.addEventListener('hashchange',follow);
-  window.addEventListener('scroll',mark,{passive:true});
-  filter();
+
   follow();
 })();

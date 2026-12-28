@@ -1,0 +1,16 @@
+.mx-land, #all, #all .tabs {background:#191b1d}
+.mx-land h2 {overflow-wrap:anywhere}
+.mx-tiles img {mix-blend-mode:normal;object-fit:contain;height:auto;padding:3%;background:white}
+.mx-tiles article {width:auto;text-align:left;min-width:0}
+.mx-tiles article a {height:100%}
+.mx-tiles article span {color:white}
+.mx-tiles small {display:block;font:normal 14px/1.35 Arial;letter-spacing:0;margin-top:6px;color:#ccd0d5}
+.mx-tiles a:hover, article:target strong {color:#ff812e}
+.tabs {flex-wrap:wrap;gap:0 2vw}
+.tabs a:first-child {color:#ff812e}
+@media(max-width:680px){
+ .tabs {gap:0 14px;padding:8px 0}
+ .tabs a {padding:7px 0}
+ #all {padding-inline:5%}
+}
+.mx-tiles article a:hover img {transform:none}
