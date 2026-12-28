@@ -62,3 +62,21 @@
  body.gt-home .store-brands a:nth-child(5){font-size:3.5vw}
  .store-brands i{display:none}
 }
+
+.gt-show .tb9:before{
+ left:0;
+ background:url(yokistar/paint-booth.jpg) 87% 45% no-repeat,
+ radial-gradient(ellipse 45% 95% at 77% 42%,white 35%,#d5d9de 58%,#0a0d10 100%);
+ background-size:auto 90%,cover;
+ background-blend-mode:multiply;
+}
+.gt-show .tb9:after{background:linear-gradient(90deg,#0a0d10 32%,transparent 60%),linear-gradient(0deg,#080b0ed9,transparent 19%)}
+@media(max-width:760px){
+ .gt-show .tb9:before{background-position:center 28%,center;background-size:auto 87%,cover;background-image:url(yokistar/paint-booth.jpg),radial-gradient(ellipse 80% 80% at 50% 38%,white 40%,#d5d9de 63%,#0a0d10 100%)}
+ .gt-show .tb9:after{background:linear-gradient(transparent 51vw,#0a0d10 65vw)}
+}
+@media(min-width:761px) and (max-width:1200px){
+ .gt-show .tb9:before{background-size:42vw auto,cover;background-position:95% center,center}
+ .gt-show .tb9:after{background:linear-gradient(90deg,#0a0d10 40%,transparent 64%),linear-gradient(0deg,#080b0ee6,transparent 20%)}
+ .gt-show .tb9 p{max-width:43vw}
+}
