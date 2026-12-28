@@ -1,7 +1,7 @@
 (() => {
   const root = document.querySelector('.gt-show');
   const slides = [...root.querySelectorAll('article')];
-  const tabs = root.querySelector('.tabs');
+  let timer;
   const play = root.querySelector('#play');
   const ro = document.documentElement.lang.startsWith('ro');
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -14,34 +14,28 @@
       const active = current === i;
       slide.classList.toggle('active', active);
       slide.inert = !active;
-      tabs.children[i].classList.toggle('on', active);
-      tabs.children[i].setAttribute('aria-pressed', active);
     });
+    schedule();
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (!paused) timer = setTimeout(() => show(current + 1), 4000);
   }
 
   function playback() {
-    root.style.setProperty('--state', paused ? 'paused' : 'running');
     play.textContent = paused ? '▸' : 'Ⅱ';
     play.setAttribute('aria-label', paused ? (ro ? 'Continuă' : 'Продолжить') : (ro ? 'Pauză' : 'Пауза'));
   }
 
-  slides.forEach((slide, i) => {
-    const button = document.createElement('button');
-    button.innerHTML = '<i>0' + (i + 1) + '</i>';
-    button.append(slide.querySelector('.label').textContent);
-    button.onclick = () => show(i);
-    tabs.append(button);
-  });
   play.onclick = () => {
     paused = !paused;
     playback();
+    schedule();
   };
   root.querySelectorAll('.round').forEach((arrow, i) => {
     arrow.onclick = () => show(current + (i ? 1 : -1));
   });
-  tabs.onanimationend = event => {
-    if (event.animationName === 'gtProgress' && event.target.matches('.on')) show(current + 1);
-  };
   root.onkeydown = event => {
     if (event.key === 'ArrowLeft') show(current - 1);
     if (event.key === 'ArrowRight') show(current + 1);

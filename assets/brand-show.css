@@ -1,5 +1,5 @@
 .gt-show{--o:#ff7922;color:white;font:16px Arial,sans-serif}
-.gt-show .rail,.gt-show .tabs,.gt-show .controls{display:flex;align-items:center}
+.gt-show .rail,.gt-show .controls{display:flex;align-items:center}
 .gt-show em{color:var(--o);font-style:normal}
 .gt-show .round{border:1px solid #ffffff55;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}
 .gt-show h2{font-weight:700;color:white}
@@ -8,7 +8,7 @@
 .gt-show article{position:absolute;inset:0;opacity:0;transition:opacity .7s;pointer-events:none;display:flex;align-items:center;padding:0 5.6% 5vw}
 .gt-show article.active{opacity:1;pointer-events:auto}
 .gt-show article:before,.gt-show article:after{content:'';position:absolute;inset:0}
-.gt-show article:before{background:var(--pic) right center/var(--w) auto no-repeat;transform:scale(1.035);transition:transform 8s linear}
+.gt-show article:before{background:var(--pic) right center/var(--w) auto no-repeat;transform:scale(1.035);transition:transform 4s linear}
 .gt-show article.active:before{transform:scale(1)}
 .gt-show article:after{background:linear-gradient(90deg,#0a0d10 31%,#0a0d10cb 43%,transparent 68%),linear-gradient(0deg,#080b0efc,transparent 30%)}
 .gt-show .copy{z-index:1;transform:translateY(12px);transition:transform .65s}
@@ -18,24 +18,14 @@
 .gt-show h2{font-size:clamp(48px,4.65vw,110px);letter-spacing:-.06em;line-height:1.01;margin:.33em 0}
 .gt-show em{font-style:normal}
 .gt-show p{font-size:clamp(17px,1.35vw,30px);line-height:1.46;color:#e1e3e6;margin:0;max-width:28em}
-.gt-show .rail{position:absolute;bottom:2vw;left:5.6%;right:5.6%;justify-content:space-between}
-.gt-show .tabs{gap:1.5vw}
+.gt-show .rail{position:absolute;bottom:2vw;left:5.6%;right:5.6%;justify-content:flex-end}
 .gt-show button{cursor:pointer;background:none;border:0;color:white;padding:0;font:bold 15px Arial}
 .gt-show button:hover{color:var(--o);border-color:var(--o)}
-.gt-show .tabs button{text-align:left;width:13vw;color:#c1c4c9;letter-spacing:.06em;border-top:2px solid #ffffff45;position:relative;padding:15px 0 4px}
-.gt-show .tabs .on{color:white}
-.gt-show .tabs i{font:normal 13px Arial;margin-right:12px}
-.gt-show .on i{color:var(--o)}
-.gt-show .on:before{content:'';position:absolute;top:-2px;left:0;height:3px;background:var(--o);animation:gtProgress 8s linear forwards;animation-play-state:var(--state,running)}
-@keyframes gtProgress{from{width:0}
-to{width:100%}
-}
 .gt-show .controls{gap:12px}
 .gt-show .round svg{width:23px;stroke:currentColor;fill:none;stroke-width:1.7}
 .gt-show #play{width:38px;height:42px;font-size:22px}
 
 @media(max-width:1050px){.gt-show article:before{background-size:auto 100%;background-position:75% center}
-.gt-show .tabs button{width:17vw}
 }
 
 @media(max-width:760px){.gt-show{height:calc(65vw + 288px)}
@@ -46,9 +36,6 @@ to{width:100%}
 .gt-show p{font-size:16px}
 .gt-show .label{font-size:12px}
 .gt-show .rail{bottom:15px;left:5%;right:5%}
-.gt-show .tabs{gap:8px}
-.gt-show .tabs button{font-size:2.6vw;width:18vw;padding-top:10px}
-.gt-show .tabs i{display:none}
 .gt-show .controls{gap:5px}
 .gt-show button.round{width:8.7vw;height:8.7vw}
 .gt-show #play{width:6vw;font-size:13px}
@@ -59,9 +46,7 @@ to{width:100%}
 .gt-show .label{font:italic 900 clamp(58px,6vw,138px)/1 Arial;letter-spacing:-.055em;-webkit-text-stroke:.022em;gap:.22em}
 .gt-show .label:before{width:.135em;height:.74em;transform:skew(-19deg);margin-left:.12em}
 .gt-show h2{font-size:clamp(40px,3.65vw,90px)}
-.gt-show .tabs button{font-size:clamp(17px,1.45vw,28px);letter-spacing:.015em}
 @media(max-width:760px){.gt-show .label{font-size:12vw}
 .gt-show h2{font-size:8vw}
-.gt-show .tabs button{font-size:3.35vw}
 .gt-show{height:calc(74vw + 288px)}
 }
