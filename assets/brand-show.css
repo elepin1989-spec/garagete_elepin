@@ -50,3 +50,15 @@
 .gt-show h2{font-size:8vw}
 .gt-show{height:calc(74vw + 288px)}
 }
+
+.gt-show .yoki:before{left:29%;background:url(yokistar/booth.jpg) right center/200% 100% no-repeat}
+.gt-show .yoki:after{background:linear-gradient(90deg,#0a0d10 29%,#0a0d10ec 35%,#0a0d1066 54%,transparent 75%),linear-gradient(0deg,#080a0dcc,transparent 33%)}
+.gt-show .yoki .copy{color:white;text-decoration:none}
+.gt-show .yoki p{max-width:26em}
+@media(max-width:760px){
+ .gt-show .yoki:before{left:0;background-size:200% auto}
+ .gt-show .yoki:after{background:linear-gradient(transparent 35vw,#0a0d10 65vw)}
+ body.gt-home .store-brands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 6px;text-align:center;font-size:4.1vw}
+ body.gt-home .store-brands a:nth-child(5){font-size:3.5vw}
+ .store-brands i{display:none}
+}
