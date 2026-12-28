@@ -91,3 +91,9 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 @media(max-width:370px){.store-head{gap:4px;padding:0 2%}.store-logo{font-size:18px}.store-head .store-phone{font-size:12px}.store-actions a{font-size:12px;padding-inline:7px}.store-grid strong{font-size:13px;padding-inline:6px;overflow-wrap:anywhere}}
 .gt-home a.store-phone[href^="tel:"]{color:var(--orange)!important}
 .gt-home a.store-phone[href^="tel:"]:hover{color:#ffa36a!important}
+
+.store-grid .check-pair{position:relative;display:grid;grid-template-columns:48% 52%;grid-template-rows:100%}
+.store-grid .check-pair img+img{object-fit:cover;padding:0;mix-blend-mode:normal}
+.check-pair small{position:absolute;bottom:6%;left:4%;background:#191b1df2;color:#fff;border-radius:6px;padding:5px 9px;font:bold clamp(11px,.8vw,16px) Arial}
+#maha-checks{scroll-margin-top:90px}
+#maha-checks .lift-copy h3{font-size:clamp(19px,2vw,34px)}
