@@ -70,3 +70,4 @@ a{color:inherit;text-decoration:none}
  .yk-columns dt,.yk-columns dd{font-size:15px}
  #all .yk-columns h3{margin-top:26px}
 }
+#catalog .mx-tiles a:is([href="#booths"],[href="#prep"]) img{object-fit:contain;background:#fff;padding:2%}
