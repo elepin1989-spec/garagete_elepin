@@ -1,0 +1,32 @@
+/* Shared layout for Hunter product pages, including the inner ADAS container. */
+body .container.hunter-product-main{width:min(89%,1800px);max-width:none}
+main .facts{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:0 0 clamp(34px,3.6vw,72px);padding:24px 0;
+  background:#282b2e;border-radius:12px;text-align:center
+}
+main .facts div{min-width:0;font-size:clamp(16px,1.14vw,22px);text-wrap:balance;overflow-wrap:anywhere}
+main .facts b{display:block;color:white;font-size:clamp(24px,2.55vw,50px);line-height:1.15}
+main .facts svg{display:block;width:clamp(26px,2.7vw,46px);margin:0 auto 10px;fill:none;stroke:#ff7821;stroke-width:1.65;stroke-linejoin:round}
+main .xl-hero>div,main .story>div{min-width:0}
+main .xl-hero h1{white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
+@media(min-width:761px){
+ main.hunter-product-main .xl-hero{min-height:min(34vw,680px)}
+ main.hunter-product-main .xl-hero>img{max-height:min(42vw,820px)}
+ main.hunter-product-main .xl-hero h1{font-size:clamp(38px,4.45vw,90px)}
+ main.hunter-product-main .xl-hero p{font-size:clamp(19px,1.65vw,29px);line-height:1.35;max-width:32ch}
+ main .action,main .install p,main .parts figcaption,main details li{font-size:clamp(17px,1.2vw,22px)}
+ main .story p{font-size:clamp(17px,1.35vw,24px);line-height:1.48}
+ main .vehicles span{font-size:clamp(17px,1.38vw,26px);bottom:16px}
+}
+@media(max-width:760px){
+ body .container.hunter-product-main{width:92%}
+ main .facts{padding:16px 0}
+ main .facts div{font-size:clamp(12px,3.3vw,16px);padding:0 3px}
+ main .facts b{font-size:4vw}
+ main .xl-hero p{font-size:18px}
+}
+main .xl-hero .hunter-product-summary{color:#ebebeb}
+@media(min-width:761px){
+ .hunter-balancer-page main.hunter-product-main .xl-hero h1{font-size:clamp(30px,3.85vw,78px)}
+}
