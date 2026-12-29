@@ -1,0 +1,4942 @@
+{
+  "ceegos/300ps.html": {
+    "name": "CEEGOS 300PS",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/7db1fd48cdcc69.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "180 mm",
+      "Înălțime de ridicare": "1360 mm",
+      "Lungimea platformei": "3850 mm",
+      "Distanță între platforme": "882 mm",
+      "Greutate brută": "1264 kg"
+    }
+  },
+  "ceegos/301lp.html": {
+    "name": "CEEGOS 301LP",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/eab243ef43abd3.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Lungimea platformei": "1495 mm",
+      "Lățimea platformei": "620 mm",
+      "Distanță între platforme": "800 mm"
+    }
+  },
+  "ceegos/305lp.html": {
+    "name": "CEEGOS 305LP",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/eab243ef43abd3.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Lungimea platformei": "1495 mm",
+      "Lățimea platformei": "620 mm",
+      "Distanță între platforme": "800 mm"
+    }
+  },
+  "ceegos/350fc.html": {
+    "name": "CEEGOS 350FC",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6a939fde426f30.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "143 mm",
+      "Înălțime de ridicare": "1956 mm",
+      "Lungimea platformei": "1633 mm",
+      "Lățimea platformei": "560 mm",
+      "Distanță între platforme": "935 mm"
+    }
+  },
+  "ceegos/400fc.html": {
+    "name": "CEEGOS 400FC",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6a939fde426f30.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "143 mm",
+      "Înălțime de ridicare": "1956 mm",
+      "Lungimea platformei": "1633 mm",
+      "Lățimea platformei": "560 mm",
+      "Distanță între platforme": "935 mm"
+    }
+  },
+  "ceegos/405lp.html": {
+    "name": "CEEGOS 405LP",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/59a653539308d6.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4,5 t",
+      "Înălțime minimă": "115 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Lungimea platformei": "1520–1795 mm",
+      "Lățimea platformei": "730 mm",
+      "Distanță între platforme": "800 mm"
+    }
+  },
+  "ceegos/8030p.html": {
+    "name": "CEEGOS 8030P",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6ccb50ddfedbcb.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1190 mm",
+      "Lungime totală": "1870 mm",
+      "Lățime totală": "1696 mm",
+      "Greutate brută": "372 kg"
+    }
+  },
+  "ceegos/8050p.html": {
+    "name": "CEEGOS 8050P",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/cb1f236c99cc39.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "95 mm",
+      "Înălțime de ridicare": "575 mm",
+      "Lungime totală": "1350 mm",
+      "Lățime totală": "610 mm",
+      "Greutate brută": "995 kg"
+    }
+  },
+  "ceegos/bp320.html": {
+    "name": "CEEGOS BP320",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/8b1e80938bb453.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,2 t",
+      "Înălțime minimă": "165 mm",
+      "Înălțime de ridicare": "1745 mm",
+      "Lungimea platformei": "4260 mm",
+      "Lățimea platformei": "460 mm",
+      "Distanță între platforme": "924 mm"
+    }
+  },
+  "ceegos/bs-120e.html": {
+    "name": "CEEGOS BS-120E",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/2369f13da57ba1.jpg",
+    "specs": {
+      "Capacitate de ridicare": "1,5 t",
+      "Înălțime minimă": "700 mm",
+      "Înălțime de ridicare": "1750 mm",
+      "Lungimea platformei": "1300–1600 mm",
+      "Lățimea platformei": "780 mm",
+      "Greutate brută": "502 kg"
+    }
+  },
+  "ceegos/dl-2155s.html": {
+    "name": "CEEGOS DL-2155S",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/be493a04855b12.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "4400 mm"
+    }
+  },
+  "ceegos/l-2040.html": {
+    "name": "CEEGOS L-2040",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/6f756d0d67d18f.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040b.html": {
+    "name": "CEEGOS L-2040B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/4d00e3067e76bf.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2010 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040bh.html": {
+    "name": "CEEGOS L-2040BH",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/850c0279839c5e.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2010 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040cs.ce.html": {
+    "name": "CEEGOS L-2040CS.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/b69c666dded183.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040cs.html": {
+    "name": "CEEGOS L-2040CS",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/b69c666dded183.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040gs.ce.html": {
+    "name": "CEEGOS L-2040GS.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/57412991f1e94d.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1600 mm",
+      "Distanță între coloane": "2500 mm",
+      "Înălțime totală": "2338 mm",
+      "Lățime totală": "3060 mm"
+    }
+  },
+  "ceegos/l-2040s.ce.html": {
+    "name": "CEEGOS L-2040S.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/8aae722fad7bfa.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2010 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2040s.html": {
+    "name": "CEEGOS L-2040S",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/a8488617e08300.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2050b.html": {
+    "name": "CEEGOS L-2050B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/4d00e3067e76bf.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1812 mm",
+      "Înălțimea suporturilor ridicate": "1922 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "3112 mm"
+    }
+  },
+  "ceegos/l-2050cs.ce.html": {
+    "name": "CEEGOS L-2050CS.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/b69c666dded183.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "3112 mm"
+    }
+  },
+  "ceegos/l-2050cs.html": {
+    "name": "CEEGOS L-2050CS",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/b69c666dded183.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "3112 mm"
+    }
+  },
+  "ceegos/l-2055s.html": {
+    "name": "CEEGOS L-2055S",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/a8488617e08300.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "3112 mm"
+    }
+  },
+  "ceegos/l-2140.html": {
+    "name": "CEEGOS L-2140",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/9573c867abab6c.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "3700 mm"
+    }
+  },
+  "ceegos/l-2140b.html": {
+    "name": "CEEGOS L-2140B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/0fb7a5d2ae7fa7.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2010 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "4155 mm"
+    }
+  },
+  "ceegos/l-2140cs.ce.html": {
+    "name": "CEEGOS L-2140CS.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/3310184ce9a9df.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2140cs.html": {
+    "name": "CEEGOS L-2140CS",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/3310184ce9a9df.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "2824 mm"
+    }
+  },
+  "ceegos/l-2140s.ce.html": {
+    "name": "CEEGOS L-2140S.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/264d472869c4e1.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2010 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "4155 mm"
+    }
+  },
+  "ceegos/l-2140s.html": {
+    "name": "CEEGOS L-2140S",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/be493a04855b12.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "100 mm",
+      "Înălțime de ridicare": "1800 mm",
+      "Înălțimea suporturilor ridicate": "1900 mm",
+      "Distanță între coloane": "2820 mm",
+      "Înălțime totală": "3700 mm"
+    }
+  },
+  "ceegos/l-2150b.html": {
+    "name": "CEEGOS L-2150B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/0fb7a5d2ae7fa7.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "4400 mm"
+    }
+  },
+  "ceegos/l-2150cs.ce.html": {
+    "name": "CEEGOS L-2150CS.CE",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/3310184ce9a9df.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "4400 mm"
+    }
+  },
+  "ceegos/l-2150cs.html": {
+    "name": "CEEGOS L-2150CS",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/3310184ce9a9df.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "4400 mm"
+    }
+  },
+  "ceegos/l-2160b.html": {
+    "name": "CEEGOS L-2160B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/0fb7a5d2ae7fa7.jpg",
+    "specs": {
+      "Capacitate de ridicare": "6 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1900 mm",
+      "Înălțimea suporturilor ridicate": "2020 mm",
+      "Distanță între coloane": "3300 mm",
+      "Înălțime totală": "5200 mm"
+    }
+  },
+  "ceegos/l-4012.html": {
+    "name": "CEEGOS L-4012",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/93f43400912798.jpg",
+    "specs": {
+      "Capacitate de ridicare": "12 t",
+      "Distanță între coloane": "3538 mm",
+      "Interval de înălțime": "230–1800 mm",
+      "Lungimea platformei": "6550 mm",
+      "Lățimea platformei": "610 mm",
+      "Distanță între platforme": "955–1330 mm"
+    }
+  },
+  "ceegos/l-4040wa-e.html": {
+    "name": "CEEGOS L-4040WA/E",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Distanță între coloane": "2905 mm",
+      "Înălțime totală": "2220 mm",
+      "Lățime totală": "3265 mm",
+      "Interval de înălțime": "205–1850 mm",
+      "Lungimea platformei": "4300 mm"
+    }
+  },
+  "ceegos/l-4040wa.html": {
+    "name": "CEEGOS L-4040WA",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Distanță între coloane": "2850 mm",
+      "Înălțime totală": "2222 mm",
+      "Lățime totală": "3158 mm",
+      "Interval de înălțime": "205–1850 mm",
+      "Lungimea platformei": "4600 mm"
+    }
+  },
+  "ceegos/l-4045wa-e.html": {
+    "name": "CEEGOS L-4045WA/E",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4,5 t",
+      "Distanță între coloane": "2850 mm",
+      "Înălțime totală": "2222 mm",
+      "Lățime totală": "3158 mm",
+      "Interval de înălțime": "205–1850 mm",
+      "Lungimea platformei": "4600 mm"
+    }
+  },
+  "ceegos/l-4045wa.html": {
+    "name": "CEEGOS L-4045WA",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4,5 t",
+      "Distanță între coloane": "3015 mm",
+      "Înălțime totală": "2222 mm",
+      "Lățime totală": "3320 mm",
+      "Interval de înălțime": "197–1850 mm",
+      "Lungimea platformei": "4990 mm"
+    }
+  },
+  "ceegos/l-4050wa-e.html": {
+    "name": "CEEGOS L-4050WA/E",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Distanță între coloane": "3015 mm",
+      "Înălțime totală": "2222 mm",
+      "Lățime totală": "3320 mm",
+      "Interval de înălțime": "197–1850 mm",
+      "Lungimea platformei": "4990 mm"
+    }
+  },
+  "ceegos/l-4055wa-e.html": {
+    "name": "CEEGOS L-4055WA/E",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5,5 t",
+      "Distanță între coloane": "2895 mm",
+      "Înălțime totală": "2254 mm",
+      "Lățime totală": "3295 mm",
+      "Interval de înălțime": "241–1850 mm",
+      "Lungimea platformei": "5160 mm"
+    }
+  },
+  "ceegos/l-4055wa.html": {
+    "name": "CEEGOS L-4055WA",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5,5 t",
+      "Distanță între coloane": "2895 mm",
+      "Înălțime totală": "2254 mm",
+      "Lățime totală": "3295 mm",
+      "Interval de înălțime": "241–1850 mm",
+      "Lungimea platformei": "5160 mm"
+    }
+  },
+  "ceegos/l-4063wa.html": {
+    "name": "CEEGOS L-4063WA",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "6,3 t",
+      "Distanță între coloane": "2895/3300 mm",
+      "Înălțime totală": "2254 mm",
+      "Lățime totală": "3699 mm",
+      "Interval de înălțime": "241–1850 mm",
+      "Lungimea platformei": "5770 mm"
+    }
+  },
+  "ceegos/l-4065wa-e.html": {
+    "name": "CEEGOS L-4065WA/E",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/6a47bd70400e91.jpg",
+    "specs": {
+      "Capacitate de ridicare": "6,5 t",
+      "Distanță între coloane": "2895/3300 mm",
+      "Înălțime totală": "2254 mm",
+      "Lățime totală": "3699 mm",
+      "Interval de înălțime": "241–1850 mm",
+      "Lungimea platformei": "5770 mm"
+    }
+  },
+  "ceegos/l-4080wa.html": {
+    "name": "CEEGOS L-4080WA",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/c87522074c1083.jpg",
+    "specs": {
+      "Capacitate de ridicare": "8 t",
+      "Distanță între coloane": "3063 mm",
+      "Înălțime totală": "2258 mm",
+      "Lățime totală": "3703 mm",
+      "Interval de înălțime": "241–1950 mm",
+      "Lungimea platformei": "6209 mm"
+    }
+  },
+  "ceegos/l-4c-60b.html": {
+    "name": "CEEGOS L-4C-60B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/0368c68e0abd39.jpg",
+    "specs": {
+      "Capacitate de ridicare": "6 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1830 mm",
+      "Înălțimea suporturilor ridicate": "1950 mm",
+      "Distanță între coloane": "3200 mm",
+      "Înălțime totală": "5200 mm"
+    }
+  },
+  "ceegos/l-4c-80b.html": {
+    "name": "CEEGOS L-4C-80B",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/ceegos/models/0368c68e0abd39.jpg",
+    "specs": {
+      "Capacitate de ridicare": "8 t",
+      "Înălțime minimă": "120 mm",
+      "Înălțime de ridicare": "1830 mm",
+      "Înălțimea suporturilor ridicate": "1950 mm",
+      "Distanță între coloane": "3200 mm",
+      "Înălțime totală": "5200 mm"
+    }
+  },
+  "ceegos/ls-440.html": {
+    "name": "CEEGOS LS-440",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/820b9879ef3256.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Distanță între coloane": "2858 mm",
+      "Înălțime totală": "2222 mm",
+      "Lățime totală": "3156 mm",
+      "Interval de înălțime": "235–1900 mm",
+      "Lungimea platformei": "4700 mm"
+    }
+  },
+  "ceegos/ls-455.html": {
+    "name": "CEEGOS LS-455",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/ceegos/models/820b9879ef3256.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5,5 t",
+      "Distanță între coloane": "2911 mm",
+      "Înălțime totală": "2254 mm",
+      "Lățime totală": "3311 mm",
+      "Interval de înălțime": "262–1922 mm",
+      "Lungimea platformei": "5160 mm"
+    }
+  },
+  "ceegos/m30.html": {
+    "name": "CEEGOS M30",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/076a2cde2d1cfd.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/m30e.html": {
+    "name": "CEEGOS M30E",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/076a2cde2d1cfd.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/mp35.html": {
+    "name": "CEEGOS MP35",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/89f73e27742c1d.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/mp35e.html": {
+    "name": "CEEGOS MP35E",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/89f73e27742c1d.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "110 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/ms301.html": {
+    "name": "CEEGOS MS301",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/1810ec98b5eed7.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3 t",
+      "Înălțime minimă": "340 mm",
+      "Înălțime de ridicare": "2140 mm",
+      "Lungimea platformei": "1600 mm",
+      "Lățimea platformei": "550 mm",
+      "Distanță între platforme": "920 mm"
+    }
+  },
+  "ceegos/ms305.html": {
+    "name": "CEEGOS MS305",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/1810ec98b5eed7.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "340 mm",
+      "Înălțime de ridicare": "2140 mm",
+      "Lungimea platformei": "1600 mm",
+      "Lățimea platformei": "550 mm",
+      "Distanță între platforme": "920 mm"
+    }
+  },
+  "ceegos/mt35.html": {
+    "name": "CEEGOS MT35",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/076a2cde2d1cfd.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/mt35e.html": {
+    "name": "CEEGOS MT35E",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/076a2cde2d1cfd.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,5 t",
+      "Înălțime minimă": "105 mm",
+      "Înălțime de ridicare": "1000 mm",
+      "Lungimea platformei": "1400 mm",
+      "Lățimea platformei": "530 mm",
+      "Distanță între platforme": "700 mm"
+    }
+  },
+  "ceegos/p425u4.html": {
+    "name": "CEEGOS P425U4",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/637b9cd6297ec2.jpg",
+    "specs": {
+      "Capacitate de ridicare": "≤ 2,5 t",
+      "Alimentare": "380 V · 50 Hz",
+      "Comandă": "24 V",
+      "Viteză de ridicare": "3,2 m/min",
+      "Număr de coloane": "4"
+    }
+  },
+  "ceegos/p436.ce.html": {
+    "name": "CEEGOS P436.CE",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,6 t",
+      "Interval de înălțime": "125–1845 mm",
+      "Lungimea platformei": "3300/4200 mm",
+      "Lățimea platformei": "475 mm",
+      "Distanță între platforme": "835 mm",
+      "Distanță între coloane": "2255 mm"
+    }
+  },
+  "ceegos/p436.html": {
+    "name": "CEEGOS P436",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,6 t",
+      "Interval de înălțime": "125–1845 mm",
+      "Lungimea platformei": "4200 mm",
+      "Lățimea platformei": "475 mm",
+      "Distanță între platforme": "835 mm",
+      "Distanță între coloane": "2255 mm"
+    }
+  },
+  "ceegos/p436.sr.html": {
+    "name": "CEEGOS P436.SR",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,6 t",
+      "Interval de înălțime": "125–1875 mm",
+      "Lungimea platformei": "3257 mm",
+      "Lățimea platformei": "475 mm",
+      "Distanță între platforme": "800 mm",
+      "Distanță între coloane": "2156 mm"
+    }
+  },
+  "ceegos/p436l.ce.html": {
+    "name": "CEEGOS P436L.CE",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,6 t",
+      "Interval de înălțime": "125–2100 mm",
+      "Lungimea platformei": "4620 mm",
+      "Lățimea platformei": "475 mm",
+      "Distanță între platforme": "835 mm",
+      "Distanță între coloane": "2385 mm"
+    }
+  },
+  "ceegos/p436l.html": {
+    "name": "CEEGOS P436L",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,6 t",
+      "Interval de înălțime": "125–2100 mm",
+      "Lungimea platformei": "4620 mm",
+      "Lățimea platformei": "475 mm",
+      "Distanță între platforme": "835 mm",
+      "Distanță între coloane": "2385 mm"
+    }
+  },
+  "ceegos/p440-2t.html": {
+    "name": "CEEGOS P440-2T",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/aed303fe20932b.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime de ridicare": "1850 mm",
+      "Înălțime totală": "2076 mm"
+    }
+  },
+  "ceegos/p440.ce.html": {
+    "name": "CEEGOS P440.CE",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Interval de înălțime": "130–2200 mm",
+      "Lungimea platformei": "4980 mm",
+      "Lățimea platformei": "508 mm",
+      "Distanță între platforme": "960 mm",
+      "Distanță între coloane": "2860 mm"
+    }
+  },
+  "ceegos/p440.html": {
+    "name": "CEEGOS P440",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/db838a1eef9569.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Interval de înălțime": "130–2200 mm",
+      "Lungimea platformei": "4980 mm",
+      "Lățimea platformei": "508 mm",
+      "Distanță între platforme": "960 mm",
+      "Distanță între coloane": "2860 mm"
+    }
+  },
+  "ceegos/p440h-2t.html": {
+    "name": "CEEGOS P440H-2T",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/aed303fe20932b.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime de ridicare": "2170 mm",
+      "Înălțime totală": "2476 mm"
+    }
+  },
+  "ceegos/pl2-230.html": {
+    "name": "CEEGOS PL2-230",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/64476045baabbc.jpg",
+    "specs": {
+      "Capacitate de ridicare": "2,3 t",
+      "Cilindri": "2",
+      "Acționare": "Hidraulic cu lanț",
+      "Deblocarea siguranțelor": "Electromagnetică",
+      "Comandă": "24 V",
+      "Număr de coloane": "2"
+    }
+  },
+  "ceegos/pl2-270.html": {
+    "name": "CEEGOS PL2-270",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/64476045baabbc.jpg",
+    "specs": {
+      "Capacitate de ridicare": "2,7 t",
+      "Cilindri": "2",
+      "Acționare": "Hidraulic cu lanț",
+      "Deblocarea siguranțelor": "Electromagnetică",
+      "Comandă": "24 V",
+      "Număr de coloane": "2"
+    }
+  },
+  "ceegos/pl2-320.html": {
+    "name": "CEEGOS PL2-320",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/7b24dd8121aa69.jpg",
+    "specs": {
+      "Capacitate de ridicare": "3,2 t",
+      "Cilindri": "2",
+      "Acționare": "Hidraulic cu lanț",
+      "Deblocarea siguranțelor": "Electromagnetică",
+      "Comandă": "24 V",
+      "Număr de coloane": "2"
+    }
+  },
+  "ceegos/psh2f.html": {
+    "name": "CEEGOS PSH2F",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/2b4ba4909d183d.jpg",
+    "specs": {
+      "Capacitate de ridicare": "2,2 t",
+      "Înălțime de ridicare": "1900 mm",
+      "Locuri de parcare": "4",
+      "Lățime totală": "4925 mm",
+      "Lungime totală": "5660 mm",
+      "Înălțime totală": "3600 mm"
+    }
+  },
+  "ceegos/s401p.html": {
+    "name": "CEEGOS S401P",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/b5ffdf04f0b669.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "200 mm",
+      "Înălțime de ridicare": "1850 mm",
+      "Lungimea platformei": "4500 mm",
+      "Lățimea platformei": "650 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "ceegos/s505p.html": {
+    "name": "CEEGOS S505P",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/b216926376b818.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "300 mm",
+      "Înălțime de ridicare": "2150 mm",
+      "Lungimea platformei": "5540 mm",
+      "Lățimea platformei": "580 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "ceegos/sf4040.html": {
+    "name": "CEEGOS SF4040",
+    "task": "Elevatoare",
+    "kind": "Pentru parcare",
+    "image": "/assets/ceegos/models/bfc16a1b55898f.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Deblocarea siguranțelor": "Pneumatică",
+      "Acționare": "Electrohidraulic",
+      "Număr de coloane": "4"
+    }
+  },
+  "ceegos/ts401.hr.html": {
+    "name": "CEEGOS TS401.HR",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6e610ec130a324.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "330 mm",
+      "Înălțime de ridicare": "2160 mm",
+      "Lungimea platformei": "4500 mm",
+      "Lățimea platformei": "605 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "ceegos/ts401.html": {
+    "name": "CEEGOS TS401",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6e610ec130a324.jpg",
+    "specs": {
+      "Capacitate de ridicare": "4 t",
+      "Înălțime minimă": "330 mm",
+      "Înălțime de ridicare": "1850 mm",
+      "Lungimea platformei": "4500 mm",
+      "Lățimea platformei": "605 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "ceegos/ts501.hr.html": {
+    "name": "CEEGOS TS501.HR",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6e610ec130a324.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "330 mm",
+      "Înălțime de ridicare": "2160 mm",
+      "Lungimea platformei": "5000 mm",
+      "Lățimea platformei": "605 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "ceegos/ts501.html": {
+    "name": "CEEGOS TS501",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/ceegos/models/6e610ec130a324.jpg",
+    "specs": {
+      "Capacitate de ridicare": "5 t",
+      "Înălțime minimă": "330 mm",
+      "Înălțime de ridicare": "1850 mm",
+      "Lungimea platformei": "5000 mm",
+      "Lățimea platformei": "605 mm",
+      "Distanță între platforme": "900 mm"
+    }
+  },
+  "maha/p1044.html": {
+    "name": "MAHA MBT 4200 LON W COMPETENCE",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/92dec030d03f.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "13000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm"
+    }
+  },
+  "maha/p1050.html": {
+    "name": "MAHA MBT 4200 LON W CLASSIC",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/87db21d7cb20.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "13000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm"
+    }
+  },
+  "maha/p1051.html": {
+    "name": "MAHA MBT 7250 EUROSYSTEM",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/469c8a5eaa34.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p1075.html": {
+    "name": "MAHA MBT 7200 LON W COMPETENCE",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/b1f2e21b864e.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p1076.html": {
+    "name": "MAHA MBT 7200 LON W CLASSIC",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/87db21d7cb20.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p1082.html": {
+    "name": "MAHA MBT 6200 LON W CLASSIC",
+    "task": "Standuri de frânare",
+    "kind": "Utilaje agricole și speciale",
+    "image": "/assets/maha/show/cfdc559a008a.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Ecartament minim": "400 mm",
+      "Ecartament maxim": "3600 mm",
+      "Viteza de testare": "3 km/h"
+    }
+  },
+  "maha/p1111.html": {
+    "name": "MAHA VZM 300",
+    "task": "Standuri de frânare",
+    "kind": "Instrumente și module",
+    "image": "/assets/maha/show/01945cd0733d.webp",
+    "specs": {
+      "Alimentare electrică": "230 V/15 V AC",
+      "Dimensiuni (l × H × A)": "124 x 55 x 245 mm",
+      "Intervalul de măsurare a decelerării": "0 - 20 m/s2",
+      "Forța pedală": "0 - 1 kN",
+      "Forța de tracțiune": "0 - 20 kN",
+      "Presiune.": "0 - 20 bar"
+    }
+  },
+  "maha/p1283.html": {
+    "name": "MAHA ZS SQUARE II 3.5 P",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/fdb5dce1cba7.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2016 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Dimensiunile platformei (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm",
+      "Dimensiuni (L × l × H)": "5471 × 2074 × 126 mm"
+    }
+  },
+  "maha/p1290.html": {
+    "name": "MAHA ZS SQUARE II 3.5 PF",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/473d02708a11.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2016 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Dimensiunile platformei (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm"
+    }
+  },
+  "maha/p1292.html": {
+    "name": "MAHA ZS SQUARE II 5.0 P",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/4b26cad42357.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Dimensiunile platformei (L × l × h)": "4800 × 617 × 150 mm",
+      "Lățimea de trecere în lumină": "950 mm",
+      "Dimensiuni (L × l × H)": "5868 × 2184 × 150 mm"
+    }
+  },
+  "maha/p1301.html": {
+    "name": "MAHA ZS SQUARE II 5.0 PF",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/473d02708a11.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Dimensiunile platformei (L × l × h)": "4800 × 617 × 150 mm",
+      "Lățimea de trecere în lumină": "950 mm"
+    }
+  },
+  "maha/p1313.html": {
+    "name": "MAHA VS SQUARE II 6.5 VAN",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/maha/show/7e5c84f26863.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW",
+      "Dimensiunile platformei (L × l × h)": "5600 × 650 × 175 mm",
+      "Lățimea de trecere în lumină": "848 mm",
+      "Dimensiuni (L × l × H)": "6958 × 2245 × 175 mm"
+    }
+  },
+  "maha/p1350.html": {
+    "name": "MAHA VS SQUARE II 6.5 MC",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/maha/show/46631736a8be.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW",
+      "Dimensiunile platformei (L × l × h)": "4400 × 650 × 175 mm",
+      "Lățimea de trecere în lumină": "848 mm",
+      "Dimensiuni (L × l × H)": "5758 × 2245 × 175 mm"
+    }
+  },
+  "maha/p1462.html": {
+    "name": "MAHA E-BOX for media supply",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/3d97d46b04b6.webp",
+    "specs": {
+      "Dimensiuni (L × l × H)": "1280 × 120 × 120 mm",
+      "Mâner E- BOX": "305 × 400 mm",
+      "Masa fără cablu": "13 kg"
+    }
+  },
+  "maha/p1463.html": {
+    "name": "MAHA E-BOX for media supply for utility chargers",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/15d3346746e5.webp",
+    "specs": {
+      "Dimensiuni (L × l × H)": "1461 × 410 × 450 mm",
+      "Mâner E- BOX": "85 × 410 × 450 mm",
+      "Masa fără cablu": "16 kg"
+    }
+  },
+  "maha/p1621.html": {
+    "name": "MAHA CARLIFT II 4.0",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/maha/show/0cb20ea8b3e2.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4000 kg",
+      "Înălțime maximă de ridicare": "1965 mm",
+      "Puterea sistemului de acționare": "2.2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "5790 × 3450 mm",
+      "Înălțimea cursei": "145 mm"
+    }
+  },
+  "maha/p1643.html": {
+    "name": "MAHA CARLIFT II 4.0 W",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/maha/show/25d88f401f23.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4000 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2.2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "5790 × 3480 mm",
+      "Înălțimea cursei": "175 mm"
+    }
+  },
+  "maha/p1644.html": {
+    "name": "MAHA CARLIFT II 5.0",
+    "task": "Elevatoare",
+    "kind": "Cu patru coloane",
+    "image": "/assets/maha/show/70ccd0d4d256.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "5.5 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "6770 × 3480 mm",
+      "Înălțimea cursei": "175 mm"
+    }
+  },
+  "maha/p1655.html": {
+    "name": "MAHA TWIN F IV 3.5 A",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/f1d68cf440cf.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1920 mm",
+      "Puterea sistemului de acționare": "2.2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Înălțimea de trecere deasupra suportului": "105 mm",
+      "Lățimea plăcilor de sprijin": "605 mm"
+    }
+  },
+  "maha/p1663.html": {
+    "name": "MAHA TWIN F IV 3.5 U",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/280d1f253639.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Puterea sistemului de acționare": "2.2 kW",
+      "Presiune de lucru": "270 bar",
+      "Înălțimea maximă de la podea": "1815 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Adâncime de montaj": "115 mm"
+    }
+  },
+  "maha/p1665.html": {
+    "name": "MAHA DUO CM 4.2 A",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/a7d96db27671.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4200 kg",
+      "Înălțime maximă de ridicare": "2075 mm",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "4200 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s."
+    }
+  },
+  "maha/p1705.html": {
+    "name": "MAHA DUO CM 4.2 U",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/c018dab77fb9.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4200 kg",
+      "Înălțime maximă de ridicare": "2075 mm",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "4200 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s."
+    }
+  },
+  "maha/p1721.html": {
+    "name": "MAHA DUO CM 5.0 A",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/d00ed4d2c31e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "5000 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 50/40 s."
+    }
+  },
+  "maha/p1727.html": {
+    "name": "MAHA DUO CM 5.0 U",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/237b9027cf70.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "5000 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 50/40 s."
+    }
+  },
+  "maha/p1754.html": {
+    "name": "MAHA MPL 3.5",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/ca5ae7e7714e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "450 mm",
+      "Puterea sistemului de acționare": "2.2 kW",
+      "În funcție de sarcină": "aproximativ 9 c/9 s",
+      "Adâncime de montaj": "260 mm",
+      "Lățimea plăcilor de sprijin": "683 mm"
+    }
+  },
+  "maha/p1811.html": {
+    "name": "MAHA MCL 22",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/fddc8f9114f0.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "5500 kg",
+      "Puterea sistemului de acționare per coloană": "2.2 kW",
+      "Masă per coloană": "400 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "150 s",
+      "Diametrul anvelopei (min - maxim)": "850 - 1250 mm"
+    }
+  },
+  "maha/p1815.html": {
+    "name": "MAHA RGA",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/08f43666782f.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "545 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "850 - 1250 mm"
+    }
+  },
+  "maha/p1818.html": {
+    "name": "MAHA RGA UC",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/9ecbe6d173a3.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "545 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "550 - 1500 mm"
+    }
+  },
+  "maha/p1821.html": {
+    "name": "MAHA RGA-GPGU",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/e2e805bed203.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "590 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Tensiunea încărcătorului": "230 V"
+    }
+  },
+  "maha/p1826.html": {
+    "name": "MAHA RGA T",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/ec05d83fb41a.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "5000 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "637 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "600 - 2000 mm"
+    }
+  },
+  "maha/p1831.html": {
+    "name": "MAHA MLT 1000",
+    "task": "Verificarea farurilor",
+    "kind": "Verificarea farurilor",
+    "image": "/assets/maha/show/53fe2ade427e.webp",
+    "specs": {
+      "Intensitate luminoasă": "0 - 40000 cd",
+      "Iluminanță": "0 - 64 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Jos.": "0 - 600 mm/10 m (0-6%)",
+      "Stânga.": "0 - 1000 mm/10 m (0-10%)",
+      "Corect.": "0 - 1000 mm/10 m (0-10%)"
+    }
+  },
+  "maha/p1882.html": {
+    "name": "MAHA TPS 25 EURO",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea vitezometrelor",
+    "image": "/assets/maha/show/142156a69478.webp",
+    "specs": {
+      "Sarcină pe axă": "1500 kg",
+      "Diametrul rolelor": "200 mm",
+      "Distanța dintre axele rolelor": "380 mm",
+      "Diametrul rolei": "200 mm",
+      "Lungimea rolelor": "400 mm",
+      "Dimensiunile ansamblului de role (h × l × L)": "225 × 560 × 605 mm"
+    }
+  },
+  "maha/p1892.html": {
+    "name": "MAHA TPS II EURO",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea vitezometrelor",
+    "image": "/assets/maha/show/a2c3b3cd1691.webp",
+    "specs": {
+      "Sarcină pe axă": "13000 kg",
+      "Ecartament minim": "820 mm",
+      "Ecartament maxim": "2620 mm",
+      "Diametrul rolei": "318 mm",
+      "Distanța dintre axele rolelor": "457 mm",
+      "Lungimea rolelor": "900 mm"
+    }
+  },
+  "maha/p1898.html": {
+    "name": "MAHA 3M SE-402",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Aparate de măsură",
+    "image": "/assets/maha/show/749661f4b5e5.webp",
+    "specs": {
+      "Masă": "aprox. 380 g",
+      "Domeniu de măsurare": "30-140 dB",
+      "Temperatura de funcționare": "-10 °C...+50 °C",
+      "Temperatura de păstrare": "-20 °C ..+60 °C",
+      "Funcționare baterie": "Baterie litiu 2500 mAh",
+      "Dimensiuni": "71 × 284 × 33 mm (fără microfon)"
+    }
+  },
+  "maha/p1901.html": {
+    "name": "MAHA SKM 2",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Aparate de măsură",
+    "image": "/assets/maha/show/e69969a2e0d4.webp",
+    "specs": {
+      "Domeniu de măsurare": "0 - 995 N",
+      "precizie": "+/- 10 N",
+      "Intervalul de temperatură": "+ 5...+ 40 °C",
+      "Înălțimea camerei de măsurare": "115 mm",
+      "Diametrul camerei de măsurare": "100 mm",
+      "Rezoluția afișajului": "64 × 128 pixeli"
+    }
+  },
+  "maha/p1904.html": {
+    "name": "MAHA MSD 3000",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm"
+    }
+  },
+  "maha/p1916.html": {
+    "name": "MAHA MINC-PROFI",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/090089327a97.webp",
+    "specs": {
+      "Sarcină pe axă": "2000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    }
+  },
+  "maha/p1921.html": {
+    "name": "MAHA MINC I EURO",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/68e8a197f380.webp",
+    "specs": {
+      "Sarcină pe axă": "3000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    }
+  },
+  "maha/p1922.html": {
+    "name": "MAHA MINC II EURO",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/88ce8303cecb.webp",
+    "specs": {
+      "Sarcină pe axă": "15000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "135 × 770 × 1020 mm"
+    }
+  },
+  "maha/p1928.html": {
+    "name": "MAHA PMS 3.5",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Detectoare de jocuri",
+    "image": "/assets/maha/show/1d89a34a70ee.webp",
+    "specs": {
+      "Sarcină maximă pe axă": "3500 kg",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Presiune de lucru": "120 bar",
+      "Sarcina maximă pe roată": "1750 kg",
+      "Relocarea plăcii de încercare": "100 mm",
+      "Viteza de deplasare a plăcii de încercare": "70 mm/s"
+    }
+  },
+  "maha/p1944.html": {
+    "name": "MAHA LMS 20.0",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Detectoare de jocuri",
+    "image": "/assets/maha/show/60323a5ecd93.webp",
+    "specs": {
+      "Sarcină maximă pe axă": "20000 kg",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Presiune de lucru": "120 bar",
+      "Sarcina maximă pe roată": "10000 kg",
+      "Relocarea plăcii de încercare": "104mm",
+      "Viteza de deplasare a plăcii de încercare": "50 mm/s"
+    }
+  },
+  "maha/p1956.html": {
+    "name": "MAHA MTL 15",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Linii mobile de inspecție",
+    "image": "/assets/maha/show/c6a6584f7022.webp",
+    "specs": {
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Container de 20 de picioare (h × l × L)": "2590 × 2437 × 6056 mm",
+      "Masa în stare de muncă": "aprox. 12500 kg",
+      "Sus": "JOST CC297 TL, CC 298 TR",
+      "Mai jos": "JOST CC299 TL, CC 300 BR"
+    }
+  },
+  "maha/p1965.html": {
+    "name": "MAHA MSR 400",
+    "task": "Măsurarea puterii",
+    "kind": "Pentru motociclete",
+    "image": "/assets/maha/show/e8d3b8870bde.webp",
+    "specs": {
+      "Sarcină pe axă": "1000 kg",
+      "Viteză maximă de testare": "320 km/h",
+      "Forță maximă de tracțiune": "6.5 kN",
+      "Dimensiunile suportului (lățime × înălțime × adâncime)": "860 × 1500 × 420 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A"
+    }
+  },
+  "maha/p1985.html": {
+    "name": "MAHA MSR 500/1 CAR",
+    "task": "Măsurarea puterii",
+    "kind": "MSR 500/1 și FPS 2700",
+    "image": "/assets/maha/show/872788a31f63.webp",
+    "specs": {
+      "Viteză maximă de testare": "300 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile suportului (lățime × înălțime × adâncime)": "860 × 1500 × 420 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Masa cu ambalaj": "cca 150 kg"
+    }
+  },
+  "maha/p2026.html": {
+    "name": "MAHA LPS 3000 Desk",
+    "task": "Măsurarea puterii",
+    "kind": "Consolă și module cu role",
+    "image": "/assets/maha/show/69dc2cc5a549.webp",
+    "specs": {
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "63 A",
+      "Dimensiunile suportului (înălțime × lățime × adâncime)": "1560 × 860 × 420 mm"
+    }
+  },
+  "maha/p2041.html": {
+    "name": "MAHA R 100/1",
+    "task": "Măsurarea puterii",
+    "kind": "Consolă și module cu role",
+    "image": "/assets/maha/show/bf5d44d3d4f7.webp",
+    "specs": {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "260 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Puterea maximă a frânei vortexului": "260 kW",
+      "Dimensiunile ansamblului de role (L × l × h)": "3345 × 1100 × 625 mm",
+      "Masă": "aproximativ 1200 kg"
+    }
+  },
+  "maha/p2071.html": {
+    "name": "MAHA R 200/2 divided",
+    "task": "Măsurarea puterii",
+    "kind": "Consolă și module cu role",
+    "image": "/assets/maha/show/0d76505fbf24.webp",
+    "specs": {
+      "Sarcină pe axă": "15000 kg",
+      "Viteză maximă de testare": "200 km/h",
+      "Forță maximă de tracțiune": "15 kN",
+      "Puterea maximă a frânelor vortex": "2 × 150 kW",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2260 × 1100 × 865 mm",
+      "Masă": "aproximativ 2500 kg"
+    }
+  },
+  "maha/p2075.html": {
+    "name": "MAHA FPS 2700",
+    "task": "Măsurarea puterii",
+    "kind": "MSR 500/1 și FPS 2700",
+    "image": "/assets/maha/show/3c2bb80e2c86.webp",
+    "specs": {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "200 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Dimensiuni (L × l1/l2 × h1/h2)": "3539 × 718/930 × 450/725 mm",
+      "Masă": "aprox. 1250 kg",
+      "Ecartament minim": "736 mm"
+    }
+  },
+  "maha/p2086.html": {
+    "name": "MAHA ASM-BF/1",
+    "task": "Măsurarea puterii",
+    "kind": "Teste în ciclul ASM",
+    "image": "/assets/maha/show/959e50f74f87.webp",
+    "specs": {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "3275 × 720 × 270/700 mm",
+      "Masă": "aproximativ 820 kg",
+      "Ecartament minim": "740 mm"
+    }
+  },
+  "maha/p2091.html": {
+    "name": "MAHA ASM-AF",
+    "task": "Măsurarea puterii",
+    "kind": "Teste în ciclul ASM",
+    "image": "/assets/maha/show/b4ebbd10e3bc.webp",
+    "specs": {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "3275 × 720 × 270/570 mm",
+      "Masă": "aproximativ 820 kg",
+      "Ecartament minim": "740 mm"
+    }
+  },
+  "maha/p2092.html": {
+    "name": "MAHA ASM-BF/2 4WD",
+    "task": "Măsurarea puterii",
+    "kind": "Teste în ciclul ASM",
+    "image": "/assets/maha/show/fc8e4f53c65e.webp",
+    "specs": {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "5660 × 3450 × 800 mm",
+      "Greutatea blocului cu role": "aproximativ 820 kg",
+      "Lungimea unei role": "850 mm"
+    }
+  },
+  "maha/p2096.html": {
+    "name": "MAHA ASM-P",
+    "task": "Măsurarea puterii",
+    "kind": "Teste în ciclul ASM",
+    "image": "/assets/maha/show/777bc3561dea.webp",
+    "specs": {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "6000 N",
+      "Dimensiuni la montajul încastrat (L × l × h)": "3640 × 932 × 450 mm",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm"
+    }
+  },
+  "maha/p2098.html": {
+    "name": "MAHA ASM-P-PLUS",
+    "task": "Măsurarea puterii",
+    "kind": "Teste în ciclul ASM",
+    "image": "/assets/maha/show/3c00242fac7d.webp",
+    "specs": {
+      "Sarcină pe axă": "5500 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "6000 N",
+      "Dimensiuni la montajul încastrat (L × l × h)": "3640 × 932 × 450 mm",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm"
+    }
+  },
+  "maha/p2099.html": {
+    "name": "MAHA AIR 1",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/bfa5f7c825fa.webp",
+    "specs": {
+      "Viteza fluxului de aer": "70 km/h",
+      "Debit de aer": "6200 m³/h",
+      "Puterea motorului": "0.4 KW",
+      "Siguranță fuzibilă": "10 A",
+      "Alimentare electrică": "230 V 50 Hz"
+    }
+  },
+  "maha/p2103.html": {
+    "name": "MAHA AIR 5",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/a8cd4b8737f8.webp",
+    "specs": {
+      "Viteza fluxului de aer": "78 km/h",
+      "Debit de aer": "21000 m³/h",
+      "Puterea motorului": "2.2 kW",
+      "Siguranță fuzibilă": "16 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50",
+      "Masă": "192 kg"
+    }
+  },
+  "maha/p2112.html": {
+    "name": "MAHA AIR 7",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/ce3f1ef153ed.webp",
+    "specs": {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "5.5 kW",
+      "Siguranță fuzibilă": "25 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg"
+    }
+  },
+  "maha/p2113.html": {
+    "name": "MAHA AIR 7/1",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/ce3f1ef153ed.webp",
+    "specs": {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "7.5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg"
+    }
+  },
+  "maha/p2114.html": {
+    "name": "MAHA AIR 7/1 TRUCK",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/139e5b3a4f1c.webp",
+    "specs": {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "7.5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm"
+    }
+  },
+  "maha/p2115.html": {
+    "name": "MAHA AIR 7/2",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/ce3f1ef153ed.webp",
+    "specs": {
+      "Viteza fluxului de aer": "78/98 km/h",
+      "Debit de aer": "21000 / 26500 m³/h",
+      "Puterea motorului": "1.9 / 6.5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg"
+    }
+  },
+  "maha/p2116.html": {
+    "name": "MAHA AIR 7/2 TRUCK",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/ba07af4947be.webp",
+    "specs": {
+      "Viteza fluxului de aer": "78 / 98 km/h",
+      "Debit de aer": "0 - 26500 m³/h",
+      "Puterea motorului": "2.5 / 6.5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm"
+    }
+  },
+  "maha/p2117.html": {
+    "name": "MAHA AIR 8",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/4f42d7e85def.webp",
+    "specs": {
+      "Viteza fluxului de aer": "aprox. 100 km/h",
+      "Debit de aer": "aprox. 53000 m³/h",
+      "Puterea motorului": "2 × 7.5 KW",
+      "Siguranță fuzibilă": "50 A",
+      "Alimentare electrică": "400 V",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm"
+    }
+  },
+  "maha/p2118.html": {
+    "name": "MAHA Auxiliary component blower",
+    "task": "Măsurarea puterii",
+    "kind": "Ventilatoare de răcire",
+    "image": "/assets/maha/show/a43c8d678e26.webp",
+    "specs": {
+      "Puterea motorului": "2.2 kW",
+      "Siguranță fuzibilă": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Debitul volumului": "540 m³/h",
+      "Debitul maxim la ieșirea din duză": "140 km/h",
+      "Masa totală": "60 kg"
+    }
+  },
+  "maha/p2120.html": {
+    "name": "MAHA MET 6.1",
+    "task": "Controlul emisiilor",
+    "kind": "Analizoare de gaze",
+    "image": "/assets/maha/show/c205d7a5d64f.webp",
+    "specs": {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Consumul de gaz": "3,5 l/min"
+    }
+  },
+  "maha/p2161.html": {
+    "name": "MAHA MET 6.2",
+    "task": "Controlul emisiilor",
+    "kind": "Opacimetre",
+    "image": "/assets/maha/show/16efafddc65c.webp",
+    "specs": {
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm",
+      "Masă": "aprox. 4.6 kg",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Timpul de încălzire a camerei de măsurare": "150 s",
+      "Putere de la rețeaua de bord": "10:30 În curent direct"
+    }
+  },
+  "maha/p2172.html": {
+    "name": "MAHA MET 6.3",
+    "task": "Controlul emisiilor",
+    "kind": "Testere combinate",
+    "image": "/assets/maha/show/780e81745d42.webp",
+    "specs": {
+      "Presiune de lucru": "750-1100 hPa",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm",
+      "Putere de la rețeaua de bord": "10:30 În curent direct",
+      "Masă": "aproximativ 5,0 kg",
+      "Gaze măsurabile": "HC, CO, CO2, O2"
+    }
+  },
+  "maha/p24811.html": {
+    "name": "MAHA C_MBT C 3.5 W220",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p24811.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 3 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p24812.html": {
+    "name": "MAHA C_MBT C 3.5 W250",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p24811.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 3 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p24813.html": {
+    "name": "MAHA C_MBT C 4.0 W220",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p24811.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p24814.html": {
+    "name": "MAHA C_MBT C 4.0 W250",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p24811.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p24815.html": {
+    "name": "MAHA C_MBT C 5.0 W280",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p24811.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "5000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p24974.html": {
+    "name": "MAHA MA STAR 5.5",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/maha/show/6e489f6ab00b.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5500 kg",
+      "Înălțime maximă de ridicare": "2065 mm",
+      "Puterea sistemului de acționare": "2 × 4.0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "120 mm",
+      "Gama de reglare a plăcii de sprijin": "85 - 115 mm"
+    }
+  },
+  "maha/p25090.html": {
+    "name": "MAHA C_MSD C 2.5 W220",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm"
+    }
+  },
+  "maha/p25091.html": {
+    "name": "MAHA C_MSD S 2.5 W220",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm"
+    }
+  },
+  "maha/p25092.html": {
+    "name": "MAHA C_MSD C 2.5 W250",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2500 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm"
+    }
+  },
+  "maha/p25093.html": {
+    "name": "MAHA C_MSD C 13.0 W220",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm"
+    }
+  },
+  "maha/p25094.html": {
+    "name": "MAHA C_MSD S 13.0 W220",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm"
+    }
+  },
+  "maha/p25095.html": {
+    "name": "MAHA C_MINC 2.5",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/099f3637712c.webp",
+    "specs": {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    }
+  },
+  "maha/p25097.html": {
+    "name": "MAHA C_MINC 4.0",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/099f3637712c.webp",
+    "specs": {
+      "Sarcină pe axă": "4000 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    }
+  },
+  "maha/p25118.html": {
+    "name": "MAHA C_MCD",
+    "task": "Standuri de frânare",
+    "kind": "Instrumente și module",
+    "image": "/assets/maha/p25118.webp",
+    "specs": {
+      "Dimensiuni (H × l × A)": "1180 x 550 x 460 mm",
+      "Masă": "aprox. 31 kg"
+    }
+  },
+  "maha/p25135.html": {
+    "name": "MAHA M4GT / MAHA 4 Gastester",
+    "task": "Controlul emisiilor",
+    "kind": "Analizoare de gaze",
+    "image": "/assets/maha/show/d4639b45e39b.webp",
+    "specs": {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25143.html": {
+    "name": "MAHA MO / MAHA Opazimeter",
+    "task": "Controlul emisiilor",
+    "kind": "Opacimetre",
+    "image": "/assets/maha/show/66bef9ca82c4.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm"
+    }
+  },
+  "maha/p25150.html": {
+    "name": "MAHA MCT / MAHA Combi Tester",
+    "task": "Controlul emisiilor",
+    "kind": "Testere combinate",
+    "image": "/assets/maha/show/42fd14d94fb7.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25259.html": {
+    "name": "MAHA TRUCKLIFT 2/1 RS 14.0",
+    "task": "Elevatoare",
+    "kind": "Pentru camioane",
+    "image": "/assets/maha/show/433967209c89.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "28000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "9.0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 /2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm"
+    }
+  },
+  "maha/p25264.html": {
+    "name": "MAHA TRUCKLIFT 3/2 RS 14.0",
+    "task": "Elevatoare",
+    "kind": "Pentru camioane",
+    "image": "/assets/maha/show/6f6461b23669.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "42000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "13.0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 / 2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm"
+    }
+  },
+  "maha/p25266.html": {
+    "name": "MAHA TRUCKLIFT 4/3 RS 14.0",
+    "task": "Elevatoare",
+    "kind": "Pentru camioane",
+    "image": "/assets/maha/show/146db22cccb7.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "56000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "16.0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 / 2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm"
+    }
+  },
+  "maha/p25268.html": {
+    "name": "MAHA MPJ 4.0/750 1S HM",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/7910b03983b8.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4,000 kg",
+      "Presiune de lucru": "144 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm"
+    }
+  },
+  "maha/p25277.html": {
+    "name": "MAHA MPJ 4.0/750 1S HA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/5b0e77d297dd.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4,000 kg",
+      "Presiune de lucru": "144 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm"
+    }
+  },
+  "maha/p25278.html": {
+    "name": "MAHA MPJ 16.5/750 1S FA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/55210cb0022c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm"
+    }
+  },
+  "maha/p25280.html": {
+    "name": "MAHA GMT 800",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/e8e4db959836.webp",
+    "specs": {
+      "Dimensiunea zonei de sprijin": "374 × 399 mm",
+      "Dimensiuni (L × l × H)": "61 × 381 × 211 mm",
+      "Capacitate de ridicare": "800 kg (cu pick-up central)",
+      "Masa fără accesorii": "27 kg (33 kg cu suport plat)",
+      "Suport de siguranță, diametre interne și externe": "45/80 și 45/70 mm"
+    }
+  },
+  "maha/p25285.html": {
+    "name": "MAHA MPJ 16.5/750 1S TA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/130b378fdc5c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm"
+    }
+  },
+  "maha/p25286.html": {
+    "name": "MAHA MPJ 16.5/750 1S HM",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/5f0ba434933c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Presiune de lucru": "254bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm"
+    }
+  },
+  "maha/p25287.html": {
+    "name": "MAHA MPJ 16.5/750 1S HA STOCK",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/f2161043d296.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm"
+    }
+  },
+  "maha/p25289.html": {
+    "name": "MAHA MPJ 16.5/750 1S HAE",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/e89f3fe5799d.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Puterea sistemului de acționare": "2.5 kW",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 68 mm"
+    }
+  },
+  "maha/p25290.html": {
+    "name": "MAHA MPJ 16.5/1200 2S FA STOCK",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/6f7df355b974.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "2067 mm",
+      "Presiune de lucru": "235 bar",
+      "Capacitate de încărcare rapidă": "400 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2"
+    }
+  },
+  "maha/p25292.html": {
+    "name": "MAHA MPJ 16.5/1200 2S TA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/b4ae764e348e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "2058 mm",
+      "Presiune de lucru": "235 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2"
+    }
+  },
+  "maha/p25293.html": {
+    "name": "MAHA MPJ 16.5/1200 2S HA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/dffbf5e51200.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2",
+      "Capacitate de încărcare rapidă": "400 kg",
+      "Înălțimea minimă a elevatorului": "După mărime individuală.",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "După mărime individuală."
+    }
+  },
+  "maha/p25294.html": {
+    "name": "MAHA MPJ 16.5/1200 3S FA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/ef1096762130.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1883 mm",
+      "Presiune de lucru": "190 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "3"
+    }
+  },
+  "maha/p25295.html": {
+    "name": "MAHA MPJ 16.5/1200 3S TA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/ab45e7cf7f72.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1874 mm",
+      "Presiune de lucru": "190 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "3"
+    }
+  },
+  "maha/p25296.html": {
+    "name": "MAHA MPJ 20.0/750 1S FA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/55210cb0022c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm"
+    }
+  },
+  "maha/p25297.html": {
+    "name": "MAHA MPJ 20.0/750 1S TA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/130b378fdc5c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Înălțime maximă de ridicare": "1930 mm",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1180 mm"
+    }
+  },
+  "maha/p25298.html": {
+    "name": "MAHA MPJ 20.0/750 1S HM",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/c5e0fe26cab6.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 86 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1 000 mm"
+    }
+  },
+  "maha/p25299.html": {
+    "name": "MAHA MPJ 20.0/750 1S HA",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/97a02a4baf3f.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 86 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1 000 mm"
+    }
+  },
+  "maha/p25300.html": {
+    "name": "MAHA M4GT T",
+    "task": "Controlul emisiilor",
+    "kind": "Analizoare de gaze",
+    "image": "/assets/maha/show/a2613f71347d.webp",
+    "specs": {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25308.html": {
+    "name": "MAHA M4GT CT",
+    "task": "Controlul emisiilor",
+    "kind": "Analizoare de gaze",
+    "image": "/assets/maha/show/b42ea329b568.webp",
+    "specs": {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25313.html": {
+    "name": "MAHA MO T",
+    "task": "Controlul emisiilor",
+    "kind": "Opacimetre",
+    "image": "/assets/maha/show/e85c43ecf657.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm"
+    }
+  },
+  "maha/p25321.html": {
+    "name": "MAHA MO CT",
+    "task": "Controlul emisiilor",
+    "kind": "Opacimetre",
+    "image": "/assets/maha/show/48cb89d10204.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm"
+    }
+  },
+  "maha/p25325.html": {
+    "name": "MAHA MCT T",
+    "task": "Controlul emisiilor",
+    "kind": "Testere combinate",
+    "image": "/assets/maha/show/72c5402a4820.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25333.html": {
+    "name": "MAHA MCT CT",
+    "task": "Controlul emisiilor",
+    "kind": "Testere combinate",
+    "image": "/assets/maha/show/4c4aa25f691a.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25406.html": {
+    "name": "MAHA Truckbay / SLW 60",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/ab26223fd958.webp",
+    "specs": {
+      "Sarcină pe axă": "20 t",
+      "Deschiderea șanțului de vizualizare": "1,02 m",
+      "Lățimea șanțului de vizualizare de mai jos": "1,62 m",
+      "Profilul de referință": "Acoperire role",
+      "Sistem de ridicare a canalului și de sprijin": "U 260",
+      "Sarcina estimată": "De SLW60 și DIN EN 1991-1-1:2010-12"
+    }
+  },
+  "maha/p25715.html": {
+    "name": "MAHA MA STAR 6.5",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/maha/show/6e489f6ab00b.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2065 mm",
+      "Puterea sistemului de acționare": "2 × 4.0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "44/44 sec.",
+      "Lumina sub picioare": "144 mm",
+      "Gama de reglare a plăcii de sprijin": "85 - 115 mm"
+    }
+  },
+  "maha/p25824.html": {
+    "name": "MAHA ZS SQUARE II 3.5 FT",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/83b6288a1eea.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1948 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "1350 mm",
+      "Extinderea pasului de sprijin longitudinal": "",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm"
+    }
+  },
+  "maha/p25826.html": {
+    "name": "MAHA ZS DUETT 3.5 FT",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/0c3cc6228df5.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1960 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "1350 mm",
+      "Extinderea pasului de sprijin longitudinal": "",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm"
+    }
+  },
+  "maha/p25828.html": {
+    "name": "MAHA ES SQUARE II 3.0 FT",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/eb3209371633.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1960 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Extinderea pasului de sprijin longitudinal": "",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm"
+    }
+  },
+  "maha/p25830.html": {
+    "name": "MAHA ES SOLIST 3.0 FT",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/d36fb30a2ac6.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1930 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Extinderea pasului de sprijin longitudinal": "",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm"
+    }
+  },
+  "maha/p25831.html": {
+    "name": "MAHA ZS SQUARE II 3.5 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/be331c2bb109.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1999 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2180 mm",
+      "Lățime totală": "2853 mm"
+    }
+  },
+  "maha/p25835.html": {
+    "name": "MAHA ZS DUETT 3.5 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/99d8c17cd8ea.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1972 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2180 mm",
+      "Lățime totală": "2853 mm"
+    }
+  },
+  "maha/p25836.html": {
+    "name": "MAHA ZS SQUARE II 4.5 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/5a9b1a71f122.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4500 kg",
+      "Înălțime maximă de ridicare": "2005 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm"
+    }
+  },
+  "maha/p25837.html": {
+    "name": "MAHA ZS DUETT 4.5 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/388bec14241e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "4500 kg",
+      "Înălțime maximă de ridicare": "1978 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm"
+    }
+  },
+  "maha/p25838.html": {
+    "name": "MAHA ZS SQUARE II 5.5 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/738ae30ff92e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5500 kg",
+      "Înălțime maximă de ridicare": "2005 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm"
+    }
+  },
+  "maha/p25840.html": {
+    "name": "MAHA ZS SQUARE II 6.5 KS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/bd52dcf817b6.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "1952 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2700 mm",
+      "Lățimea pasajului": "2440 mm",
+      "Lățime totală": "3380 mm"
+    }
+  },
+  "maha/p25841.html": {
+    "name": "MAHA ES SQUARE II 3.0 X",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/6a0319f55ef7.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1940 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Gama de reglare a plăcilor de sprijin": "78 - 109 mm",
+      "Înălțimea instalației": "104 mm",
+      "Adâncime de montaj": "2382 mm"
+    }
+  },
+  "maha/p25842.html": {
+    "name": "MAHA ES SOLIST 3.0 X",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/cf47c4a799ee.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1968 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Gama de reglare a plăcilor de sprijin": "84 - 105 mm",
+      "Înălțimea instalației": "104 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde"
+    }
+  },
+  "maha/p25874.html": {
+    "name": "MAHA MCT M",
+    "task": "Controlul emisiilor",
+    "kind": "Testere combinate",
+    "image": "/assets/maha/show/954e8320a670.webp",
+    "specs": {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C"
+    }
+  },
+  "maha/p25889.html": {
+    "name": "MAHA PARTICLE COUNTER",
+    "task": "Controlul emisiilor",
+    "kind": "Contoare de particule",
+    "image": "/assets/maha/show/7b99c270c96d.webp",
+    "specs": {
+      "Domeniu de măsurare": "0...10.000.000 #/cm3",
+      "Masă": "aprox. 8.5 kg",
+      "Alimentare electrică": "110-230 V/50/60 Hz",
+      "Principiul măsurării": "Încărcarea difuziunei (Încarcarea difuziei avansate)",
+      "Timpul de încălzire a camerei de măsurare": "240 s",
+      "Dimensiuni (L × l × H)": "505 × 210 × 310 mm"
+    }
+  },
+  "maha/p26119.html": {
+    "name": "MAHA C_MBT S 4.0 W220",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p26119.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p26122.html": {
+    "name": "MAHA C_MBT S 4.0 W250",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p26119.webp",
+    "specs": {
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p26123.html": {
+    "name": "MAHA C_MBT S 5.0 W280",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p26119.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "5000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p26146.html": {
+    "name": "MAHA C_MSD C 13.0 W250",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Testarea amortizoarelor",
+    "image": "/assets/maha/show/84f8b0ba991b.webp",
+    "specs": {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2500 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm"
+    }
+  },
+  "maha/p26286.html": {
+    "name": "MAHA C_MBT S 13.0 R100 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "13000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "202 mm"
+    }
+  },
+  "maha/p26321.html": {
+    "name": "MAHA C_MBT S 15.0 R100 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "15000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "202 mm"
+    }
+  },
+  "maha/p26322.html": {
+    "name": "MAHA C_MBT S 18.0 R115 MS",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26327.html": {
+    "name": "MAHA C_MBT S 18.0 R115 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26331.html": {
+    "name": "MAHA C_MBT S 18.0 R115 MI",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26332.html": {
+    "name": "MAHA C_MBT S 18.0 R160 MS",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26337.html": {
+    "name": "MAHA C_MBT S 18.0 R160 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26339.html": {
+    "name": "MAHA C_MBT S 20.0 R115 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "20000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm"
+    }
+  },
+  "maha/p26340.html": {
+    "name": "MAHA C_MBT S 20.0 R160 MU",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/p26286.webp",
+    "specs": {
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Afișarea valorilor măsurate": "0-45.5 kN",
+      "Sarcină admisă pe axă la traversare": "20000 kg",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN"
+    }
+  },
+  "maha/p26342.html": {
+    "name": "MAHA C_RGA 7.5 UC",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/28aaff800db5.webp",
+    "specs": {
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "525 kg",
+      "Siguranță fuzibilă": "B 16A RCD (30 mA)",
+      "Capacitatea de încărcare pe coloană (CE)": "7500 kg",
+      "Lățimea profilului coloanei": "180 mm",
+      "Lățimea șasiului": "1150 mm"
+    }
+  },
+  "maha/p26649.html": {
+    "name": "MAHA C_RGA 8.5 UC",
+    "task": "Elevatoare",
+    "kind": "Coloane mobile",
+    "image": "/assets/maha/show/28aaff800db5.webp",
+    "specs": {
+      "Capacitate de ridicare per coloană (CE)": "8500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW",
+      "Masă per coloană": "525 kg",
+      "Lățimea profilului coloanei": "180 mm",
+      "Lățimea șasiului": "1150 mm",
+      "Înălțimea șasiului": "131 mm"
+    }
+  },
+  "maha/p26744.html": {
+    "name": "MAHA AL II 2.6 PH W",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/b4dadc86f60a.webp",
+    "specs": {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 10 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1865 mm",
+      "Protruziunea maximă asupra platformei de curse": "80 mm"
+    }
+  },
+  "maha/p26769.html": {
+    "name": "MAHA C_MINC 18.0",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Derivă laterală",
+    "image": "/assets/maha/show/88ce8303cecb.webp",
+    "specs": {
+      "Sarcină pe axă": "18000 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "135 × 770 × 1020 mm"
+    }
+  },
+  "maha/p27303.html": {
+    "name": "MAHA C_MBT M 18.0 W301",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/ff591173e8f7.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Limita tehnică a forței de frânare": "30 kN",
+      "Viteză de testare": "2.2 km/h",
+      "Ecartament minim": "720 mm",
+      "Ecartament maxim": "3010 mm",
+      "Puterea sistemului de acționare": "2 × 9 kW"
+    }
+  },
+  "maha/p27304.html": {
+    "name": "MAHA C_MBT T 18.0 W360",
+    "task": "Standuri de frânare",
+    "kind": "Utilaje agricole și speciale",
+    "image": "/assets/maha/show/5ca00489c4e7.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW",
+      "Ecartament minim": "390 mm",
+      "Ecartament maxim": "3600 mm",
+      "Viteza de testare": "3 km/h"
+    }
+  },
+  "maha/p27305.html": {
+    "name": "MAHA C_MBT C 13.0 W280",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/p27305.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "13000 kg",
+      "Viteză de testare": "2.6 km/h",
+      "Puterea sistemului de acționare": "2 x 7.5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "2,6 km/h"
+    }
+  },
+  "maha/p27425.html": {
+    "name": "MAHA MSR 3000/2",
+    "task": "Măsurarea puterii",
+    "kind": "Standuri 4×4",
+    "image": "/assets/maha/show/ee9f4bc3218c.webp",
+    "specs": {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "300 km/h",
+      "Masă": "aprox. 4200 kg",
+      "Masa rotativă a unui bloc cu role": "aproximativ 260 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm"
+    }
+  },
+  "maha/p27450.html": {
+    "name": "MAHA MSR 3000/4",
+    "task": "Măsurarea puterii",
+    "kind": "Standuri 4×4",
+    "image": "/assets/maha/show/14275f801627.webp",
+    "specs": {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "300 km/h",
+      "Masă": "aprox. 4800 kg",
+      "Masa rotativă a unui bloc cu role": "cca 280 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm"
+    }
+  },
+  "maha/p27452.html": {
+    "name": "MAHA MSR 5000",
+    "task": "Măsurarea puterii",
+    "kind": "Standuri 4×4",
+    "image": "/assets/maha/show/a6da553167f1.webp",
+    "specs": {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "350 km/h",
+      "Masă": "aprox. 5000 kg",
+      "Masa rotativă a unui bloc cu role": "cca 280 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm"
+    }
+  },
+  "maha/p27475.html": {
+    "name": "MAHA MLT 3000 2.0",
+    "task": "Verificarea farurilor",
+    "kind": "Verificarea farurilor",
+    "image": "/assets/maha/show/0ffc3ae732eb.webp",
+    "specs": {
+      "Intensitate luminoasă": "0 - 125000 cd",
+      "Iluminanță": "0 - 200 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Sus din centrul spotului luminos.": "0 - 800 mm/10 m (0-8%)",
+      "Sus din unghiul înclinat": "0 - 300 mm/10 m (0-3%)",
+      "Jos.": "0 - 700 mm/10 m (0-7%)"
+    }
+  },
+  "maha/p27479.html": {
+    "name": "MAHA MLT 3000 2.0 P",
+    "task": "Verificarea farurilor",
+    "kind": "Verificarea farurilor",
+    "image": "/assets/maha/show/523166d83198.webp",
+    "specs": {
+      "Intensitate luminoasă": "0 - 125000 cd",
+      "Iluminanță": "0 - 200 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Sus din centrul spotului luminos.": "0 - 800 mm/10 m (0-8%)",
+      "Sus din unghiul înclinat": "0 - 300 mm/10 m (0-3%)",
+      "Jos.": "0 - 700 mm/10 m (0-7%)"
+    }
+  },
+  "maha/p27845.html": {
+    "name": "MAHA C_MTL M 18.0 W301",
+    "task": "Standuri de frânare",
+    "kind": "Camioane",
+    "image": "/assets/maha/show/ad5831d244e3.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Limita tehnică a forței de frânare": "30 kN",
+      "Viteză de testare": "2.4 km/h",
+      "Ecartament minim": "750 mm",
+      "Ecartament maxim": "3010 mm",
+      "Puterea sistemului de acționare": "2 × 9 kW"
+    }
+  },
+  "maha/p28224.html": {
+    "name": "MAHA ZS DUETT 5.0 GS",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/388bec14241e.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "1978 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm"
+    }
+  },
+  "maha/p28284.html": {
+    "name": "MAHA SC202",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Aparate de măsură",
+    "image": "/assets/maha/show/9f085188834c.webp",
+    "specs": {
+      "Domeniu de măsurare": "25.5 - 140 dB",
+      "Masă": "aprox. 358 g",
+      "Temperatura de funcționare": "0 °C - +40 °C",
+      "Depozitarea fără baterii": "-20 °C - +60 °C",
+      "Funcționare baterie": "Baterie litiu 2200 mAh"
+    }
+  },
+  "maha/p28288.html": {
+    "name": "MAHA SC250",
+    "task": "Diagnosticarea vehiculelor",
+    "kind": "Aparate de măsură",
+    "image": "/assets/maha/show/a3f3ace9e5e0.webp",
+    "specs": {
+      "Domeniu de măsurare": "16.5 - 140.1 dB",
+      "Masă": "aprox. 358 g",
+      "Temperatura de funcționare": "-10 °C - +50 °C",
+      "Depozitarea fără baterii": "-20 °C - +60 °C",
+      "Funcționare baterie": "Baterie litiu 2200 mAh"
+    }
+  },
+  "maha/p28551.html": {
+    "name": "MAHA DUO CM 5.0 U PTI",
+    "task": "Elevatoare",
+    "kind": "Tip foarfecă",
+    "image": "/assets/maha/show/d0d9a2310492.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "5.5 kW",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l × H)": "5200 × 2210 × 290 mm"
+    }
+  },
+  "maha/p4311.html": {
+    "name": "MAHA AL II 2.0",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/03cbb47af303.webp",
+    "specs": {
+      "Capacitate de ridicare": "2000 kg",
+      "Cursă utilă": "250 mm",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    }
+  },
+  "maha/p4327.html": {
+    "name": "MAHA AL II 2.0 PH",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/9dee685d55f5.webp",
+    "specs": {
+      "Capacitate de ridicare": "2000 kg at 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    }
+  },
+  "maha/p4328.html": {
+    "name": "MAHA AL II 2.6 PH",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/cee9015b18e0.webp",
+    "specs": {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    }
+  },
+  "maha/p4330.html": {
+    "name": "MAHA AL II 2.6 PH S",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/cee9015b18e0.webp",
+    "specs": {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    }
+  },
+  "maha/p4331.html": {
+    "name": "MAHA AL II 4.0 PH W",
+    "task": "Elevatoare",
+    "kind": "Cricuri, traverse și accesorii",
+    "image": "/assets/maha/show/0238d281ac6b.webp",
+    "specs": {
+      "Capacitate de ridicare": "4000 kg at 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "796 - 1650 mm"
+    }
+  },
+  "maha/p4467.html": {
+    "name": "MAHA CONNECT CUBE V3",
+    "task": "Standuri de frânare",
+    "kind": "Instrumente și module",
+    "image": "/assets/maha/show/ca87f1b31c51.webp",
+    "specs": {
+      "Dimensiuni (l × H × A)": "aprox. 90 x 135 x 46 mm",
+      "Masă": "aprox. 35 kg",
+      "Temperatura de funcționare": "-10°C...+45°C",
+      "Temperatura de păstrare": "-20°C...+60°C",
+      "Baterie construită": "Acumulator LiPo reîncărcabil, 10 000 mAh",
+      "Unitate de alimentare cu energie electrică": "Intrare AC, 230 V / 0.5 A"
+    }
+  },
+  "maha/p4745.html": {
+    "name": "MAHA M35-44F",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/8a68d501e5da.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2090 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm"
+    }
+  },
+  "maha/p4751.html": {
+    "name": "MAHA M35-44R",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/1e8f7f570b4a.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2000 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm"
+    }
+  },
+  "maha/p4760.html": {
+    "name": "MAHA M35-44MF",
+    "task": "Elevatoare",
+    "kind": "Îngropate",
+    "image": "/assets/maha/show/f835e461c011.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1974 mm",
+      "Puterea sistemului de acționare": "3.0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 630 × 80 mm",
+      "Lățimea de trecere în lumină": "900 mm"
+    }
+  },
+  "maha/p4776.html": {
+    "name": "MAHA MA STAR 3.5 A",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/maha/show/69021574145c.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "100 mm",
+      "Gama de reglare a plăcii de sprijin": "80 - 110 mm"
+    }
+  },
+  "maha/p4778.html": {
+    "name": "MAHA MA STAR 3.5 S",
+    "task": "Elevatoare",
+    "kind": "Cu două coloane",
+    "image": "/assets/maha/show/7914f3be2be7.webp",
+    "specs": {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "100 mm",
+      "Gama de reglare a plăcii de sprijin": "80 - 110 mm"
+    }
+  },
+  "maha/p864.html": {
+    "name": "MAHA MBT 2250 EUROSYSTEM",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/show/542803d75cd8.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Puterea sistemului de acționare": "2 × 3 kW",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p941.html": {
+    "name": "MAHA MBT 1000 EUROSYSTEM",
+    "task": "Standuri de frânare",
+    "kind": "Motociclete",
+    "image": "/assets/maha/show/14a81bc7334d.webp",
+    "specs": {
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "3 kW",
+      "Afișarea valorilor măsurate": "0 - 3 kN",
+      "Sarcina admisibilă pe roată în timpul călătoriei": "1000 kg",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0 - 3 kN"
+    }
+  },
+  "maha/p957.html": {
+    "name": "MAHA MBT 3250 EUROSYSTEM",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/show/5a14cd271ce8.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "8000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 5.5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p980.html": {
+    "name": "MAHA MBT 3200 LON",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/show/21f3ed17282b.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "8000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 5.5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800mm",
+      "Viteza de testare": "5 km/h"
+    }
+  },
+  "maha/p981.html": {
+    "name": "MAHA MBT 4250 EUROSYSTEM",
+    "task": "Standuri de frânare",
+    "kind": "Autoturisme și furgonete",
+    "image": "/assets/maha/show/6b22c625fa5a.webp",
+    "specs": {
+      "Sarcină admisă pe axă la traversare": "13000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm"
+    }
+  },
+  "hunter/auto34r.html": {
+    "name": "HUNTER Auto34R",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/auto34r/hero.jpg",
+    "specs": {
+      "Diametrul jantei": "10–34″",
+      "Diametrul maxim al anvelopei": "1651 mm (65″)",
+      "Lățimea maximă a roții": "482 mm (19″)",
+      "Acționare": "Până la 14 rot/min în sens orar, 7 rot/min în sens antiorar",
+      "Cuplu": "1175 N·m conform tabelului final",
+      "Alimentare electrică": "208–230 V, 6 A, 50 Hz, monofazat, ștecher de 16 A"
+    }
+  },
+  "hunter/autocomp-elite.html": {
+    "name": "HUNTER AutoComp Elite®",
+    "task": "Rectificarea frânelor",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-e34bfd40fc1a7389.webp",
+    "specs": {
+      "Alimentare conform broșurii rusești": "230 V, 50–60 Hz",
+      "Turația arborelui principal": "0–150 rot/min, cu corecție automată ACT",
+      "Motor": "1,5 CP (1,12 kW) la 3 450 rot/min",
+      "Diametrele discului indicate în tabelul din 2017": "400 și 413 mm",
+      "Grosimile discului indicate în tabelul din 2017": "70 și 83 mm",
+      "Alimentare": "109 mm"
+    }
+  },
+  "hunter/automatic-swing-arm.html": {
+    "name": "HUNTER TCX59",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/swing-arm/tcx59.jpg",
+    "specs": {
+      "Prindere exterioară": "10–26″",
+      "Prindere interioară": "12–28″",
+      "Cu adaptoare opționale": "6–30″",
+      "Diametrul maxim al anvelopei": "1 143 mm (45″)",
+      "Lățimea maximă a jantei": "356 mm (14″)",
+      "Deschiderea dispozitivului de desprindere": "432 mm (17″)"
+    }
+  },
+  "hunter/automatic-tilt-back.html": {
+    "name": "HUNTER Automatic Tilt-Back TCX52",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/guide/tb97.webp",
+    "specs": {
+      "Prindere exterioară": "11–22″",
+      "Prindere interioară": "13–25″",
+      "Diametru maxim anvelopă": "1 000 mm",
+      "Lățime maximă jantă": "12,5″",
+      "Deschidere paletă": "320 mm",
+      "Presiune de lucru": "8–10 bar"
+    }
+  },
+  "hunter/bl-series.html": {
+    "name": "HUNTER BL Series",
+    "task": "Rectificarea frânelor",
+    "kind": "",
+    "image": "/assets/hunter/catalog-b3929801427358fc.jpg",
+    "specs": {
+      "Diametrul discului de frână": "152–558 mm",
+      "Diametrul tamburului de frână": "152–609 mm",
+      "Puterea motorului, opțional": "1,5 hp",
+      "Sarcina maximă pe dorn": "90 kg",
+      "Turațiile arborelui principal": "85 / 110 / 175 rot/min",
+      "Avans reglabil continuu": "0,05–0,36 mm/rot"
+    }
+  },
+  "hunter/center-clamp.html": {
+    "name": "HUNTER TCX70",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/center-clamp/tcx70.jpg",
+    "specs": {
+      "Diametrul jantei": "12–30″",
+      "Diametrul maxim al roții": "1 143 mm (45″)",
+      "Lățimea maximă a roții": "381 mm (15″)",
+      "În sens orar": "7 sau 17 rot/min",
+      "În sens antiorar": "7 rot/min",
+      "Cuplu": "880 N·m"
+    }
+  },
+  "hunter/dsp700.html": {
+    "name": "Hunter DSP700",
+    "task": "Geometria roților",
+    "kind": "",
+    "image": "",
+    "specs": {
+      "Modele": "DSP706 și DSP708",
+      "Diametrul jantelor cu adaptoare standard": "10–24,5″ (254–622 mm)",
+      "Diametrul jantei cu extensii": "Până la 28″",
+      "Ampatament": "1778–5334 mm",
+      "Ecartament": "1168–2286 mm",
+      "Masa senzorului scurt / lung": "2,95 / 3,29 kg"
+    }
+  },
+  "hunter/hawkeye-elite.html": {
+    "name": "HUNTER HawkEye® Elite",
+    "task": "Geometria roților",
+    "kind": "",
+    "image": "/assets/hunter/elite/hero.webp",
+    "specs": {
+      "Sistem de camere": "HawkEye® Elite HE421, patru camere",
+      "Rezoluția fiecărei camere": "2 608 × 1 952 pixeli",
+      "Rezoluția totală conform broșurii": "Aprox. 20 MP",
+      "Masa țintei": "2,7 kg",
+      "Proeminența țintei": "Aprox. 228 mm",
+      "Timp de montare a unei ținte": "Aprox. 5 s"
+    }
+  },
+  "hunter/hawkeye-xl.html": {
+    "name": "HUNTER HawkEye® XL",
+    "task": "Geometria roților",
+    "kind": "",
+    "image": "/assets/hunter/xl/hero.webp",
+    "specs": {
+      "Axe măsurate simultan": "3",
+      "Configurații de axe acceptate": "60+",
+      "Măsurarea a trei axe": "4 minute",
+      "Compensarea bătăii prin rulare": "Fără ridicarea vehiculului",
+      "Lungimea remorcii conform Hunter": "Până la 16 m",
+      "De la camere la ținta cea mai îndepărtată": "Până la 18 m"
+    }
+  },
+  "hunter/hd-elite.html": {
+    "name": "HUNTER HD Elite™",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/hd-elite-cutout.png",
+    "specs": {
+      "Lățimea maximă a roții": "19,5″",
+      "Diametrul maxim al jantei": "30″",
+      "Diametrul maxim al roții": "1 219 mm cu elevator, 1 321 mm fără elevator",
+      "Masa maximă a anvelopei": "227 kg",
+      "Diametrul minim al anvelopei pentru utilizarea rolei de sarcină": "660 mm",
+      "Turația de echilibrare": "100 rot/min"
+    }
+  },
+  "hunter/heavy-duty-tyre-changers.html": {
+    "name": "HUNTER Heavy-Duty Tyre Changers",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/hd/132.webp",
+    "specs": {
+      "TCX635HD, diametrul jantei și masa maximă a roții": "368–622 mm, până la 700 kg",
+      "TCX645HD, diametrul jantei și masa maximă a roții": "356–1 168 mm, până la 997,9 kg",
+      "TCX660HD, diametrul jantei și masa maximă a roții": "356–1 422 mm, până la 2 500 kg",
+      "TCX660HD, diametrul maxim al anvelopei": "2 600 mm"
+    }
+  },
+  "hunter/hunternet.html": {
+    "name": "HunterNet®",
+    "task": "Software pentru service-uri",
+    "kind": "",
+    "image": "/assets/hunter/guide/hn100.webp",
+    "specs": {
+      "Performanța atelierului": "Monitorizare",
+      "Comunicarea cu clienții": "Rezultate digitale",
+      "Trenul de rulare": "Date tehnice",
+      "Statistici": "Generarea rapoartelor"
+    }
+  },
+  "hunter/l-451l.html": {
+    "name": "HUNTER L-451L",
+    "task": "Elevatoare",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-ec436574693253c0.webp",
+    "specs": {
+      "Masa maximă a vehiculului": "8 164 kg",
+      "Lățimea fiecărei platforme": "26″ (aprox. 660 mm)",
+      "Ampatament maxim pentru întreținere generală, versiune alungită / standard": "5 766 / 4 902 mm",
+      "Ampatament maxim pentru geometria a două roți, versiune alungită / standard": "5 360 / 4 496 mm",
+      "Ampatament minim și maxim pentru geometria celor patru roți": "2 235–4 013 mm",
+      "Înălțimea platformelor coborâte / înălțimea de ridicare": "222 / 1 905 mm"
+    }
+  },
+  "hunter/maverick.html": {
+    "name": "HUNTER Maverick®",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/maverick/hero.jpg",
+    "specs": {
+      "Diametrul jantei": "254–864 mm (10–34″)",
+      "Diametrul maxim al anvelopei": "1270 mm (50″)",
+      "Lățimea maximă a roții": "483 mm (19″)",
+      "Alimentare cu aer": "8,6 ± 1,7 bar (125 ± 25 psi)",
+      "Alimentare TCM": "220 V, monofazat, 60 Hz",
+      "Alimentare TCME-215": "220 V, monofazat, 50 Hz"
+    }
+  },
+  "hunter/pa200-proalign.html": {
+    "name": "HUNTER PA200 ProAlign® HawkEye HS221",
+    "task": "Geometria roților",
+    "kind": "",
+    "image": "",
+    "specs": {
+      "Diametrul jantei cu adaptoare standard": "10–24,5″ (254–622 mm)",
+      "Cu extensii": "Până la 28″",
+      "Diametrul exterior al anvelopei pentru kitul 20-1789-1": "534–1016 mm",
+      "Cursa traversei HS221ML2E": "1460 mm",
+      "Cursa traversei HS221CM2E": "902 mm",
+      "Lățimea traversei HS221ML și HS221CM": "2667 mm"
+    }
+  },
+  "hunter/proalign.html": {
+    "name": "HUNTER ProAlign® HawkEye Lite",
+    "task": "Geometria roților",
+    "kind": "",
+    "image": "/assets/hunter/proalign/hero.webp",
+    "specs": {
+      "Cursa traversei HS222MLAS": "1460 mm",
+      "Cursa traversei HS222CMAE": "902 mm",
+      "Montarea camerelor lângă perete": "Aprox. 25 mm de perete",
+      "Dimensiuni PA210E": "1486 × 699 × 597 mm",
+      "Dimensiuni PA220E": "1016 × 914 × 534 mm",
+      "Dimensiuni PA260E": "1651–1727 × 813 × 635 mm"
+    }
+  },
+  "hunter/quick-check-commercial.html": {
+    "name": "HUNTER Quick Check® Commercial",
+    "task": "Verificarea vehiculelor",
+    "kind": "",
+    "image": "/assets/hunter/catalog-edc0e7f7894a8dd5.jpg",
+    "specs": {
+      "Îmbunătățirea eficienței consumului, conform Hunter": "2%",
+      "Creșterea duratei de viață a anvelopelor, conform Hunter": "20%",
+      "Rezultatele măsurării profilului anvelopelor": "3D",
+      "Imagini pentru fiecare vehicul": "40+",
+      "Verificare din mers conform Hunter": "Sub 30 de secunde",
+      "Măsurători pe anvelopă la verificarea geometriei": "16"
+    }
+  },
+  "hunter/quick-check-drive.html": {
+    "name": "HUNTER Quick Check Drive®",
+    "task": "Verificarea vehiculelor",
+    "kind": "",
+    "image": "/assets/hunter/catalog-2d2430b8305fb22a.jpg",
+    "specs": {
+      "Identificarea necesității de reglare, conform Hunter": "De 5 ori mai frecvent",
+      "Rezultatele măsurării profilului anvelopelor": "3D",
+      "Imagini pentru fiecare vehicul": "40+",
+      "Aprobări ale producătorilor auto (OEM)": "25+",
+      "Sistem optic de verificare conform Hunter": "8 camere și 32 de lasere",
+      "Măsurători pe anvelopă la verificarea geometriei": "16"
+    }
+  },
+  "hunter/revolution.html": {
+    "name": "HUNTER Revolution™",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/revolution/revolution.jpg",
+    "specs": {
+      "Versiunea din broșură": "TCR1S",
+      "Diametrul jantei": "305–762 mm (12–30″)",
+      "Diametrul maxim al anvelopei": "1270 mm (50″)",
+      "Lățimea maximă a roții": "381 mm (15″)",
+      "Acționare": "Până la 15 rot/min în ambele sensuri, 1186 N·m",
+      "Alimentare": "380 V, trifazat, 6 A, 50 Hz"
+    }
+  },
+  "hunter/road-force-elite.html": {
+    "name": "HUNTER Road Force® Elite",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-89a7801e65d9bfff.webp",
+    "specs": {
+      "Lățimea jantei": "38–521 mm",
+      "Interval standard de diametre ale jantei": "254–762 mm",
+      "Interval pentru jante din aliaj ușor ALU": "356–1 118 mm",
+      "Diametrul maxim al roții": "1 016 mm",
+      "Lățimea maximă a roții": "508 mm",
+      "Masa maximă a roții": "79 kg"
+    }
+  },
+  "hunter/road-force-walkaway.html": {
+    "name": "HUNTER Road Force® WalkAway™ (RFW)",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/rfw-product.webp",
+    "specs": {
+      "Lățimea jantei": "38–521 mm",
+      "Diametrul jantei": "254–762 mm",
+      "Diametrul jantei din aliaj ușor ALU": "356–1.016 mm",
+      "Diametrul maxim al anvelopei": "1 016 mm",
+      "Lățimea maximă a anvelopei": "508 mm",
+      "Masa maximă a anvelopei": "79 kg"
+    }
+  },
+  "hunter/rx45.html": {
+    "name": "HUNTER RX45",
+    "task": "Elevatoare",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
+    "specs": {
+      "Capacitate de ridicare RX45 / RX45L": "4 500 kg",
+      "Ampatament maxim pentru întreținere generală RX45, pe pardoseală / încastrat": "4 343 / 4 241 mm",
+      "Ampatament maxim pentru geometria a două roți RX45, pe pardoseală / încastrat": "4 216 / 4 115 mm",
+      "Ampatament minim și maxim pentru geometria celor patru roți": "2 235–4 013 mm",
+      "Înălțime în poziție coborâtă / înălțime maximă de ridicare": "222 / 1 829 mm",
+      "Lățimea platformei": "610 mm"
+    }
+  },
+  "hunter/rx45l.html": {
+    "name": "HUNTER RX45L",
+    "task": "Elevatoare",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
+    "specs": {
+      "Capacitate de ridicare": "4 500 kg",
+      "Ampatament maxim pentru geometria a două roți, pe pardoseală / încastrat": "4 547 / 4 445 mm",
+      "Lungime conform desenului": "6 458 mm",
+      "Lățimea platformei": "610 mm",
+      "Presiunea de lucru a aerului": "6,2–10,3 bar",
+      "Alimentare electrică -215E": "208/230 V, monofazat, 50 Hz"
+    }
+  },
+  "hunter/rx54.html": {
+    "name": "HUNTER RX54",
+    "task": "Elevatoare",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
+    "specs": {
+      "Capacitate de ridicare": "5 400 kg",
+      "Înălțime minimă": "254 mm",
+      "Ampatament maxim pentru întreținere generală, pe pardoseală / încastrat": "4 673 / 4 572 mm",
+      "Ampatament maxim pentru geometria a două roți, pe pardoseală / încastrat": "4 547 / 4 445 mm"
+    }
+  },
+  "hunter/scissor-alignment-lifts.html": {
+    "name": "HUNTER Scissor Alignment Lifts",
+    "task": "Elevatoare",
+    "kind": "",
+    "image": "/assets/hunter/catalog-cc111802cb279054.jpg",
+    "specs": {
+      "Capacități de ridicare disponibile": "4 500–7 200 kg",
+      "Traverse pneumatice cu brațe pivotante, opțional": "2",
+      "Lățimea platformelor": "610 mm",
+      "Ampatament pentru reglarea geometriei": "4 216–4 953 mm, în funcție de model",
+      "Ampatament RX55 la reglajul pe două roți": "4 547 mm",
+      "Ampatament RX63 la reglajul pe două roți": "4 623 mm"
+    }
+  },
+  "hunter/smartweight-hn-swhn00e.html": {
+    "name": "HUNTER SmartWeight® HN — SWHN00E",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/smartweight-hn-cutout.png",
+    "specs": {
+      "Model": "SWHN00E",
+      "Lățimea jantei": "38–521 mm (1,5–20,5″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "356–1 016 mm (14–40″)",
+      "Diametrul maxim al anvelopei": "1 118 mm (44″)",
+      "Lățimea maximă a anvelopei": "508 mm (20″)"
+    }
+  },
+  "hunter/smartweight-pro-swp00e.html": {
+    "name": "HUNTER SmartWeight® Pro — SWP00E",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/smartweight-pro-cutout.png",
+    "specs": {
+      "Model": "SWP00E",
+      "În dotarea standard": "Configurația de bază SmartWeight Pro",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)"
+    }
+  },
+  "hunter/smartweight-pro-swp60e.html": {
+    "name": "HUNTER SmartWeight® Pro — SWP60E",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/smartweight-pro-cutout.png",
+    "specs": {
+      "Model": "SWP60E",
+      "În dotarea standard": "Capac de protecție",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)"
+    }
+  },
+  "hunter/smartweight-pro-swp70e.html": {
+    "name": "HUNTER SmartWeight® Pro — SWP70E",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/smartweight-pro-cutout.png",
+    "specs": {
+      "Model": "SWP70E",
+      "În dotarea standard": "Capac de protecție și laser extern",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)"
+    }
+  },
+  "hunter/smartweight.html": {
+    "name": "HUNTER SmartWeight®",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/hunter/smartweight-pro-cutout.png",
+    "specs": {
+      "Echilibrare cu o singură greutate, conform Hunter": "60 % din cazuri",
+      "Reducerea consumului de greutăți, conform Hunter": "30 %",
+      "Economie medie anuală la masa greutăților, conform Hunter": "7.130 oz",
+      "SmartWeight® Pro · diametrul și masa maximă ale anvelopei": "965 mm / 61 kg",
+      "SmartWeight® Hybrid · diametrul și masa maximă ale anvelopei": "1 117 mm / 79 kg",
+      "Turația de echilibrare Pro / Hybrid": "150 / 300 rot/min"
+    }
+  },
+  "hunter/swing-arm.html": {
+    "name": "HUNTER TCX53",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/tcx53/tcx53.jpg",
+    "specs": {
+      "Prindere exterioară": "254–660 mm (10–26″)",
+      "Diametru maxim anvelopă": "1 168 mm (46″)",
+      "Deschidere maximă paletă": "406 mm",
+      "Braț pivotant": "Manual",
+      "Role superioare": "2",
+      "Turații TCX53HPLS": "7 și 17 rot/min"
+    }
+  },
+  "hunter/tc39.html": {
+    "name": "HUNTER TC39",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-c2fa7ff9f4060294.webp",
+    "specs": {
+      "Diametrul jantei": "10–26″",
+      "Diametrul maxim al anvelopei": "1168 mm (46″)",
+      "Lățimea maximă a anvelopei": "381 mm (15″)",
+      "Cuplu": "1175 N·m",
+      "Acționare": "0–14 rot/min în sens orar, 7 rot/min în sens antiorar",
+      "Alimentare": "220 V, monofazat, 15 A"
+    }
+  },
+  "hunter/tcx630hd.html": {
+    "name": "HUNTER TCX630HD",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-ec8b7e0aa0cdb16e.webp",
+    "specs": {
+      "Diametrul jantei": "14–26″",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "63″ (aprox. 1 600 mm)",
+      "Lățimea maximă a roții": "30,7″ (aprox. 780 mm)",
+      "Masa maximă a roții": "1 200 kg",
+      "Turație": "4 rot/min"
+    }
+  },
+  "hunter/tcx635hd.html": {
+    "name": "HUNTER TCX635HD",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/hd/131.webp",
+    "specs": {
+      "Diametrul jantei": "14,5–24,5″",
+      "Alezaj central minim": "100 mm",
+      "Diametru maxim anvelopă": "1473 mm",
+      "Lățime maximă roată": "686 mm",
+      "Masă maximă roată": "700 kg",
+      "Cuplu": "2 203 N·m"
+    }
+  },
+  "hunter/tcx640hd.html": {
+    "name": "HUNTER TCX640HD",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-425e2e4bac1b13e7.webp",
+    "specs": {
+      "Diametrul jantei": "14–46″, până la 56″ cu extensii",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "90,5″ (aprox. 2 299 mm)",
+      "Lățimea maximă a roții": "42″ (aprox. 1 067 mm)",
+      "Masa maximă a roții": "1 600 kg",
+      "Acționarea pompei": "1,5 kW"
+    }
+  },
+  "hunter/tcx645hd.html": {
+    "name": "HUNTER TCX645HD",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/hd/132.webp",
+    "specs": {
+      "Jantă": "14–46″",
+      "Cu extensii": "56″",
+      "Alezaj minim": "100 mm",
+      "Diametru maxim anvelopă": "2 299 mm",
+      "Lățime maximă roată": "1 067 mm",
+      "Masă maximă roată": "2 200 lb (≈ 998 kg)"
+    }
+  },
+  "hunter/tcx660hd.html": {
+    "name": "HUNTER TCX660HD",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/hunter/brochures/photo-c287e8e02a2532e6.webp",
+    "specs": {
+      "Diametrul jantei": "14–56″",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "102,4″ (aprox. 2 601 mm)",
+      "Lățimea maximă a roții": "59″ (aprox. 1 499 mm)",
+      "Masa maximă a roții": "2 500 kg",
+      "Cuplu": "5 150 N·m"
+    }
+  },
+  "hunter/ultimate-adas.html": {
+    "name": "Hunter Ultimate ADAS®",
+    "task": "ADAS",
+    "kind": "",
+    "image": "/assets/hunter/adas/hero.jpg",
+    "specs": {}
+  },
+  "trommelberg/1590.html": {
+    "name": "TROMMELBERG 1590",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/trommelberg/1590.webp",
+    "specs": {
+      "Diametrul jantei": "14–42″",
+      "Diametrul maxim al roții": "2300 mm",
+      "Lățimea maximă a roții": "1100 mm",
+      "Masa maximă a roții": "1500 kg",
+      "Tensiune de alimentare": "380 V",
+      "Diametrul jantei cu extensii": "până la 56″"
+    }
+  },
+  "trommelberg/1850b.html": {
+    "name": "TROMMELBERG 1850B",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/trommelberg/1850B.webp",
+    "specs": {
+      "Prindere exterioară a jantei": "10–22″",
+      "Prindere interioară a jantei": "12–25″",
+      "Diametrul maxim al roții": "965 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "230 / 380 V",
+      "Lățimea roții": "3–12″"
+    }
+  },
+  "trommelberg/1885.html": {
+    "name": "TROMMELBERG 1885",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/trommelberg/1885.webp",
+    "specs": {
+      "Prindere exterioară a jantei": "10–22″",
+      "Prindere interioară a jantei": "12–25″",
+      "Diametrul maxim al roții": "1120 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "230 / 380 V",
+      "Lățimea roții": "3–13″"
+    }
+  },
+  "trommelberg/1887itr.html": {
+    "name": "TROMMELBERG 1887ITR",
+    "task": "Mașini de dejantat",
+    "kind": "",
+    "image": "/assets/trommelberg/1887ITR.webp",
+    "specs": {
+      "Prindere exterioară a jantei": "13–24″",
+      "Prindere interioară a jantei": "15–28″",
+      "Diametrul maxim al roții": "1120 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "380 V",
+      "Coloană de montaj": "Rabatabilă"
+    }
+  },
+  "trommelberg/cb1448.html": {
+    "name": "TROMMELBERG CB1448",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/trommelberg/CB1448.webp",
+    "specs": {
+      "Diametrul jantei": "10–24″",
+      "Masa maximă a roții": "200 kg",
+      "Durata măsurării": "10 s",
+      "Diametrul arborelui": "42 mm",
+      "Tensiune de alimentare": "380 V",
+      "Diametrul maxim al roții": "1 200 mm"
+    }
+  },
+  "trommelberg/cb1950b.html": {
+    "name": "TROMMELBERG CB1950B",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/trommelberg/CB1950B.webp",
+    "specs": {
+      "Diametrul jantei": "10–24″",
+      "Masa maximă a roții": "70 kg",
+      "Durata măsurării": "7 s",
+      "Diametrul arborelui": "36 mm",
+      "Tensiune de alimentare": "220–230 V",
+      "Echilibrare": "Statică și dinamică"
+    }
+  },
+  "trommelberg/cb1990b.html": {
+    "name": "TROMMELBERG CB1990B",
+    "task": "Mașini de echilibrat",
+    "kind": "",
+    "image": "/assets/trommelberg/CB1990B.webp",
+    "specs": {
+      "Diametrul jantei": "8–28″",
+      "Masa maximă a roții": "70 kg",
+      "Durata măsurării": "7 s",
+      "Diametrul arborelui": "40 mm",
+      "Tensiune de alimentare": "230 V",
+      "Introducerea parametrilor roții": "Automată"
+    }
+  },
+  "trommelberg/pl1390h.html": {
+    "name": "TROMMELBERG PL1390H",
+    "task": "Mașini de dejantat",
+    "kind": "Accesorii",
+    "image": "/assets/trommelberg/PL1390H.webp",
+    "specs": {
+      "Diametrul maxim al roții": "1100 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Acționare": "Pneumatică",
+      "Model compatibil": "Trommelberg 1889NV"
+    }
+  },
+  "mzb/4v-1.05-12.5.html": {
+    "name": "MZB 4V-1.05/12.5",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/105.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "500 l",
+      "Debit": "1153 l/min",
+      "Putere": "7,5 kW",
+      "Presiune": "12,5 bar"
+    }
+  },
+  "mzb/fl-50.html": {
+    "name": "MZB FL-50",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/25.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "50 l",
+      "Debit": "198 l/min",
+      "Putere": "2,2 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/v-0.25-8.html": {
+    "name": "MZB V-0.25/8",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/130.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "310 l/min",
+      "Putere": "2,2 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/v-0.6-8.html": {
+    "name": "MZB V-0.6/8",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/126.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "200 l",
+      "Debit": "850 l/min",
+      "Putere": "4 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/v-06.67-8.html": {
+    "name": "MZB V-06.67/8",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/125.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "200 l",
+      "Debit": "920 l/min",
+      "Putere": "5,5 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/w-0.36-8s.html": {
+    "name": "MZB W-0.36/8S",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/129.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "501 l/min",
+      "Putere": "3 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/w-0.36-8t.html": {
+    "name": "MZB W-0.36/8T",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/128.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "501 l/min",
+      "Putere": "3 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "mzb/w-0.9-8.html": {
+    "name": "MZB W-0.9/8",
+    "task": "Compresoare MZB",
+    "kind": "",
+    "image": "/assets/mzb/124.jpg",
+    "specs": {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "300 l",
+      "Debit": "1051 l/min",
+      "Putere": "7,5 kW",
+      "Presiune": "8 bar"
+    }
+  },
+  "yokistar/ehp.html": {
+    "name": "YOKISTAR EHP",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/16-12-32-160-107.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "1500 × 800 × 1600",
+      "Încălzire": "Cuptor electric până la 200 °C",
+      "Dotări": "1,5 kW · 4000 m³/h",
+      "Izolație": "ROCKWOOL 150 mm",
+      "Dimensiuni exterioare, mm": "1880 × 1260 × 2000"
+    }
+  },
+  "yokistar/gp.html": {
+    "name": "YOKISTAR GP",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/16-187-32-375-107.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6000 × 2000 × 3000",
+      "Încălzire": "Cuptor pe gaz până la 300 °C",
+      "Dotări": "LPG / LNG · 6 arzătoare IR",
+      "Izolație": "ROCKWOOL 150 mm"
+    }
+  },
+  "yokistar/kalux-b.html": {
+    "name": "YOKISTAR Kalux-B",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/5-214-49-300-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S"
+    }
+  },
+  "yokistar/kalux-o.html": {
+    "name": "YOKISTAR Kalux-O",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/5-127-49-213-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 20 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S"
+    }
+  },
+  "yokistar/kalux-t.html": {
+    "name": "YOKISTAR Kalux-T",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/5-302-49-389-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S"
+    }
+  },
+  "yokistar/ojade-b.html": {
+    "name": "YOKISTAR Ojade-B",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/3-214-49-300-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S"
+    }
+  },
+  "yokistar/ojade-o.html": {
+    "name": "YOKISTAR Ojade-O",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/3-127-49-213-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S"
+    }
+  },
+  "yokistar/ojade-t.html": {
+    "name": "YOKISTAR Ojade-T",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/3-302-49-389-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S"
+    }
+  },
+  "yokistar/platform.html": {
+    "name": "YOKISTAR Platformă cu trei axe",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/12-222-337-382-557.jpg",
+    "specs": {
+      "Sarcină": "300 kg",
+      "Înălțime, mm": "550–3000",
+      "Dotări": "3 kW · 36 V AC",
+      "Coș, mm": "900 × 650 × 900",
+      "Extensie": "500 mm",
+      "Zgomot": "≤ 70 dB"
+    }
+  },
+  "yokistar/water-booth.html": {
+    "name": "YOKISTAR Cabină cu perdea de apă",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/16-224-329-362-408.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6000 × 3450 × 2650",
+      "Admisie": "5,5 kW",
+      "Evacuare": "5,5 kW",
+      "Poartă, mm": "3000 × 2600",
+      "Iluminare": "8 × 4 Philips 36 W"
+    }
+  },
+  "yokistar/water-cabinet.html": {
+    "name": "YOKISTAR Dulap cu perdea de apă",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/16-15-325-189-408.jpg",
+    "specs": {
+      "Evacuare": "4 kW · 20000 m³/h",
+      "Pompă": "GD65-19 · 2,2 kW",
+      "Înălțime de pompare și debit": "19 m · 25 m³/h",
+      "Presiune": "360 Pa"
+    }
+  },
+  "yokistar/ys-a10.html": {
+    "name": "YOKISTAR YS-A10",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Uscătoare mobile pe podea",
+    "image": "/assets/yokistar/catalog/17-39-41-110-165.jpg",
+    "specs": {
+      "Comandă": "Mecanică",
+      "Durata de viață": "Peste 5 000 de ore",
+      "Dotări": "Lămpi IR cu unde scurte",
+      "Reflexie termică": "> 80%",
+      "Casete în imagine": "1"
+    }
+  },
+  "yokistar/ys-a20.html": {
+    "name": "YOKISTAR YS-A20",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Uscătoare mobile pe podea",
+    "image": "/assets/yokistar/catalog/17-125-41-204-165.jpg",
+    "specs": {
+      "Comandă": "Mecanică",
+      "Durata de viață": "Peste 5 000 de ore",
+      "Dotări": "Lămpi IR cu unde scurte",
+      "Reflexie termică": "> 80%",
+      "Casete în imagine": "2"
+    }
+  },
+  "yokistar/ys-a30.html": {
+    "name": "YOKISTAR YS-A30",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Uscătoare mobile pe podea",
+    "image": "/assets/yokistar/catalog/17-35-319-127-445.jpg",
+    "specs": {
+      "Comandă": "Electronică, independentă pentru fiecare lampă",
+      "Putere": "1–99%",
+      "Temporizator": "0–99 min",
+      "Dotări": "Ridicare hidraulică, rotire la 360°"
+    }
+  },
+  "yokistar/ys-b1.html": {
+    "name": "YOKISTAR YS-B1",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine de vopsire pentru bancul de lucru",
+    "image": "/assets/yokistar/catalog/15-29-36-138-198.jpg",
+    "specs": {
+      "L × l × H, mm": "1000 × 800 × 2100",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    }
+  },
+  "yokistar/ys-b2.html": {
+    "name": "YOKISTAR YS-B2",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine de vopsire pentru bancul de lucru",
+    "image": "/assets/yokistar/catalog/15-167-44-262-164.jpg",
+    "specs": {
+      "L × l × H, mm": "1200 × 800 × 1800",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    }
+  },
+  "yokistar/ys-b3.html": {
+    "name": "YOKISTAR YS-B3",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine de vopsire pentru bancul de lucru",
+    "image": "/assets/yokistar/catalog/15-279-44-372-164.jpg",
+    "specs": {
+      "L × l × H, mm": "1200 × 1000 × 1850",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    }
+  },
+  "yokistar/ys-c30.html": {
+    "name": "YOKISTAR YS-C30",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Uscătoare mobile pe podea",
+    "image": "/assets/yokistar/catalog/17-150-319-245-445.jpg",
+    "specs": {
+      "Comandă": "Electronică, independentă pentru fiecare lampă",
+      "Putere": "1–99%",
+      "Temporizator": "0–99 min",
+      "Dotări": "Ridicare hidraulică, rotire la 360°"
+    }
+  },
+  "yokistar/ys-d302.html": {
+    "name": "YOKISTAR YS-D302",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Sisteme suspendate",
+    "image": "/assets/yokistar/catalog/18-10-62-128-141.jpg",
+    "specs": {
+      "Programe": "4",
+      "Durata de viață": "Peste 8 000 de ore",
+      "Șine": "2 × 6,8 m + 2 × 3,7 m",
+      "Dotări": "Ridicare hidraulică, rotire la 360°",
+      "Moduri": "Chit, lac, bază, vopsea pe bază de apă"
+    }
+  },
+  "yokistar/ys-d601.html": {
+    "name": "YOKISTAR YS-D601",
+    "task": "Uscătoare cu infraroșu",
+    "kind": "Sisteme suspendate",
+    "image": "/assets/yokistar/infrared-1280.webp",
+    "specs": {
+      "Programe": "4",
+      "Durata de viață": "Peste 8 000 de ore",
+      "Șine": "2 × 6,8 m + 2 × 3,7 m",
+      "Dotări": "Ridicare hidraulică, rotire la 360°",
+      "Moduri": "Chit, lac, bază, vopsea pe bază de apă"
+    }
+  },
+  "yokistar/ys-m1.html": {
+    "name": "YOKISTAR YS-M1",
+    "task": "Cabine de vopsire",
+    "kind": "Camere de preparare a vopselei",
+    "image": "/assets/yokistar/catalog/14-39-29-177-147.jpg",
+    "specs": {
+      "L × l × H, mm": "2030 × 1930 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    }
+  },
+  "yokistar/ys-m2.html": {
+    "name": "YOKISTAR YS-M2",
+    "task": "Cabine de vopsire",
+    "kind": "Camere de preparare a vopselei",
+    "image": "/assets/yokistar/catalog/14-39-29-177-147.jpg",
+    "specs": {
+      "L × l × H, mm": "3030 × 1930 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    }
+  },
+  "yokistar/ys-m3.html": {
+    "name": "YOKISTAR YS-M3",
+    "task": "Cabine de vopsire",
+    "kind": "Camere de preparare a vopselei",
+    "image": "/assets/yokistar/catalog/14-39-29-177-147.jpg",
+    "specs": {
+      "L × l × H, mm": "4530 × 2430 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    }
+  },
+  "yokistar/ys-m4.html": {
+    "name": "YOKISTAR YS-M4",
+    "task": "Cabine de vopsire",
+    "kind": "Camere de preparare a vopselei",
+    "image": "/assets/yokistar/catalog/14-39-29-177-147.jpg",
+    "specs": {
+      "L × l × H, mm": "5530 × 2430 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    }
+  },
+  "yokistar/ys-of1.html": {
+    "name": "YOKISTAR YS-OF1",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine deschise",
+    "image": "/assets/yokistar/catalog/15-14-339-150-488.jpg",
+    "specs": {
+      "L × l × H, mm": "1175 × 1410 × 2270"
+    }
+  },
+  "yokistar/ys-of2.html": {
+    "name": "YOKISTAR YS-OF2",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine deschise",
+    "image": "/assets/yokistar/catalog/15-14-339-150-488.jpg",
+    "specs": {
+      "L × l × H, mm": "1545 × 1880 × 2270"
+    }
+  },
+  "yokistar/ys-of3.html": {
+    "name": "YOKISTAR YS-OF3",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine deschise",
+    "image": "/assets/yokistar/catalog/15-14-339-150-488.jpg",
+    "specs": {
+      "L × l × H, mm": "1545 × 2820 × 2270"
+    }
+  },
+  "yokistar/ys-pb1.html": {
+    "name": "YOKISTAR YS-PB1",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine industriale",
+    "image": "/assets/yokistar/catalog/14-11-330-104-397.jpg",
+    "specs": {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Transversal",
+      "Evacuare": "Perete posterior",
+      "Admisie": "Ușa frontală",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    }
+  },
+  "yokistar/ys-pb2.html": {
+    "name": "YOKISTAR YS-PB2",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine industriale",
+    "image": "/assets/yokistar/catalog/14-104-330-197-397.jpg",
+    "specs": {
+      "L × l × H, mm": "8080 × 3940 × 2700",
+      "Flux de aer": "Lateral descendent",
+      "Evacuare": "Pereți laterali",
+      "Admisie": "Cadru filtrant în plafon",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    }
+  },
+  "yokistar/ys-pb3.html": {
+    "name": "YOKISTAR YS-PB3",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine industriale",
+    "image": "/assets/yokistar/catalog/14-197-330-290-397.jpg",
+    "specs": {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Semidescendent",
+      "Evacuare": "Perete posterior",
+      "Admisie": "Jumătatea din față a plafonului",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    }
+  },
+  "yokistar/ys-pb4.html": {
+    "name": "YOKISTAR YS-PB4",
+    "task": "Cabine de vopsire",
+    "kind": "Cabine industriale",
+    "image": "/assets/yokistar/catalog/14-290-330-383-397.jpg",
+    "specs": {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Semidescendent",
+      "Evacuare": "Pereți laterali posteriori",
+      "Admisie": "Jumătatea din față a plafonului",
+      "Iluminare": "8 × 4 plafon, 6 × 4 lateral"
+    }
+  },
+  "yokistar/ys-prh-b.html": {
+    "name": "YOKISTAR YS-PRH-B",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu încălzire",
+    "image": "/assets/yokistar/catalog/9-201-321-391-436.jpg",
+    "specs": {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW"
+    }
+  },
+  "yokistar/ys-prh-g.html": {
+    "name": "YOKISTAR YS-PRH-G",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu încălzire",
+    "image": "/assets/yokistar/catalog/9-14-438-195-546.jpg",
+    "specs": {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW"
+    }
+  },
+  "yokistar/ys-prh-r.html": {
+    "name": "YOKISTAR YS-PRH-R",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu încălzire",
+    "image": "/assets/yokistar/catalog/9-12-323-190-416.jpg",
+    "specs": {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW"
+    }
+  },
+  "yokistar/ys-pri-b.html": {
+    "name": "YOKISTAR YS-PRI-B",
+    "task": "Zone de pregătire",
+    "kind": "Admisie și evacuare",
+    "image": "/assets/yokistar/catalog/9-201-39-391-145.jpg",
+    "specs": {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-pri-g.html": {
+    "name": "YOKISTAR YS-PRI-G",
+    "task": "Zone de pregătire",
+    "kind": "Admisie și evacuare",
+    "image": "/assets/yokistar/catalog/9-14-161-195-258.jpg",
+    "specs": {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-pri-r.html": {
+    "name": "YOKISTAR YS-PRI-R",
+    "task": "Zone de pregătire",
+    "kind": "Admisie și evacuare",
+    "image": "/assets/yokistar/catalog/9-12-40-190-135.jpg",
+    "specs": {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prp-b.html": {
+    "name": "YOKISTAR YS-PRP-B",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu extracție",
+    "image": "/assets/yokistar/catalog/8-201-321-391-436.jpg",
+    "specs": {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prp-g.html": {
+    "name": "YOKISTAR YS-PRP-G",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu extracție",
+    "image": "/assets/yokistar/catalog/8-14-438-195-546.jpg",
+    "specs": {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prp-r.html": {
+    "name": "YOKISTAR YS-PRP-R",
+    "task": "Zone de pregătire",
+    "kind": "Posturi cu extracție",
+    "image": "/assets/yokistar/catalog/8-12-323-190-416.jpg",
+    "specs": {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prs-b.html": {
+    "name": "YOKISTAR YS-PRS-B",
+    "task": "Zone de pregătire",
+    "kind": "Sisteme de extracție",
+    "image": "/assets/yokistar/catalog/8-201-39-391-145.jpg",
+    "specs": {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    }
+  },
+  "yokistar/ys-prs-g.html": {
+    "name": "YOKISTAR YS-PRS-G",
+    "task": "Zone de pregătire",
+    "kind": "Sisteme de extracție",
+    "image": "/assets/yokistar/catalog/8-14-161-195-258.jpg",
+    "specs": {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    }
+  },
+  "yokistar/ys-prs-r.html": {
+    "name": "YOKISTAR YS-PRS-R",
+    "task": "Zone de pregătire",
+    "kind": "Sisteme de extracție",
+    "image": "/assets/yokistar/catalog/8-12-40-190-135.jpg",
+    "specs": {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    }
+  },
+  "yokistar/ys-prt-b.html": {
+    "name": "YOKISTAR YS-PRT-B",
+    "task": "Zone de pregătire",
+    "kind": "Posturi duble",
+    "image": "/assets/yokistar/catalog/10-201-39-391-145.jpg",
+    "specs": {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prt-g.html": {
+    "name": "YOKISTAR YS-PRT-G",
+    "task": "Zone de pregătire",
+    "kind": "Posturi duble",
+    "image": "/assets/yokistar/catalog/10-14-161-195-258.jpg",
+    "specs": {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-prt-r.html": {
+    "name": "YOKISTAR YS-PRT-R",
+    "task": "Zone de pregătire",
+    "kind": "Posturi duble",
+    "image": "/assets/yokistar/catalog/10-12-40-190-135.jpg",
+    "specs": {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă"
+    }
+  },
+  "yokistar/ys-tb12.html": {
+    "name": "YOKISTAR YS-TB12",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "12000 × 4500 × 4000",
+      "Poartă, mm": "3600 × 3800",
+      "Admisie": "62 000 m³/h",
+      "Evacuare": "50 000 m³/h",
+      "Admisie, grupuri × motoare": "2 × 2 × 5,5 kW",
+      "Extracție prin curea": "2 × 7,5 kW"
+    }
+  },
+  "yokistar/ys-tb15.html": {
+    "name": "YOKISTAR YS-TB15",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "15000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "80 000 m³/h",
+      "Evacuare": "56 000 m³/h",
+      "Admisie, grupuri × motoare": "2 × 2 × 7,5 kW",
+      "Extracție prin curea": "2 × 11 kW"
+    }
+  },
+  "yokistar/ys-tb18.html": {
+    "name": "YOKISTAR YS-TB18",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "18000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "93 000 m³/h",
+      "Evacuare": "84 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 5,5 kW",
+      "Extracție prin curea": "3 × 11 kW"
+    }
+  },
+  "yokistar/ys-tb20.html": {
+    "name": "YOKISTAR YS-TB20",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "20000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "126 000 m³/h",
+      "Evacuare": "108 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 7,5 kW",
+      "Extracție prin curea": "3 × 11 kW"
+    }
+  },
+  "yokistar/ys-tb23.html": {
+    "name": "YOKISTAR YS-TB23",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "23000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "126 000 m³/h",
+      "Evacuare": "108 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 7,5 kW",
+      "Extracție prin curea": "3 × 11 kW"
+    }
+  },
+  "yokistar/ys-tb9.html": {
+    "name": "YOKISTAR YS-TB9",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru camioane și autobuze",
+    "image": "/assets/yokistar/catalog/11-14-37-143-165.jpg",
+    "specs": {
+      "L × l × H, mm": "9200 × 4500 × 3500",
+      "Poartă, mm": "3600 × 3400",
+      "Admisie": "40 000 m³/h",
+      "Evacuare": "36 000 m³/h",
+      "Admisie, grupuri × motoare": "1 × 2 × 7,5 kW",
+      "Extracție prin curea": "1 × 11 kW"
+    }
+  },
+  "yokistar/ys-wb1.html": {
+    "name": "YOKISTAR YS-WB1",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/6-19-341-224-391.jpg",
+    "specs": {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine noi",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    }
+  },
+  "yokistar/ys-wb2.html": {
+    "name": "YOKISTAR YS-WB2",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/6-19-341-224-391.jpg",
+    "specs": {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine noi",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    }
+  },
+  "yokistar/ys-wb3.html": {
+    "name": "YOKISTAR YS-WB3",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/wb34.jpg",
+    "specs": {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine existente",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    }
+  },
+  "yokistar/ys-wb4.html": {
+    "name": "YOKISTAR YS-WB4",
+    "task": "Cabine de vopsire",
+    "kind": "Echipamente suplimentare",
+    "image": "/assets/yokistar/catalog/wb34.jpg",
+    "specs": {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine existente",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    }
+  },
+  "yokistar/yubase-b.html": {
+    "name": "YOKISTAR Yubase-B",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/4-214-49-300-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 3 kW · 21 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20"
+    }
+  },
+  "yokistar/yubase-o.html": {
+    "name": "YOKISTAR Yubase-O",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/4-127-49-213-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 3 kW · 21 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20"
+    }
+  },
+  "yokistar/yubase-t.html": {
+    "name": "YOKISTAR Yubase-T",
+    "task": "Cabine de vopsire",
+    "kind": "Pentru autoturisme",
+    "image": "/assets/yokistar/catalog/4-302-49-389-123.jpg",
+    "specs": {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20"
+    }
+  },
+  "welding.html#CGS-205AL": {
+    "name": "CEEGOS CGS-205AL",
+    "task": "Sudură",
+    "kind": "",
+    "image": "",
+    "specs": {}
+  },
+  "welding.html#CGS-208AL": {
+    "name": "CEEGOS CGS-208AL",
+    "task": "Sudură",
+    "kind": "",
+    "image": "",
+    "specs": {}
+  },
+  "welding.html#CGS-255": {
+    "name": "CEEGOS CGS-255",
+    "task": "Sudură",
+    "kind": "",
+    "image": "",
+    "specs": {}
+  },
+  "welding.html#CGS-288": {
+    "name": "CEEGOS CGS-288",
+    "task": "Sudură",
+    "kind": "",
+    "image": "",
+    "specs": {}
+  }
+}
