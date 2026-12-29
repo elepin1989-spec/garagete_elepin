@@ -331,13 +331,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   const params = new URLSearchParams(window.location.search);
   const requestedModel = params.get("model");
-  const allowedBrands = ["Hunter", "MAHA"];
+  const allowedBrands = ["Hunter", "MAHA", "MZB", "Trommelberg", "YOKISTAR"];
   const brand = params.get("brand");
   const requestedBrand = allowedBrands.includes(brand) ? brand : "Ceegos";
   const message = document.querySelector("#leadForm textarea[name='message']");
   if (requestedModel && message && !message.value) {
     const model = requestedModel.slice(0, 180).replace(new RegExp('^' + requestedBrand + '\\s+', 'i'), '');
     message.value = `${requestedBrand} — ${model}`;
+  }
+  if (requestedModel || allowedBrands.includes(brand)) {
     const brandOption = document.querySelector(`#leadForm option[data-brand="${requestedBrand}"]`);
     if (brandOption) brandOption.selected = true;
   }

@@ -32,6 +32,11 @@
     all.hidden = !catalog.hidden;
     groups.forEach(group => group.hidden = !!selected && group !== selected);
     language.hash = location.hash;
+    const request = document.querySelector('.request');
+    const url = new URL(request.href);
+    if (model) url.searchParams.set('model', model.querySelector('summary span').textContent.trim());
+    else url.searchParams.delete('model');
+    request.href = url.href;
     all.classList.toggle('yk-focus', !!model);
     back.hidden = !model;
     if (previous && previous !== model) previous.open = false;
