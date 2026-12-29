@@ -21,14 +21,10 @@ a{color:inherit;text-decoration:none}
 #all h3{font:700 clamp(19px,1.65vw,32px)/1.2 Arial;margin:32px 0 16px;color:#e9edf0}
 #all .mx-tiles{align-items:start}
 .yk{border:1px solid #45484c;border-radius:12px;background:#25282b;overflow:hidden}
-.yk:hover,.yk[open]{border-color:#ff812e}
-.yk summary{cursor:pointer}
-.yk summary{list-style:none}
-.yk summary::-webkit-details-marker{display:none}
-.yk summary img{object-fit:contain;background:#fff;padding:8px}
-.yk summary span{padding-bottom:6px}
-.yk i:after{content:'+'}
-.yk[open] i:after{content:'−'}
+.yk:hover,.yk.product{border-color:#ff812e}
+.yk img{object-fit:contain;background:#fff;padding:8px}
+.yk span{padding-bottom:6px}
+.yk i:after{content:'→'}
 .yk small{display:block;margin:0 5% 20px;color:#c6cbd0;font:16px/1.4 Arial}
 .yk>div{padding:18px 5%;font:16px/1.5 Arial;border-top:1px solid #45484c}
 .yk dl{margin:0 0 20px}
@@ -36,12 +32,10 @@ a{color:inherit;text-decoration:none}
 .yk dd{margin:0 0 12px;font-weight:bold}
 
 #all{scroll-margin-top:100px}
-.yk-focus>section>.mx-title,.yk-focus>section>h3,.yk-focus .mx-tiles:not(:has(.yk[open])),.yk-focus .yk:not([open]),.yk-focus summary{display:none}
 #all.yk-focus>section{margin:0}
-.yk-focus .mx-tiles{display:block}
 .yk-back{display:inline-block;color:#ff812e;margin-bottom:22px;font:bold 17px Arial}
 .yk-back[hidden]{display:none}
-.yk-focus .yk[open]{background:transparent;border:none;border-radius:0}
+.yk-focus .yk.product{background:transparent;border:none;border-radius:0}
 .yk-focus .yk>div{padding:0;border:none}
 .yk-lead,.yk-columns{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
 .yk-lead{background:#24272a;overflow:hidden;border-radius:16px;border:1px solid #3c4043}
@@ -50,12 +44,12 @@ a{color:inherit;text-decoration:none}
 .yk-lead figcaption{position:absolute;left:4%;bottom:3%;color:#62676b;font-size:13px}
 .yk-lead header{padding:clamp(24px,3vw,64px) 10% clamp(24px,3vw,64px) 0}
 .yk-lead b{font-size:14px;color:#ff812e;letter-spacing:.18em}
-.yk-lead h2{font:bold clamp(30px,3.7vw,80px)/1.05 Arial;letter-spacing:-.045em;margin:14px 0}
+.yk-lead h1{font:bold clamp(30px,3.7vw,80px)/1.05 Arial;letter-spacing:-.045em;margin:14px 0}
 .yk-lead p{font-size:clamp(17px,1.17vw,23px);color:#d7dbdf;margin:20px 0 28px}
 .yk-lead header a{display:inline-block;background:#ff812e;color:#131516;border:none;padding:14px 20px;border-radius:7px;font-weight:bold}
 .yk-lead header a:hover{background:#ff994f}
 .yk-columns{align-items:start;font-size:clamp(16px,1.04vw,21px)}
-#all .yk-columns h3{margin:42px 0 22px}
+#all .yk-columns h2{margin:42px 0 22px}
 .yk-columns dl{display:grid;grid-template-columns:44% 56%}
 .yk-columns dt,.yk-columns dd{padding:14px 6px 14px 0;margin:0;border-top:1px solid #414548;font-size:inherit;overflow-wrap:anywhere}
 .yk-columns ul{padding-left:20px;margin:12px 0;color:#d6dade}
@@ -68,9 +62,12 @@ a{color:inherit;text-decoration:none}
  .yk-lead header{padding:24px}
  .yk-lead figure img{aspect-ratio:1.65}
  .yk-columns dt,.yk-columns dd{font-size:15px}
- #all .yk-columns h3{margin-top:26px}
+ #all .yk-columns h2{margin-top:26px}
 }
 #catalog .mx-tiles a:is([href="#booths"],[href="#prep"]) img{object-fit:contain;background:#fff;padding:2%}
-#model-ys-d601 summary img,#model-ys-d601 figure img{object-fit:cover;padding:0}
+#model-ys-d601 img,#model-ys-d601 figure img{object-fit:cover;padding:0}
 #model-ys-d601 figure{background:#191b1d}
 #model-ys-d601 figure img{aspect-ratio:4288/2848}
+.yk-lead figure img{display:block;width:100%}
+.yk-lead h1{overflow-wrap:anywhere}
+#all .yk-columns h2{font:700 clamp(19px,1.65vw,32px)/1.2 Arial;color:#e9edf0}
