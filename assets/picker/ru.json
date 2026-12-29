@@ -3507,7 +3507,7 @@
     "name": "Hunter DSP700",
     "task": "Сход-развал",
     "kind": "",
-    "image": "",
+    "image": "/assets/picker/dsp700.webp",
     "specs": {
       "Модели": "DSP706 и DSP708",
       "Диаметр дисков со штатными адаптерами": "10–24,5″ (254–622 мм)",
@@ -3586,7 +3586,7 @@
   "hunter/l-451l.html": {
     "name": "HUNTER L-451L",
     "task": "Автоподъёмники",
-    "kind": "",
+    "kind": "Четырёхстоечные",
     "image": "/assets/hunter/brochures/photo-ec436574693253c0.webp",
     "specs": {
       "Максимальная масса автомобиля": "8 164 кг",
@@ -3615,7 +3615,7 @@
     "name": "HUNTER PA200 ProAlign® HawkEye HS221",
     "task": "Сход-развал",
     "kind": "",
-    "image": "",
+    "image": "/assets/picker/pa200-proalign.webp",
     "specs": {
       "Диаметр диска, штатные адаптеры": "10–24,5″ (254–622 мм)",
       "С расширителями": "До 28″",
@@ -3712,7 +3712,7 @@
   "hunter/rx45.html": {
     "name": "HUNTER RX45",
     "task": "Автоподъёмники",
-    "kind": "",
+    "kind": "Ножничные",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Грузоподъёмность RX45 / RX45L": "4 500 кг",
@@ -3726,7 +3726,7 @@
   "hunter/rx45l.html": {
     "name": "HUNTER RX45L",
     "task": "Автоподъёмники",
-    "kind": "",
+    "kind": "Ножничные",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Грузоподъёмность": "4 500 кг",
@@ -3740,7 +3740,7 @@
   "hunter/rx54.html": {
     "name": "HUNTER RX54",
     "task": "Автоподъёмники",
-    "kind": "",
+    "kind": "Ножничные",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Грузоподъёмность": "5 400 кг",
@@ -3752,7 +3752,7 @@
   "hunter/scissor-alignment-lifts.html": {
     "name": "HUNTER Scissor Alignment Lifts",
     "task": "Автоподъёмники",
-    "kind": "",
+    "kind": "Ножничные",
     "image": "/assets/hunter/catalog-cc111802cb279054.jpg",
     "specs": {
       "Варианты грузоподъёмности": "4 500–7 200 кг",
@@ -4915,28 +4915,28 @@
     "name": "CEEGOS CGS-205AL",
     "task": "Сварка",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-208AL": {
     "name": "CEEGOS CGS-208AL",
     "task": "Сварка",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-255": {
     "name": "CEEGOS CGS-255",
     "task": "Сварка",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-288": {
     "name": "CEEGOS CGS-288",
     "task": "Сварка",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   }
 }

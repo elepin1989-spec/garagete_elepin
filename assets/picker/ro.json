@@ -3507,7 +3507,7 @@
     "name": "Hunter DSP700",
     "task": "Geometria roților",
     "kind": "",
-    "image": "",
+    "image": "/assets/picker/dsp700.webp",
     "specs": {
       "Modele": "DSP706 și DSP708",
       "Diametrul jantelor cu adaptoare standard": "10–24,5″ (254–622 mm)",
@@ -3586,7 +3586,7 @@
   "hunter/l-451l.html": {
     "name": "HUNTER L-451L",
     "task": "Elevatoare",
-    "kind": "",
+    "kind": "Cu patru coloane",
     "image": "/assets/hunter/brochures/photo-ec436574693253c0.webp",
     "specs": {
       "Masa maximă a vehiculului": "8 164 kg",
@@ -3615,7 +3615,7 @@
     "name": "HUNTER PA200 ProAlign® HawkEye HS221",
     "task": "Geometria roților",
     "kind": "",
-    "image": "",
+    "image": "/assets/picker/pa200-proalign.webp",
     "specs": {
       "Diametrul jantei cu adaptoare standard": "10–24,5″ (254–622 mm)",
       "Cu extensii": "Până la 28″",
@@ -3712,7 +3712,7 @@
   "hunter/rx45.html": {
     "name": "HUNTER RX45",
     "task": "Elevatoare",
-    "kind": "",
+    "kind": "Tip foarfecă",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Capacitate de ridicare RX45 / RX45L": "4 500 kg",
@@ -3726,7 +3726,7 @@
   "hunter/rx45l.html": {
     "name": "HUNTER RX45L",
     "task": "Elevatoare",
-    "kind": "",
+    "kind": "Tip foarfecă",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Capacitate de ridicare": "4 500 kg",
@@ -3740,7 +3740,7 @@
   "hunter/rx54.html": {
     "name": "HUNTER RX54",
     "task": "Elevatoare",
-    "kind": "",
+    "kind": "Tip foarfecă",
     "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
     "specs": {
       "Capacitate de ridicare": "5 400 kg",
@@ -3752,7 +3752,7 @@
   "hunter/scissor-alignment-lifts.html": {
     "name": "HUNTER Scissor Alignment Lifts",
     "task": "Elevatoare",
-    "kind": "",
+    "kind": "Tip foarfecă",
     "image": "/assets/hunter/catalog-cc111802cb279054.jpg",
     "specs": {
       "Capacități de ridicare disponibile": "4 500–7 200 kg",
@@ -4915,28 +4915,28 @@
     "name": "CEEGOS CGS-205AL",
     "task": "Sudură",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-208AL": {
     "name": "CEEGOS CGS-208AL",
     "task": "Sudură",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-255": {
     "name": "CEEGOS CGS-255",
     "task": "Sudură",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   },
   "welding.html#CGS-288": {
     "name": "CEEGOS CGS-288",
     "task": "Sudură",
     "kind": "",
-    "image": "",
+    "image": "/assets/ceegos/welding.svg",
     "specs": {}
   }
 }
