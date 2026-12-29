@@ -1,0 +1,46 @@
+.hunter-page #all.container {
+  width: min(89%, 1800px);
+  max-width: none;
+}
+#all .hunter-section-heading h2 {
+  font-size: clamp(28px, 2.6vw, 50px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+#all .hunter-section-heading p {
+  font-size: clamp(16px, 1.15vw, 22px);
+  line-height: 1.45;
+}
+#all :is(.he-toggle, .hunter-categories a, #hunter-search, .hunter-tools label) {
+  font-size: clamp(16px, 1vw, 19px);
+}
+#all .hunter-grid {
+  --space: clamp(16px, 1.5vw, 30px);
+  gap: var(--space);
+}
+#all .hunter-grid .hunter-card {
+  aspect-ratio: auto;
+  min-width: 0;
+}
+#all .hunter-model-tile {
+  height: auto;
+  grid-template-rows: clamp(240px, 21vw, 430px) auto;
+  gap: 10px;
+}
+#all .hunter-model-tile h3 {
+  font-size: clamp(18px, 1.3vw, 26px);
+  line-height: 1.22;
+  text-wrap: balance;
+}
+@media (max-width: 960px) {
+  #all .hunter-grid { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #all .hunter-grid > .hunter-card { flex-basis: calc((100% - var(--space))/2) }
+  #all .hunter-model-tile { grid-template-rows: 32vw auto }
+}
+@media (max-width: 600px) {
+  .hunter-page #all.container { width: 92% }
+  #all .hunter-grid { grid-template-columns: minmax(0,1fr) }
+  #all .hunter-grid > .hunter-card { flex-basis: 100% }
+  #all .hunter-model-tile { grid-template-rows: min(68vw, 330px) auto }
+  #all .hunter-model-tile h3 { font-size: 20px }
+}
