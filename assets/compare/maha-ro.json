@@ -1,0 +1,4867 @@
+{
+  "p1044.html": [
+    "MBT 4200 LON W COMPETENCE",
+    {
+      "Sarcină admisă pe axă la traversare": "13000 kg / 13 000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW / 2 × 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "430 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p27845.html"
+    ]
+  ],
+  "p1050.html": [
+    "MBT 4200 LON W CLASSIC",
+    {
+      "Sarcină admisă pe axă la traversare": "13000 kg / 13 000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW / 2 × 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "430 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1044.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p27845.html"
+    ]
+  ],
+  "p1051.html": [
+    "MBT 7250 EUROSYSTEM",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1044.html",
+      "p1050.html",
+      "p1075.html",
+      "p1076.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p27845.html"
+    ]
+  ],
+  "p1075.html": [
+    "MBT 7200 LON W COMPETENCE",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1076.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p27845.html"
+    ]
+  ],
+  "p1076.html": [
+    "MBT 7200 LON W CLASSIC",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p27845.html"
+    ]
+  ],
+  "p26286.html": [
+    "C_MBT S 13.0 R100 MU",
+    {
+      "Sarcină admisă pe axă la traversare": "13000 kg / 13 000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW / 2 × 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "430 mm",
+      "Lungimea rolelor": "1 000 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1235 × 1045 × 620 mm"
+    },
+    [
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26321.html": [
+    "C_MBT S 15.0 R100 MU",
+    {
+      "Sarcină admisă pe axă la traversare": "15000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW / 2 × 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "430 mm",
+      "Lungimea rolelor": "1 000 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1235 × 1045 × 620 mm"
+    },
+    [
+      "p26286.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26322.html": [
+    "C_MBT S 18.0 R115 MS",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1150 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2235 × 1145 × 405 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26327.html": [
+    "C_MBT S 18.0 R115 MU",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1150 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1430 × 1145 × 740 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26331.html": [
+    "C_MBT S 18.0 R115 MI",
+    {
+      "Sarcină admisă pe axă la traversare": "18000kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1150 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1505 × 1490 × 440 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26332.html": [
+    "C_MBT S 18.0 R160 MS",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1600 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2685 × 1145 × 405 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26337.html": [
+    "C_MBT S 18.0 R160 MU",
+    {
+      "Sarcină admisă pe axă la traversare": "18000kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1600 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1880 × 1145 × 740 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26339.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26339.html": [
+    "C_MBT S 20.0 R115 MU",
+    {
+      "Sarcină admisă pe axă la traversare": "20000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1150 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1430 × 1145 × 740 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26340.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p26340.html": [
+    "C_MBT S 20.0 R160 MU",
+    {
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Afișarea valorilor măsurate": "0-45.5 kN",
+      "Sarcină admisă pe axă la traversare": "20000 kg",
+      "Viteza de testare": "2,3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "475 mm",
+      "Lungimea rolelor": "1600 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "1880 × 1145 × 740 mm"
+    },
+    [
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p27845.html"
+    ]
+  ],
+  "p27303.html": [
+    "C_MBT M 18.0 W301",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Limita tehnică a forței de frânare": "30 kN",
+      "Viteză de testare": "2.2 km/h",
+      "Ecartament minim": "720 mm",
+      "Ecartament maxim": "3010 mm",
+      "Puterea sistemului de acționare": "2 × 9 kW",
+      "Viteza de testare": "2,2 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Lungimea rolelor": "1150 mm",
+      "Diametrul rolei": "150 mm",
+      "Distanța dintre axele rolelor": "450 mm",
+      "Înălțimea de trecere deasupra suportului": "196 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2500 × 900 × 540 mm"
+    },
+    [
+      "p27845.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html"
+    ]
+  ],
+  "p27845.html": [
+    "C_MTL M 18.0 W301",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg / 18 000 kg",
+      "Limita tehnică a forței de frânare": "30 kN",
+      "Viteză de testare": "2.4 km/h",
+      "Ecartament minim": "750 mm",
+      "Ecartament maxim": "3010 mm",
+      "Puterea sistemului de acționare": "2 × 9 kW",
+      "Viteza de testare": "2,4 km/h",
+      "Intervalul de indicații": "0-45,5 kN",
+      "Diametrul rolei": "154 mm",
+      "Înălțimea de trecere deasupra suportului": "196 mm",
+      "Lungimea rolelor": "1190 mm",
+      "Distanța dintre axele rolelor": "450 mm",
+      "Alimentare electrică": "3 × 400 V/N/PE 50 Hz",
+      "Siguranță fuzibilă": "63 A, time-lapse",
+      "Furcă de rețea": "CEE 63 A, 6h, 5 contacte",
+      "Volumul de ulei hidraulic": "20 l",
+      "Presiunea maximă de lucru": "120 bar",
+      "Puterea nominală": "2,5 kW",
+      "Masa echipamentului în configurația completă": "2750 kg",
+      "Masa echipamentului fără detector LMS luft": "2450 kg",
+      "Greutatea a opt rampe": "100 kg",
+      "Masa cortului": "25 kg",
+      "Greutatea remorcii": "640 kg",
+      "Masa maximă": "3415 kg",
+      "Dimensiuni (L × l × H)": "5200 × 2200 × 1200 mm",
+      "Înălțimea cadrului și a sistemului de încercare cu cilindri largi": "2010 mm",
+      "Lățimea cadrului și a sistemului de încercare în poziția de rulare": "3460 mm",
+      "Dimensiuni cu remorcă (L × l × h)": "6800 × 2150 × 1800 mm",
+      "Dimensiunile unei rampe (L × l × h), sunt necesare opt rampe": "655 × 575 × 144 mm"
+    },
+    [
+      "p27303.html",
+      "p1044.html",
+      "p1050.html",
+      "p1051.html",
+      "p1075.html",
+      "p1076.html",
+      "p26286.html",
+      "p26321.html",
+      "p26322.html",
+      "p26327.html",
+      "p26331.html",
+      "p26332.html",
+      "p26337.html",
+      "p26339.html",
+      "p26340.html"
+    ]
+  ],
+  "p1082.html": [
+    "MBT 6200 LON W CLASSIC",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Ecartament minim": "400 mm",
+      "Ecartament maxim": "3600 mm",
+      "Viteza de testare": "3 km/h",
+      "Lungimea rolelor": "1600 mm",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "685 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "5580 × 1340 × 370 mm"
+    },
+    [
+      "p27304.html"
+    ]
+  ],
+  "p27304.html": [
+    "C_MBT T 18.0 W360",
+    {
+      "Sarcină admisă pe axă la traversare": "18000 kg",
+      "Viteză de testare": "3 km/h",
+      "Puterea sistemului de acționare": "2 x 11 kW / 2 × 11 kW",
+      "Ecartament minim": "390 mm",
+      "Ecartament maxim": "3600 mm",
+      "Viteza de testare": "3 km/h",
+      "Interval de afișare a măsurătorilor": "0-45,5 kN",
+      "Diametrul rolei": "265 mm",
+      "Distanța dintre axele rolelor": "685 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2690 × 1340 × 370 mm"
+    },
+    [
+      "p1082.html"
+    ]
+  ],
+  "p1111.html": [
+    "VZM 300",
+    {
+      "Alimentare electrică": "230 V/15 V AC",
+      "Dimensiuni (l × H × A)": "124 x 55 x 245 mm / 124 × 55 × 245 mm",
+      "Intervalul de măsurare a decelerării": "0 - 20 m/s2",
+      "Forța pedală": "0 - 1 kN",
+      "Forța de tracțiune": "0 - 20 kN",
+      "Presiune.": "0 - 20 bar",
+      "precizie": "1% din rezultatul total",
+      "Alimentare cu energie, baterie încorporata": "6 B/1.8 Ah",
+      "Conexiune la rețeaua de bord": "24/12 V DC",
+      "Masa bateriei": "1,1 kg"
+    },
+    [
+      "p4467.html"
+    ]
+  ],
+  "p25118.html": [
+    "C_MCD",
+    {
+      "Dimensiuni (H × l × A)": "1180 x 550 x 460 mm / 1180 × 550 × 460 mm",
+      "Masă": "aprox. 31 kg / aproximativ 31 kg"
+    },
+    [
+      "p4467.html"
+    ]
+  ],
+  "p4467.html": [
+    "CONNECT CUBE V3",
+    {
+      "Dimensiuni (l × H × A)": "aprox. 90 x 135 x 46 mm / aproximativ 90 x 135 x 46 mm",
+      "Masă": "aprox. 35 kg",
+      "Temperatura de funcționare": "-10°C...+45°C",
+      "Temperatura de păstrare": "-20°C...+60°C",
+      "Baterie construită": "Acumulator LiPo reîncărcabil, 10 000 mAh",
+      "Unitate de alimentare cu energie electrică": "Intrare AC, 230 V / 0.5 A"
+    },
+    [
+      "p1111.html",
+      "p25118.html"
+    ]
+  ],
+  "p1283.html": [
+    "ZS SQUARE II 3.5 P",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2016 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Dimensiunile platformei (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm",
+      "Dimensiuni (L × l × H)": "5471 × 2074 × 126 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1350 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/20 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 28 l",
+      "Presiune de lucru": "180 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1290.html",
+      "p1292.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p25824.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p25841.html",
+      "p28224.html",
+      "p25830.html",
+      "p25842.html"
+    ]
+  ],
+  "p1290.html": [
+    "ZS SQUARE II 3.5 PF",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2016 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Dimensiunile platformei (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm",
+      "Dimensiuni (L × l × H)": "5471 × 2074 × 217 mm",
+      "Progresul dispozitivului de agățare a roții libere": "500 mm",
+      "Pe o bază continuă": "1325 - 2042 mm",
+      "Suport transversal al dispozitivului de agățare liberă a roților": "840 - 2074 mm",
+      "Înălțimea de instalare a dispozitivului de agățare liberă a roților": "56 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1350 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/20 s",
+      "În funcție de sarcină": "aproximativ 11/ 11 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 28 l",
+      "Presiunea de funcționare a dispozitivului de agățare a roților libere": "180/210 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "400 × 280 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1301.html",
+      "p4745.html",
+      "p4760.html",
+      "p4751.html",
+      "p1283.html",
+      "p1292.html",
+      "p25824.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p25841.html",
+      "p28224.html",
+      "p25830.html",
+      "p25842.html"
+    ]
+  ],
+  "p1292.html": [
+    "ZS SQUARE II 5.0 P",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Dimensiunile platformei (L × l × h)": "4800 × 617 × 150 mm",
+      "Lățimea de trecere în lumină": "950 mm",
+      "Dimensiuni (L × l × H)": "5868 × 2184 × 150 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1567 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/20 s",
+      "Nu sunt incluse în livrare": "aproximativ 28 l",
+      "Presiune de lucru": "180 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1283.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p25824.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p25841.html",
+      "p28224.html",
+      "p25830.html",
+      "p25842.html"
+    ]
+  ],
+  "p1301.html": [
+    "ZS SQUARE II 5.0 PF",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Dimensiunile platformei (L × l × h)": "4800 × 617 × 150 mm",
+      "Lățimea de trecere în lumină": "950 mm",
+      "Dimensiuni (L × l × H)": "5868 × 2184 × 206 mm",
+      "Progresul dispozitivului de agățare a roții libere": "500 mm",
+      "Pe o bază continuă": "1400 - 2100 mm",
+      "Suport transversal al dispozitivului de agățare liberă a roților": "800 - 1900 mm",
+      "Dimensiunile barei de sprijin (L × l)": "450 × 605 mm",
+      "Înălțimea de instalare a dispozitivului de agățare liberă a roților": "56 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1567 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/20 s",
+      "În funcție de sarcină": "aproximativ 11/ 11 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 28 l",
+      "Presiunea de funcționare a dispozitivului de agățare a roților libere": "180/210 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "400 × 280 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1290.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p25824.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p25841.html",
+      "p28224.html",
+      "p25830.html",
+      "p25842.html"
+    ]
+  ],
+  "p25824.html": [
+    "ZS SQUARE II 3.5 FT",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1948 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "1350 mm",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 28/20 s",
+      "Presiune de lucru": "140 bar",
+      "Caseta de instalare recomandată": "VZ 972555",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25835.html",
+      "p25837.html",
+      "p25841.html",
+      "p28224.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25826.html": [
+    "ZS DUETT 3.5 FT",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1960 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "1350 mm",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm",
+      "Adâncime de montaj": "2300 mm",
+      "Diametrul coloanei": "90 mm",
+      "Diametru din dinți din oțel inoxidabil": "40 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "39 bar",
+      "Caseta de instalare recomandată": "VZ 972555",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25830.html",
+      "p25824.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25841.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p25828.html": [
+    "ES SQUARE II 3.0 FT",
+    {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1960 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 28/20 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "140 bar",
+      "Caseta de instalare recomandată": "VZ 972554",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25824.html",
+      "p25826.html",
+      "p25830.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25841.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25842.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25830.html": [
+    "ES SOLIST 3.0 FT",
+    {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1930 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Gamă de rearanjare a suportului transversal": "880 - 1820 mm",
+      "Dimensiunile plăcii de sprijin (L × l)": "355 × 400 mm",
+      "Adâncime de montaj": "2320 mm",
+      "Diametrul coloanei": "125 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "32 bar",
+      "Caseta de instalare recomandată": "VZ 972554",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25826.html",
+      "p25828.html",
+      "p25824.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25841.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p25831.html": [
+    "ZS SQUARE II 3.5 GS",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1999 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2180 mm",
+      "Lățime totală": "2853 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "83, 92, 101 mm",
+      "Gama de reglare a plăcilor de sprijin": "78 - 109 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 28/20 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "160 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25841.html",
+      "p25824.html",
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25842.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25835.html": [
+    "ZS DUETT 3.5 GS",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1972 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2180 mm",
+      "Lățime totală": "2853 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "83, 92, 101 mm",
+      "Gama de reglare a plăcilor de sprijin": "78 - 109 mm",
+      "Adâncime de montaj": "2320 mm",
+      "Diametrul coloanei": "125 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "32 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25837.html",
+      "p28224.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25830.html",
+      "p25841.html",
+      "p25824.html",
+      "p25828.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p25836.html": [
+    "ZS SQUARE II 4.5 GS",
+    {
+      "Capacitate de ridicare (CE)": "4500 kg",
+      "Înălțime maximă de ridicare": "2005 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "84, 93, 102 mm",
+      "Gama de reglare a plăcilor de sprijin": "84 - 115 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 28/20 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "215 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25831.html",
+      "p25838.html",
+      "p25840.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25841.html",
+      "p25824.html",
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25842.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25837.html": [
+    "ZS DUETT 4.5 GS",
+    {
+      "Capacitate de ridicare (CE)": "4500 kg",
+      "Înălțime maximă de ridicare": "1978 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "84, 93, 102 mm",
+      "Gama de reglare a plăcilor de sprijin": "84 - 115 mm",
+      "Adâncime de montaj": "2320 mm",
+      "Diametrul coloanei": "125 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "32 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25835.html",
+      "p28224.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25830.html",
+      "p25841.html",
+      "p25824.html",
+      "p25828.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p25838.html": [
+    "ZS SQUARE II 5.5 GS",
+    {
+      "Capacitate de ridicare (CE)": "5500 kg",
+      "Înălțime maximă de ridicare": "2005 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "104, 113, 122 mm",
+      "Gama de reglare a plăcilor de sprijin": "84 - 115 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/35 s.",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "215 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25831.html",
+      "p25836.html",
+      "p25840.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25841.html",
+      "p25824.html",
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25842.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25840.html": [
+    "ZS SQUARE II 6.5 KS",
+    {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "1952 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2700 mm",
+      "Lățimea pasajului": "2440 mm",
+      "Lățime totală": "3380 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "109, 124, 144 mm",
+      "Gama de reglare a plăcilor de sprijin": "101 - 137 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/35 s.",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "215 bar",
+      "Caseta de instalare recomandată": "VZ 972559",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25841.html",
+      "p25824.html",
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25842.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25841.html": [
+    "ES SQUARE II 3.0 X",
+    {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1940 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Gama de reglare a plăcilor de sprijin": "78 - 109 mm",
+      "Înălțimea instalației": "104 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 28/20 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "140 bar",
+      "Caseta de instalare recomandată": "VZ 972554",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25828.html",
+      "p25835.html",
+      "p25837.html",
+      "p25842.html",
+      "p28224.html",
+      "p25824.html",
+      "p25826.html",
+      "p25830.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html"
+    ]
+  ],
+  "p25842.html": [
+    "ES SOLIST 3.0 X",
+    {
+      "Capacitate de ridicare (CE)": "3000 kg",
+      "Înălțime maximă de ridicare": "1968 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Gama de reglare a plăcilor de sprijin": "84 - 105 mm",
+      "Înălțimea instalației": "104 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "32 bar",
+      "Caseta de instalare recomandată": "VZ 972554",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25841.html",
+      "p25831.html",
+      "p25835.html",
+      "p25836.html",
+      "p25837.html",
+      "p25838.html",
+      "p25840.html",
+      "p28224.html",
+      "p25826.html",
+      "p25828.html",
+      "p25830.html",
+      "p25824.html",
+      "p1283.html",
+      "p1292.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p28224.html": [
+    "ZS DUETT 5.0 GS",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "1978 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Distanța dintre coloane": "2500 mm",
+      "Lățimea pasajului": "2185 mm",
+      "Lățime totală": "3355 mm",
+      "Înălțimea minimă a picioarelor de sprijin": "104, 113, 122 mm",
+      "Gama de reglare a plăcilor de sprijin": "84 - 115 mm",
+      "Adâncime de montaj": "2320 mm",
+      "Diametrul coloanei": "125 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35 s",
+      "Marca de unt": "HLP-D 22",
+      "Presiune de lucru": "32 bar",
+      "Caseta de instalare recomandată": "VZ 972557",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "320 × 220 × 120 mm",
+      "Protecție cu siguranță gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25835.html",
+      "p25837.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25826.html",
+      "p25830.html",
+      "p25841.html",
+      "p25824.html",
+      "p25828.html",
+      "p25842.html",
+      "p4745.html",
+      "p4751.html",
+      "p4760.html",
+      "p1283.html",
+      "p1292.html",
+      "p1290.html",
+      "p1301.html"
+    ]
+  ],
+  "p4745.html": [
+    "M35-44F",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2090 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm",
+      "Dimensiuni (L × l × H)": "5471 × 2074 × 186 mm",
+      "Progresul dispozitivului de agățare a roții libere": "600 mm",
+      "Pe o bază continuă": "1325 - 2042 mm",
+      "Suport transversal al dispozitivului de agățare liberă a roților": "840 - 2074 mm",
+      "Înălțimea de instalare a dispozitivului de agățare liberă a roților": "60 mm",
+      "Diametrul coloanei": "125/90 mm",
+      "Distanța dintre coloane": "1350 mm",
+      "Adâncime de montaj": "2380 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Suspensie gratuita de roti, in functie de sarcina": "aproximativ 11/ 11 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 108 l",
+      "Presiune de lucru": "28 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "400 × 280 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p4760.html",
+      "p4751.html",
+      "p1290.html",
+      "p1301.html",
+      "p1283.html",
+      "p1292.html",
+      "p25826.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25824.html",
+      "p25830.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25828.html",
+      "p25841.html",
+      "p25842.html"
+    ]
+  ],
+  "p4751.html": [
+    "M35-44R",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "2000 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 617 × 126 mm",
+      "Lățimea de trecere în lumină": "840 mm",
+      "Dimensiuni (L × l × H)": "5471 × 2074 × 186 mm",
+      "Progresul dispozitivului de agățare a roții libere": "600 mm",
+      "Dispoziții de fixare": "1400 - 2000 mm",
+      "Suport transversal al dispozitivului de agățare liberă a roților": "880 - 1820 mm",
+      "Dimensiunile barei de sprijin (L × l)": "355 × 400 mm",
+      "Înălțimea de instalare a dispozitivului de agățare liberă a roților": "60 mm",
+      "Diametrul coloanei": "125/90 mm",
+      "Distanța dintre coloane": "1350 mm",
+      "Adâncime de montaj": "2380 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Suspensie gratuita de roti, in functie de sarcina": "aproximativ 11/ 11 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 108 l",
+      "Presiune de lucru": "28 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "400 × 280 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p4745.html",
+      "p4760.html",
+      "p1301.html",
+      "p1290.html",
+      "p1283.html",
+      "p1292.html",
+      "p25826.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25824.html",
+      "p25830.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25828.html",
+      "p25841.html",
+      "p25842.html"
+    ]
+  ],
+  "p4760.html": [
+    "M35-44MF",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1974 mm",
+      "Puterea sistemului de acționare": "3.0 kW / 3,0 kW",
+      "Capacitatea de încărcare a dispozitivului de agățare a roții (CE)": "3500 kg",
+      "Platformă de acces (L × l × h)": "4400 × 630 × 80 mm",
+      "Lățimea de trecere în lumină": "900 mm",
+      "Dimensiuni (L × l × H)": "5190 × 2160 × 136 mm",
+      "Progresul dispozitivului de agățare a roții libere": "600 mm",
+      "Pe o bază continuă": "1325 - 2042 mm",
+      "Suport transversal al dispozitivului de agățare liberă a roților": "840 - 2074 mm",
+      "Înălțimea de instalare a dispozitivului de agățare liberă a roților": "60 mm",
+      "Diametrul coloanei": "125/90 mm",
+      "Distanța dintre coloane": "1350 mm",
+      "Adâncime de montaj": "2380 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Suspensie gratuita de roti, in functie de sarcina": "aproximativ 11/ 11 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 108 l",
+      "Presiune de lucru": "28 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "400 × 280 × 120 mm",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p4745.html",
+      "p4751.html",
+      "p1290.html",
+      "p1301.html",
+      "p1283.html",
+      "p1292.html",
+      "p25826.html",
+      "p25835.html",
+      "p25837.html",
+      "p28224.html",
+      "p25824.html",
+      "p25830.html",
+      "p25831.html",
+      "p25836.html",
+      "p25838.html",
+      "p25840.html",
+      "p25828.html",
+      "p25841.html",
+      "p25842.html"
+    ]
+  ],
+  "p1313.html": [
+    "VS SQUARE II 6.5 VAN",
+    {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW / 2 × 3,0 kW",
+      "Dimensiunile platformei (L × l × h)": "5600 × 650 × 175 mm",
+      "Lățimea de trecere în lumină": "848 mm",
+      "Dimensiuni (L × l × H)": "6958 × 2245 × 175 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1580 mm",
+      "Distanța dintre axele pilonilor în direcția de mișcare": "3500 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 38/38 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 56 l",
+      "Presiune de lucru": "180 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "600 × 400 × 150 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1350.html",
+      "p1621.html",
+      "p1643.html",
+      "p1644.html"
+    ]
+  ],
+  "p1350.html": [
+    "VS SQUARE II 6.5 MC",
+    {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW / 2 × 3,0 kW",
+      "Dimensiunile platformei (L × l × h)": "4400 × 650 × 175 mm",
+      "Lățimea de trecere în lumină": "848 mm",
+      "Dimensiuni (L × l × H)": "5758 × 2245 × 175 mm",
+      "Dimensiunile secțiunii pătrate a coloanei": "180 mm",
+      "Distanța dintre coloane": "1580 mm",
+      "Distanța dintre axele pilonilor în direcția de mișcare": "3400 mm",
+      "Adâncime de montaj": "2382 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 38/38 s",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "Bine. 56 de litri.",
+      "Presiune de lucru": "180 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "600 × 400 × 150 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p1313.html",
+      "p1621.html",
+      "p1643.html",
+      "p1644.html"
+    ]
+  ],
+  "p1621.html": [
+    "CARLIFT II 4.0",
+    {
+      "Capacitate de ridicare (CE)": "4000 kg",
+      "Înălțime maximă de ridicare": "1965 mm",
+      "Puterea sistemului de acționare": "2.2 kW / 2,2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "5790 × 3450 mm",
+      "Înălțimea cursei": "145 mm",
+      "Înălțimea cursei cu dispozitiv de agățat roată liberă": "175 mm",
+      "Înălțimea cursei cu echipament pentru coborâre": "195 mm",
+      "Cu un elevator cu roți libere": "225 mm",
+      "Dimensiunile platformei (L × l)": "4400 × 630 mm",
+      "Lungimea platformei (opțiunea)": "4800 mm",
+      "Distanța în lumină între coloane": "2865 mm",
+      "Decalajul dintre platforme": "750 - 1020 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "1400 kg",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "10 l",
+      "Dimensiunile ambalajului (L × l × h)": "4400 × 800 × 1200 mm"
+    },
+    [
+      "p1643.html",
+      "p1644.html",
+      "p1313.html",
+      "p1350.html"
+    ]
+  ],
+  "p1643.html": [
+    "CARLIFT II 4.0 W",
+    {
+      "Capacitate de ridicare (CE)": "4000 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2.2 kW / 2,2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "5790 × 3480 mm",
+      "Înălțimea cursei": "175 mm",
+      "Înălțimea cursei cu dispozitiv de agățat roată liberă": "175 mm",
+      "Înălțimea cursei cu echipament pentru coborâre": "225 mm",
+      "Cu un elevator cu roți libere": "225 mm",
+      "Dimensiunile platformei (L × l)": "4400 × 630 mm",
+      "Lungimea platformei (opțiunea)": "4800 mm",
+      "Distanța în lumină între coloane": "2900 mm",
+      "Decalajul dintre platforme": "950 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "1500 kg",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "10 l",
+      "Dimensiunile ambalajului (L × l × h)": "4400 × 800 × 1200 mm"
+    },
+    [
+      "p1621.html",
+      "p1644.html",
+      "p1313.html",
+      "p1350.html"
+    ]
+  ],
+  "p1644.html": [
+    "CARLIFT II 5.0",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "5.5 kW / 5,5 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l)": "6770 × 3480 mm",
+      "Înălțimea cursei": "175 mm",
+      "Înălțimea cursei cu dispozitiv de agățat roată liberă": "175 mm",
+      "Înălțimea cursei cu echipament pentru coborâre": "225 mm",
+      "Cu un elevator cu roți libere": "225 mm",
+      "Dimensiunile platformei (L × l)": "5350 × 630 mm",
+      "Distanța în lumină între coloane": "2900 mm",
+      "Decalajul dintre platforme": "950 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masa netă": "1650 kg",
+      "Volumul de ulei hidraulic": "10 l",
+      "Aer comprimat": "8 bar"
+    },
+    [
+      "p1621.html",
+      "p1643.html",
+      "p1313.html",
+      "p1350.html"
+    ]
+  ],
+  "p1462.html": [
+    "E-BOX for media supply",
+    {
+      "Dimensiuni (L × l × H)": "1280 × 120 × 120 mm",
+      "Mâner E- BOX": "305 × 400 mm",
+      "Masa fără cablu": "13 kg"
+    },
+    [
+      "p1463.html",
+      "p25280.html"
+    ]
+  ],
+  "p1463.html": [
+    "E-BOX for media supply for utility chargers",
+    {
+      "Dimensiuni (L × l × H)": "1461 × 410 × 450 mm",
+      "Mâner E- BOX": "85 × 410 × 450 mm",
+      "Masa fără cablu": "16 kg"
+    },
+    [
+      "p1462.html",
+      "p25280.html"
+    ]
+  ],
+  "p1754.html": [
+    "MPL 3.5",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "450 mm",
+      "Puterea sistemului de acționare": "2.2 kW / 2,2 kW",
+      "În funcție de sarcină": "aproximativ 9 c/9 s",
+      "Adâncime de montaj": "260 mm",
+      "Lățimea plăcilor de sprijin": "683 mm",
+      "Lungimea plăcilor de sprijin": "1500 - 2000 mm",
+      "Presiune de lucru": "170 bar",
+      "Lățime totală recomandată în funcție de șanțul de vizualizare": "2250 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Protecția împotriva bruiajului": "sunet-clopot",
+      "Masa cu ambalaj": "1100 kg",
+      "Dimensiunile ambalajului (L × l × h)": "2100 × 800 × 500 mm / 2360 × 1000 × 700 mm",
+      "Volumul de ulei hidraulic": "10 l"
+    },
+    [
+      "p25289.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25292.html",
+      "p25294.html",
+      "p25295.html",
+      "p25296.html",
+      "p25297.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25293.html"
+    ]
+  ],
+  "p25268.html": [
+    "MPJ 4.0/750 1S HM",
+    {
+      "Capacitate de ridicare (CE)": "4,000 kg",
+      "Presiune de lucru": "144 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 ýÿ 1200 mm",
+      "Raza de reglare a transportului": "140 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "30/45 mm",
+      "Diametrul tijei pistonului": "60 mm",
+      "Volumul și marca de unt": "3,3 l/HLP-D 10",
+      "Șofer.": "Hidraulică manuală",
+      "Masă": "198 kg"
+    },
+    [
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25277.html": [
+    "MPJ 4.0/750 1S HA",
+    {
+      "Capacitate de ridicare (CE)": "4,000 kg",
+      "Presiune de lucru": "144 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 ýÿ 1200 mm",
+      "Raza de reglare a transportului": "140 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "30/45 mm",
+      "Diametrul tijei pistonului": "45 mm",
+      "Volumul și marca de unt": "3,3 l/HLP-D 10",
+      "Șofer.": "350 l/min 8 bar",
+      "Masă": "198 kg"
+    },
+    [
+      "p25268.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25278.html": [
+    "MPJ 16.5/750 1S FA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm",
+      "Cărucior (L × l)": "1010 × 760 mm",
+      "Rollers.": "80 mm (poliamidă)",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "9,5 l / HLP-D 10",
+      "Șofer.": "350 l/min 11 bar",
+      "Masă": "193 kg"
+    },
+    [
+      "p25285.html",
+      "p25290.html",
+      "p25296.html",
+      "p25294.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25293.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p1754.html"
+    ]
+  ],
+  "p25280.html": [
+    "GMT 800",
+    {
+      "Dimensiunea zonei de sprijin": "374 × 399 mm",
+      "Dimensiuni (L × l × H)": "61 × 381 × 211 mm",
+      "Capacitate de ridicare": "800 kg (cu pick-up central)",
+      "Masa fără accesorii": "27 kg (33 kg cu suport plat)",
+      "Suport de siguranță, diametre interne și externe": "45/80 și 45/70 mm"
+    },
+    [
+      "p1462.html",
+      "p1463.html",
+      "p26744.html",
+      "p4311.html",
+      "p4327.html",
+      "p4328.html",
+      "p4330.html",
+      "p4331.html"
+    ]
+  ],
+  "p25285.html": [
+    "MPJ 16.5/750 1S TA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm",
+      "Cărucior (L × l)": "1010 × 760 mm",
+      "Rollers.": "80 mm (poliamidă)",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "9,5 l / HLP-D 10",
+      "Șofer.": "350 l/min 11 bar",
+      "Masă": "193 kg"
+    },
+    [
+      "p25278.html",
+      "p25290.html",
+      "p25296.html",
+      "p25294.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25293.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p1754.html"
+    ]
+  ],
+  "p25286.html": [
+    "MPJ 16.5/750 1S HM",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Presiune de lucru": "254bar / 254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 - 1200 mm",
+      "Raza de reglare a transportului": "140 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "9,5 l / HLP-D 10",
+      "Șofer.": "Hidraulică manuală",
+      "Masă": "239 kg"
+    },
+    [
+      "p25268.html",
+      "p25277.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25287.html": [
+    "MPJ 16.5/750 1S HA STOCK",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 69 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1070 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 - 1200 mm",
+      "Raza de reglare a transportului": "140 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "9,5 l / HLP-D 10",
+      "Șofer.": "350 l/min 11 bar",
+      "Masă": "239 kg"
+    },
+    [
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25289.html": [
+    "MPJ 16.5/750 1S HAE",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Presiune de lucru": "254 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 68 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1063 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 ýÿ 1200 mm",
+      "Raza de reglare a transportului": "140mm",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametre interne și externe ale scaunului": "45/90 mm",
+      "Diametrul tijei pistonului": "90 mm",
+      "Lungimea cablului": "5 m",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Volumul și marca de unt": "14,5 l / HLP-D 22",
+      "Șofer.": "electrohidraulic",
+      "Masă": "277 kg"
+    },
+    [
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25292.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25290.html": [
+    "MPJ 16.5/1200 2S FA STOCK",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "2067 mm",
+      "Presiune de lucru": "235 bar",
+      "Capacitate de încărcare rapidă": "400 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2",
+      "Înălțimea minimă a elevatorului": "867 mm",
+      "Cărucior (L × l)": "1010 × 760 mm",
+      "Rollers.": "80 mm (poliamidă)",
+      "Diametrul interior și exterior al suportului": "45/80 mm",
+      "Diametrul tijei pistonului": "80/115 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "350 l/min 8-10 bar",
+      "Masă": "300 kg"
+    },
+    [
+      "p25278.html",
+      "p25285.html",
+      "p25294.html",
+      "p25296.html",
+      "p25295.html",
+      "p25292.html",
+      "p25297.html",
+      "p25293.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p1754.html"
+    ]
+  ],
+  "p25292.html": [
+    "MPJ 16.5/1200 2S TA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "2058 mm",
+      "Presiune de lucru": "235 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2",
+      "Înălțimea minimă a elevatorului": "858 mm",
+      "Distanța dintre ghizi în lumină": "750 - 1600 mm",
+      "Raza de reglare a transportului": "230mm",
+      "Lățimea suprafeței de sprijin a rolelor": "44 mm",
+      "Înclinarea suprafeței suportului pentru role": "0 %",
+      "Dimensiunile minime ale ghidajului (l × h)": "75 × 10 mm",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "133 (148) mm",
+      "Diametre interne și externe ale scaunului": "45/80 mm",
+      "Diametrul tijei pistonului": "80/115 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "350 l/min 8-10 bar",
+      "Masă": "510 kg"
+    },
+    [
+      "p25295.html",
+      "p25297.html",
+      "p25289.html",
+      "p25293.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25290.html",
+      "p25294.html",
+      "p25278.html",
+      "p25285.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25293.html": [
+    "MPJ 16.5/1200 2S HA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "2",
+      "Capacitate de încărcare rapidă": "400 kg",
+      "Înălțimea minimă a elevatorului": "După mărime individuală.",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "După mărime individuală.",
+      "Distanța dintre ghizi în lumină": "700 ýÿ 1200 mm",
+      "Raza de reglare a transportului": "După mărime individuală.",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "45/80 mm",
+      "Diametrul tijei pistonului": "80/115 mm",
+      "Volumul și marca de unt": "14,5 l / HLP-D 22",
+      "Șofer.": "350 l/min 7-10 bar",
+      "Presiunea de funcționare în bloc": "235 bar",
+      "Masă": "410 kg"
+    },
+    [
+      "p25295.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25292.html",
+      "p25297.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25290.html",
+      "p25294.html",
+      "p25278.html",
+      "p25285.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25294.html": [
+    "MPJ 16.5/1200 3S FA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1883 mm",
+      "Presiune de lucru": "190 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "3",
+      "Înălțimea minimă a elevatorului": "683 mm",
+      "Șasiu (L × l)": "1010 × 760 mm",
+      "Rollers.": "80 mm (poliamidă)",
+      "Diametrul interior și exterior al suportului": "45/80 mm",
+      "Diametrul tijei pistonului": "80/115/170 mm",
+      "Volumul și marca de unt": "27,5 l/HLP-D 10",
+      "Șofer.": "350 l/min 8-10 bar",
+      "Masă": "362 kg"
+    },
+    [
+      "p25290.html",
+      "p25278.html",
+      "p25285.html",
+      "p25295.html",
+      "p25296.html",
+      "p25292.html",
+      "p25297.html",
+      "p25293.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p1754.html"
+    ]
+  ],
+  "p25295.html": [
+    "MPJ 16.5/1200 3S TA",
+    {
+      "Capacitate de ridicare (CE)": "16,500 kg",
+      "Înălțime maximă de ridicare": "1874 mm",
+      "Presiune de lucru": "190 bar",
+      "Capacitate de încărcare rapidă": "600 kg",
+      "Cursă de lucru": "1200 mm",
+      "Niveluri de ridicare": "3",
+      "Înălțimea minimă a elevatorului": "674 mm",
+      "Distanța dintre ghizi în lumină": "825 ýÿ 1738 mm",
+      "Raza de reglare a transportului": "230 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "44 mm",
+      "Înclinarea suprafeței suportului pentru role": "0 %",
+      "Dimensiunile minime ale ghidajului (l × h)": "50 × 10 mm",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "133 (148) mm",
+      "Diametrul interior și exterior al suportului": "45/80 mm",
+      "Diametrul tijei pistonului": "80/115/170 mm",
+      "Volumul și marca de unt": "27,5 l /HLP-D 10",
+      "Șofer.": "350 l/min 8-10 bar",
+      "Masă": "572 kg"
+    },
+    [
+      "p25292.html",
+      "p25297.html",
+      "p25293.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25290.html",
+      "p25294.html",
+      "p25278.html",
+      "p25285.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25296.html": [
+    "MPJ 20.0/750 1S FA",
+    {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Înălțime maximă de ridicare": "1939 mm",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1189 mm",
+      "Cărucior (L × l)": "1010 × 760 mm",
+      "Rollers.": "80 mm (poliamidă)",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "350 l/min 11 bar",
+      "Masă": "193 kg"
+    },
+    [
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25293.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p1754.html"
+    ]
+  ],
+  "p25297.html": [
+    "MPJ 20.0/750 1S TA",
+    {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Înălțime maximă de ridicare": "1930 mm",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului": "1180 mm",
+      "Distanța dintre ghizi în lumină": "750 ýÿ 1600 mm",
+      "Raza de reglare a transportului": "230 mm",
+      "Lățimea suprafeței de sprijin a rolelor": "44 mm",
+      "Înclinarea suprafeței suportului pentru role": "0 %",
+      "Dimensiunile minime ale ghidajului (l × h)": "75 × 10 mm",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "133 (148) mm",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "350 l/min 11 bar",
+      "Masă": "403kg"
+    },
+    [
+      "p25295.html",
+      "p25292.html",
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25293.html",
+      "p25298.html",
+      "p25299.html",
+      "p25289.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25298.html": [
+    "MPJ 20.0/750 1S HM",
+    {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 86 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1 000 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700 ýÿ 1200 mm",
+      "Raza de reglare a transportului": "După mărime individuală.",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "Hidraulică manuală",
+      "Masă": "210 kg"
+    },
+    [
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25299.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p25299.html": [
+    "MPJ 20.0/750 1S HA",
+    {
+      "Capacitate de ridicare (CE)": "20,000 kg",
+      "Presiune de lucru": "308 bar",
+      "Cursă de lucru": "750 mm",
+      "Niveluri de ridicare": "1",
+      "Înălțimea minimă a elevatorului din ghidul cu role": "- 86 mm",
+      "Adâncimea de instalare a elevatorului de șanț pe ghizii cu role": "1 000 mm",
+      "Înălțimea maximă de ridicare peste ghidul cu role": "681 mm",
+      "Distanța dintre ghizi în lumină": "700-1200 mm",
+      "Raza de reglare a transportului": "După mărime individuală.",
+      "Lățimea suprafeței de sprijin a rolelor": "40 mm",
+      "Înclinarea suprafeței suportului pentru role": "8 % / 4.6°",
+      "Deviația maximă de la ghidurile paralele": "10 mm",
+      "Diametrul rolei pe margine": "80 (95) mm",
+      "Diametrul interior și exterior al suportului": "45/70 mm",
+      "Diametrul tijei pistonului": "70 mm",
+      "Volumul și marca de unt": "15,3 l / HLP-D 10",
+      "Șofer.": "Hidraulică manuală",
+      "Masă": "210 kg"
+    },
+    [
+      "p25268.html",
+      "p25277.html",
+      "p25286.html",
+      "p25287.html",
+      "p25298.html",
+      "p25289.html",
+      "p25293.html",
+      "p25295.html",
+      "p25297.html",
+      "p25292.html",
+      "p25278.html",
+      "p25285.html",
+      "p25290.html",
+      "p25294.html",
+      "p25296.html",
+      "p1754.html"
+    ]
+  ],
+  "p26744.html": [
+    "AL II 2.6 PH W",
+    {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar / 2600 kg la 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 10 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1865 mm",
+      "Protruziunea maximă asupra platformei de curse": "80 mm"
+    },
+    [
+      "p4327.html",
+      "p4328.html",
+      "p4330.html",
+      "p4331.html",
+      "p4311.html",
+      "p25280.html"
+    ]
+  ],
+  "p4311.html": [
+    "AL II 2.0",
+    {
+      "Capacitate de ridicare": "2000 kg",
+      "Cursă utilă": "250 mm",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    },
+    [
+      "p26744.html",
+      "p4327.html",
+      "p4328.html",
+      "p4330.html",
+      "p4331.html",
+      "p25280.html"
+    ]
+  ],
+  "p4327.html": [
+    "AL II 2.0 PH",
+    {
+      "Capacitate de ridicare": "2000 kg at 8.5 bar / 2000 kg la 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    },
+    [
+      "p26744.html",
+      "p4328.html",
+      "p4330.html",
+      "p4331.html",
+      "p4311.html",
+      "p25280.html"
+    ]
+  ],
+  "p4328.html": [
+    "AL II 2.6 PH",
+    {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar / 2600 kg la 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    },
+    [
+      "p26744.html",
+      "p4327.html",
+      "p4330.html",
+      "p4331.html",
+      "p4311.html",
+      "p25280.html"
+    ]
+  ],
+  "p4330.html": [
+    "AL II 2.6 PH S",
+    {
+      "Capacitate de ridicare": "2600 kg at 8.5 bar / 2600 kg la 8.5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "780 - 1610 mm",
+      "Protruziunea maximă asupra platformei de curse": "70 mm"
+    },
+    [
+      "p26744.html",
+      "p4327.html",
+      "p4328.html",
+      "p4331.html",
+      "p4311.html",
+      "p25280.html"
+    ]
+  ],
+  "p4331.html": [
+    "AL II 4.0 PH W",
+    {
+      "Capacitate de ridicare": "4000 kg at 8.5 bar / 4000 kg la 8,5 bar",
+      "Cursă utilă": "250 mm",
+      "Presiunea de lucru (min/max.)": "8,5 bar / 12 bar",
+      "Fluxul minim de aer": "500 l/min",
+      "Lungimea secțiunii retractabile": "796 - 1650 mm"
+    },
+    [
+      "p26744.html",
+      "p4327.html",
+      "p4328.html",
+      "p4330.html",
+      "p4311.html",
+      "p25280.html"
+    ]
+  ],
+  "p1655.html": [
+    "TWIN F IV 3.5 A",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1920 mm",
+      "Puterea sistemului de acționare": "2.2 kW / 2,2 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Înălțimea de trecere deasupra suportului": "105 mm",
+      "Lățimea plăcilor de sprijin": "605 mm",
+      "Lungimea plăcilor de sprijin": "1550 - 2100 mm",
+      "Lățimea totală recomandată": "1955 mm",
+      "Presiune de lucru": "270 bar",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masa cu ambalaj": "aproximativ 900 kg",
+      "Dimensiunile ambalajului (L × l × h)": "2100 × 760 × 710 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 9 l"
+    },
+    [
+      "p1663.html",
+      "p1665.html",
+      "p1705.html",
+      "p1721.html",
+      "p1727.html",
+      "p28551.html"
+    ]
+  ],
+  "p1663.html": [
+    "TWIN F IV 3.5 U",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Puterea sistemului de acționare": "2.2 kW / 2,2 kW",
+      "Presiune de lucru": "270 bar",
+      "Înălțimea maximă de la podea": "1815 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 35/35 secunde",
+      "Adâncime de montaj": "115 mm",
+      "Lățimea plăcilor de sprijin": "605 mm",
+      "Lungimea plăcilor de sprijin": "1550 - 2100 mm",
+      "Lățimea totală recomandată a fundației": "2000 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masa cu ambalaj": "aproximativ 900 kg",
+      "Dimensiunile ambalajului (L × l × h)": "2100 × 760 × 710 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 9 l"
+    },
+    [
+      "p1655.html",
+      "p1705.html",
+      "p1665.html",
+      "p1721.html",
+      "p1727.html",
+      "p28551.html"
+    ]
+  ],
+  "p1665.html": [
+    "DUO CM 4.2 A",
+    {
+      "Capacitate de ridicare (CE)": "4200 kg",
+      "Înălțime maximă de ridicare": "2075 mm",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "4200 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Dimensiuni (L × l × H)": "5900 × 2075 × 240 mm",
+      "Înălțimea cursei fără accesorii": "240 mm",
+      "Dimensiunile platformei de trecere (L × l × h)": "4400 × 617 × 126 mm",
+      "Lungimea platformei de curse (opțiunea)": "4800 mm",
+      "Presiune de lucru": "190 bar",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "2650 kg",
+      "Masa cu ambalaj": "2700 kg",
+      "Dimensiunile ambalajului (L × l × h)": "4500 × 800 × 800 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "40 l"
+    },
+    [
+      "p1705.html",
+      "p1721.html",
+      "p1727.html",
+      "p28551.html",
+      "p1655.html",
+      "p1663.html"
+    ]
+  ],
+  "p1705.html": [
+    "DUO CM 4.2 U",
+    {
+      "Capacitate de ridicare (CE)": "4200 kg",
+      "Înălțime maximă de ridicare": "2075 mm",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "4200 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Dimensiuni (L × l × H)": "4400 × 2075 × 240 mm",
+      "Adâncime de montaj": "250 mm",
+      "Dimensiunile platformei de trecere (L × l × h)": "4400 × 617 × 126 mm",
+      "Lungimea platformei de curse (opțiunea)": "4800 mm",
+      "Presiune de lucru": "190 bar",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "2650 kg",
+      "Masa cu ambalaj": "2700 kg",
+      "Dimensiunile ambalajului (L × l × h)": "4500 × 800 × 800 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "40 l"
+    },
+    [
+      "p1665.html",
+      "p1721.html",
+      "p1727.html",
+      "p28551.html",
+      "p1655.html",
+      "p1663.html"
+    ]
+  ],
+  "p1721.html": [
+    "DUO CM 5.0 A",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "5000 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 50/40 s.",
+      "Dimensiuni (L × l × H)": "6800 × 2210 × 290 mm",
+      "Înălțimea cursei fără accesorii": "290 mm",
+      "Dimensiunile platformei de trecere (L × l × h)": "5200 × 630 × 176 mm",
+      "Presiune de lucru": "190 bar",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "3000 kg",
+      "Masa cu ambalaj": "3200 kg",
+      "Dimensiunile ambalajului (L × l × h)": "5300 × 800 × 800 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "40 l"
+    },
+    [
+      "p1665.html",
+      "p1705.html",
+      "p1727.html",
+      "p28551.html",
+      "p1655.html",
+      "p1663.html"
+    ]
+  ],
+  "p1727.html": [
+    "DUO CM 5.0 U",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Capacitate de încărcare cu dispozitiv de agățare a roții libere (CE)": "5000 kg",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 50/40 s.",
+      "Dimensiuni (L × l × H)": "5200 × 2210 × 290 mm",
+      "Adâncime de montaj": "300 mm",
+      "Dimensiunile platformei de trecere (L × l × h)": "5200 × 630 × 176 mm",
+      "Presiune de lucru": "190 bar",
+      "Tensiuni de putere": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Masă": "3000 kg",
+      "Masa cu ambalaj": "3200 kg",
+      "Dimensiunile ambalajului (L × l × h)": "5300 × 800 × 800 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "40 l"
+    },
+    [
+      "p1705.html",
+      "p28551.html",
+      "p1665.html",
+      "p1721.html",
+      "p1655.html",
+      "p1663.html"
+    ]
+  ],
+  "p28551.html": [
+    "DUO CM 5.0 U PTI",
+    {
+      "Capacitate de ridicare (CE)": "5000 kg",
+      "Înălțime maximă de ridicare": "2140 mm",
+      "Puterea sistemului de acționare": "5.5 kW / 5,5 kW",
+      "Cursă de lucru": "1850 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 30/30 s.",
+      "Dimensiuni (L × l × H)": "5200 × 2210 × 290 mm",
+      "Adâncime de montaj": "300 mm",
+      "Dimensiunile platformei de trecere (L × l × h)": "5200 × 630 × 176 mm",
+      "Presiune de lucru": "190 bar",
+      "Tensiuni de putere": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "25 A",
+      "Masă": "3000 kg",
+      "Masa cu ambalaj": "3200 kg",
+      "Dimensiunile ambalajului (L × l × h)": "5300 × 800 × 800 mm",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "40 l",
+      "Capacitatea de încărcare a dispozitivului de agățare liberă a roților (CE)": "3500 kg",
+      "Lungimea extinderii dispozitivului de agățare liberă a roților": "1400 - 2100 mm",
+      "Înălțimea dispozitivului de ridicare cu agățare liberă a roților": "450 mm"
+    },
+    [
+      "p1727.html",
+      "p1705.html",
+      "p1665.html",
+      "p1721.html",
+      "p1655.html",
+      "p1663.html"
+    ]
+  ],
+  "p1811.html": [
+    "MCL 22",
+    {
+      "Capacitate de ridicare per coloană (CE)": "5500 kg",
+      "Puterea sistemului de acționare per coloană": "2.2 kW / 2,2 kW",
+      "Masă per coloană": "400 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "150 s",
+      "Diametrul anvelopei (min - maxim)": "850 - 1250 mm",
+      "Tensiuni de putere": "3/N/PE 400 V 50 Hz",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p1815.html",
+      "p1818.html",
+      "p1826.html",
+      "p1821.html",
+      "p26649.html",
+      "p26342.html"
+    ]
+  ],
+  "p1815.html": [
+    "RGA",
+    {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "545 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "850 - 1250 mm",
+      "Tensiunea încărcătorului": "230 V",
+      "Numărul de cicluri de ridicare la sarcină parțială (3 500 kg)": "35",
+      "Numărul de cicluri de ridicare a sarcinii complete": "25",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p1818.html",
+      "p1826.html",
+      "p1821.html",
+      "p1811.html",
+      "p26649.html",
+      "p26342.html"
+    ]
+  ],
+  "p1818.html": [
+    "RGA UC",
+    {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "545 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "550 - 1500 mm",
+      "Lungimea furcilor": "380 mm",
+      "Tensiunea încărcătorului": "230 V",
+      "Numărul de cicluri de ridicare la sarcină parțială (3 500 kg)": "35",
+      "Numărul de cicluri de ridicare a sarcinii complete": "25",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p1815.html",
+      "p1826.html",
+      "p1821.html",
+      "p1811.html",
+      "p26649.html",
+      "p26342.html"
+    ]
+  ],
+  "p1821.html": [
+    "RGA-GPGU",
+    {
+      "Capacitate de ridicare per coloană (CE)": "7500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "590 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Tensiunea încărcătorului": "230 V",
+      "Numărul de cicluri de ridicare la sarcină parțială (3 500 kg)": "35",
+      "Numărul de cicluri de ridicare a sarcinii complete": "25",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p1815.html",
+      "p1818.html",
+      "p1826.html",
+      "p1811.html",
+      "p26649.html",
+      "p26342.html"
+    ]
+  ],
+  "p1826.html": [
+    "RGA T",
+    {
+      "Capacitate de ridicare per coloană (CE)": "5000 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "637 kg",
+      "Ridicați cursul": "1750 mm",
+      "Trezirea și căderea.": "113 s",
+      "Diametrul anvelopei (min - maxim)": "600 - 2000 mm",
+      "Tensiunea încărcătorului": "230 V",
+      "Numărul de cicluri de ridicare la sarcină parțială (3 500 kg)": "35",
+      "Numărul de cicluri de ridicare a sarcinii complete": "25",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p1815.html",
+      "p1818.html",
+      "p1821.html",
+      "p1811.html",
+      "p26649.html",
+      "p26342.html"
+    ]
+  ],
+  "p26342.html": [
+    "C_RGA 7.5 UC",
+    {
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "525 kg",
+      "Siguranță fuzibilă": "B 16A RCD (30 mA) / B 16A, RCD (30mA)",
+      "Capacitatea de încărcare pe coloană (CE)": "7500 kg",
+      "Lățimea profilului coloanei": "180 mm",
+      "Lățimea șasiului": "1150 mm",
+      "Înălțimea șasiului": "131 mm",
+      "Viteză maximă.": "1700 mm",
+      "Înălțimea de ascensiune până la marginea superioară a vagonului": "1800 mm",
+      "Înălțimea totală a coloanei": "2474 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "127 s",
+      "Timpul de creștere și de scădere în modul rapid, în funcție de sarcină": "81 s",
+      "Distanța dintre furculițele de susținere în lumină (min. - max.)": "290 - 680 mm",
+      "Diametrul anvelopei (min - maxim)": "550 - 1500 mm",
+      "Lungimea furcilor de sprijin": "380 mm",
+      "Tensiunea încărcătorului": "1 × 100-230 V AC 50/60 Hz",
+      "Alimentarea cu energie electrică (execuție standard)": "Baterie litiu-ion, 50.4 V post. curent / 1573 Wh",
+      "Alimentarea cu energie electrică (opțional)": "AGM, 4 x 12 V după curent",
+      "Numărul de cicluri de ridicare sub sarcină parțială": "35",
+      "Numărul de cicluri de ridicare la sarcină maximă fără opțiunea de rulare rapidă": "25",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p26649.html",
+      "p1815.html",
+      "p1818.html",
+      "p1826.html",
+      "p1811.html",
+      "p1821.html"
+    ]
+  ],
+  "p26649.html": [
+    "C_RGA 8.5 UC",
+    {
+      "Capacitate de ridicare per coloană (CE)": "8500 kg",
+      "Puterea sistemului de acționare per coloană": "1.5 kW / 1,5 kW",
+      "Masă per coloană": "525 kg",
+      "Lățimea profilului coloanei": "180 mm",
+      "Lățimea șasiului": "1150 mm",
+      "Înălțimea șasiului": "131 mm",
+      "Viteză maximă.": "1700 mm",
+      "Înălțimea de ascensiune până la marginea superioară a vagonului": "1800 mm",
+      "Înălțimea totală a coloanei": "2474 mm",
+      "Durata ridicării și coborârii în funcție de sarcină": "140 s",
+      "Timpul de creștere și de scădere în modul rapid, în funcție de sarcină": "81 s",
+      "Distanța dintre furculițele de susținere în lumină (min. - max.)": "290 - 680 mm",
+      "Diametrul anvelopei (min - maxim)": "550 - 1500 mm",
+      "Lungimea furcilor de sprijin": "380 mm",
+      "Tensiunea încărcătorului": "1 × 100-230 V AC 50/60 Hz",
+      "Siguranță fuzibilă": "B 16A, RCD (30mA)",
+      "Alimentarea cu energie electrică (execuție standard)": "Baterie litiu-ion, 50.4 V post. curent / 1573 Wh",
+      "Numărul de cicluri de ridicare sub sarcină parțială": "30",
+      "Numărul de cicluri de ridicare la sarcină maximă fără opțiunea de rulare rapidă": "15",
+      "Nivelul de protecție": "IP 54"
+    },
+    [
+      "p26342.html",
+      "p1815.html",
+      "p1818.html",
+      "p1826.html",
+      "p1811.html",
+      "p1821.html"
+    ]
+  ],
+  "p1831.html": [
+    "MLT 1000",
+    {
+      "Intensitate luminoasă": "0 - 40000 cd",
+      "Iluminanță": "0 - 64 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Jos.": "0 - 600 mm/10 m (0-6%)",
+      "Stânga.": "0 - 1000 mm/10 m (0-10%)",
+      "Corect.": "0 - 1000 mm/10 m (0-10%)",
+      "Gama de reglare a înălțimii centrului cristalinului deasupra podelei": "240 - 1500 mm",
+      "Intervalul de temperatură": "+5 - +40°C",
+      "Umiditate relativă": "20 - 80 %",
+      "Dimensiuni (H × l × A)": "1770 × 655 × 720 mm"
+    },
+    [
+      "p27475.html",
+      "p27479.html"
+    ]
+  ],
+  "p27475.html": [
+    "MLT 3000 2.0",
+    {
+      "Intensitate luminoasă": "0 - 125000 cd",
+      "Iluminanță": "0 - 200 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Sus din centrul spotului luminos.": "0 - 800 mm/10 m (0-8%)",
+      "Sus din unghiul înclinat": "0 - 300 mm/10 m (0-3%)",
+      "Jos.": "0 - 700 mm/10 m (0-7%)",
+      "Stânga.": "0 - 1000 mm/10 m (0-10%)",
+      "Corect.": "0 - 1000 mm/10 m (0-10%)",
+      "Gama de reglare a înălțimii centrului cristalinului deasupra podelei": "240 - 1500 mm",
+      "Deviație de intensitate": "+/-5%",
+      "Deviație de la axă": "+/- 5'",
+      "Intervalul de temperatură": "+5 - +40°C",
+      "Umiditate relativă": "20 - 80 %",
+      "Putere de la adaptorul de rețea": "1/N/PE 100-240 V 50/60 Hz",
+      "Dimensiuni (H × l × A)": "1770 × 655 × 720 mm",
+      "laserul liniar roșu": "Clasa de laser 2M",
+      "Lungime de undă laser": "638 nm"
+    },
+    [
+      "p27479.html",
+      "p1831.html"
+    ]
+  ],
+  "p27479.html": [
+    "MLT 3000 2.0 P",
+    {
+      "Intensitate luminoasă": "0 - 125000 cd",
+      "Iluminanță": "0 - 200 lx",
+      "Distanță de măsurare": "100 - 500 mm",
+      "Sus din centrul spotului luminos.": "0 - 800 mm/10 m (0-8%)",
+      "Sus din unghiul înclinat": "0 - 300 mm/10 m (0-3%)",
+      "Jos.": "0 - 700 mm/10 m (0-7%)",
+      "Stânga.": "0 - 1000 mm/10 m (0-10%)",
+      "Corect.": "0 - 1000 mm/10 m (0-10%)",
+      "Deviație de intensitate": "+/-5%",
+      "Deviație de la axă": "+/- 5'",
+      "Intervalul de temperatură": "+5 - +40°C",
+      "Umiditate relativă": "20 - 80 %",
+      "Putere de la adaptorul de rețea": "1/N/PE 100-240 V 50/60 Hz",
+      "Dimensiuni (H × l × A)": "1770 × 655 × 720 mm",
+      "laserul liniar roșu": "Clasa de laser 2M",
+      "Lungime de undă laser": "638 nm"
+    },
+    [
+      "p27475.html",
+      "p1831.html"
+    ]
+  ],
+  "p1882.html": [
+    "TPS 25 EURO",
+    {
+      "Sarcină pe axă": "1500 kg",
+      "Diametrul rolelor": "200 mm",
+      "Distanța dintre axele rolelor": "380 mm",
+      "Diametrul rolei": "200 mm",
+      "Lungimea rolelor": "400 mm",
+      "Dimensiunile ansamblului de role (h × l × L)": "225 × 560 × 605 mm",
+      "Masă": "85 kg"
+    },
+    [
+      "p1892.html"
+    ]
+  ],
+  "p1892.html": [
+    "TPS II EURO",
+    {
+      "Sarcină pe axă": "13000 kg / 13 000 kg",
+      "Ecartament minim": "820 mm",
+      "Ecartament maxim": "2620 mm",
+      "Diametrul rolei": "318 mm",
+      "Distanța dintre axele rolelor": "457 mm",
+      "Lungimea rolelor": "900 mm",
+      "Puterea motorului hidroelectric": "2,5 kW",
+      "Presiunea de lucru în elevatorul de traversare": "105 bar",
+      "Capacitatea de ridicare a traversei de ridicare": "10 t",
+      "Volumul lichidului de lucru al unității hidroelectrice": "5 l",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (h × l × L)": "400 × 840 × 3000 mm"
+    },
+    [
+      "p1882.html"
+    ]
+  ],
+  "p1898.html": [
+    "3M SE-402",
+    {
+      "Masă": "aprox. 380 g / aproximativ 380 g",
+      "Domeniu de măsurare": "30-140 dB",
+      "Temperatura de funcționare": "-10 °C...+50 °C",
+      "Temperatura de păstrare": "-20 °C ..+60 °C",
+      "Funcționare baterie": "Baterie litiu 2500 mAh",
+      "Dimensiuni": "71 × 284 × 33 mm (fără microfon)"
+    },
+    [
+      "p28284.html",
+      "p28288.html",
+      "p1901.html"
+    ]
+  ],
+  "p1901.html": [
+    "SKM 2",
+    {
+      "Domeniu de măsurare": "0 - 995 N",
+      "precizie": "+/- 10 N",
+      "Intervalul de temperatură": "+ 5...+ 40 °C",
+      "Înălțimea camerei de măsurare": "115 mm",
+      "Diametrul camerei de măsurare": "100 mm",
+      "Rezoluția afișajului": "64 × 128 pixeli",
+      "Tensiunea bateriei NiMH încorporate": "6 V; 700 mA",
+      "Tensiunea de alimentare a unității de alimentare cu energie": "230 V AC/ 12 V DC",
+      "Masa cu carcasa": "aproximativ 3,5 kg"
+    },
+    [
+      "p1898.html",
+      "p28284.html",
+      "p28288.html"
+    ]
+  ],
+  "p28284.html": [
+    "SC202",
+    {
+      "Domeniu de măsurare": "25.5 - 140 dB / 25,5 - 140 dB",
+      "Masă": "aprox. 358 g / aproximativ 358",
+      "Temperatura de funcționare": "0 °C - +40 °C",
+      "Depozitarea fără baterii": "-20 °C - +60 °C",
+      "Funcționare baterie": "Baterie litiu 2200 mAh"
+    },
+    [
+      "p28288.html",
+      "p1898.html",
+      "p1901.html"
+    ]
+  ],
+  "p28288.html": [
+    "SC250",
+    {
+      "Domeniu de măsurare": "16.5 - 140.1 dB / 16,5 - 140,1 dB",
+      "Masă": "aprox. 358 g / aproximativ 358",
+      "Temperatura de funcționare": "-10 °C - +50 °C",
+      "Depozitarea fără baterii": "-20 °C - +60 °C",
+      "Funcționare baterie": "Baterie litiu 2200 mAh"
+    },
+    [
+      "p28284.html",
+      "p1898.html",
+      "p1901.html"
+    ]
+  ],
+  "p1904.html": [
+    "MSD 3000",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 2320 mm"
+    },
+    [
+      "p25090.html",
+      "p25092.html",
+      "p25093.html",
+      "p26146.html",
+      "p25091.html",
+      "p25094.html"
+    ]
+  ],
+  "p25090.html": [
+    "C_MSD C 2.5 W220",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 2320 mm"
+    },
+    [
+      "p1904.html",
+      "p25092.html",
+      "p25093.html",
+      "p26146.html",
+      "p25091.html",
+      "p25094.html"
+    ]
+  ],
+  "p25091.html": [
+    "C_MSD S 2.5 W220",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 1160 mm"
+    },
+    [
+      "p1904.html",
+      "p25090.html",
+      "p25092.html",
+      "p25093.html",
+      "p25094.html",
+      "p26146.html"
+    ]
+  ],
+  "p25092.html": [
+    "C_MSD C 2.5 W250",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "2500 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2500 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 2924 mm"
+    },
+    [
+      "p1904.html",
+      "p25090.html",
+      "p25093.html",
+      "p26146.html",
+      "p25091.html",
+      "p25094.html"
+    ]
+  ],
+  "p25093.html": [
+    "C_MSD C 13.0 W220",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg / 13 000 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2200 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 2320 mm"
+    },
+    [
+      "p1904.html",
+      "p25090.html",
+      "p25092.html",
+      "p26146.html",
+      "p25091.html",
+      "p25094.html"
+    ]
+  ],
+  "p25094.html": [
+    "C_MSD S 13.0 W220",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg / 13 000 kg",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 1160 mm"
+    },
+    [
+      "p1904.html",
+      "p25090.html",
+      "p25091.html",
+      "p25092.html",
+      "p25093.html",
+      "p26146.html"
+    ]
+  ],
+  "p26146.html": [
+    "C_MSD C 13.0 W250",
+    {
+      "Sarcină admisă pe axă în timpul testului": "2200 kg",
+      "Puterea sistemului de acționare": "2 × 1.1 kW / 2 × 1,1 kW",
+      "Sarcină admisă pe axă în regim static": "13000 kg / 13 000 kg",
+      "Ecartament minim": "880 mm",
+      "Ecartament maxim": "2500 mm",
+      "Mersul pe jos al platformei excitatoare": "6,5 mm",
+      "Frecvența excitației oscilațiilor (reglementate)": "2 - 10 Hz",
+      "Ridicarea maximă a platformei de încercare": "70 mm",
+      "Coeficientul D de deteriorare": "0,02–0,3 (valoare adimensională)",
+      "Siguranță fuzibilă gG": "16 A",
+      "Alimentare electrică": "1/N/PE 230 V 50/60 Hz",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "280 × 800 × 2924 mm"
+    },
+    [
+      "p1904.html",
+      "p25090.html",
+      "p25092.html",
+      "p25093.html",
+      "p25091.html",
+      "p25094.html"
+    ]
+  ],
+  "p1916.html": [
+    "MINC-PROFI",
+    {
+      "Sarcină pe axă": "2000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    },
+    [
+      "p1921.html",
+      "p1922.html",
+      "p25095.html",
+      "p25097.html",
+      "p26769.html"
+    ]
+  ],
+  "p1921.html": [
+    "MINC I EURO",
+    {
+      "Sarcină pe axă": "3000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    },
+    [
+      "p1916.html",
+      "p1922.html",
+      "p25095.html",
+      "p25097.html",
+      "p26769.html"
+    ]
+  ],
+  "p1922.html": [
+    "MINC II EURO",
+    {
+      "Sarcină pe axă": "15000 kg",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteză de traversare a standului": "5 - 7 km/h",
+      "Dimensiunile modulului de pardoseală (h × l × L)": "135 × 770 × 1020 mm"
+    },
+    [
+      "p1916.html",
+      "p1921.html",
+      "p25095.html",
+      "p25097.html",
+      "p26769.html"
+    ]
+  ],
+  "p25095.html": [
+    "C_MINC 2.5",
+    {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    },
+    [
+      "p25097.html",
+      "p26769.html",
+      "p1916.html",
+      "p1921.html",
+      "p1922.html"
+    ]
+  ],
+  "p25097.html": [
+    "C_MINC 4.0",
+    {
+      "Sarcină pe axă": "4000 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "80 × 1020 × 460 mm"
+    },
+    [
+      "p25095.html",
+      "p26769.html",
+      "p1916.html",
+      "p1921.html",
+      "p1922.html"
+    ]
+  ],
+  "p26769.html": [
+    "C_MINC 18.0",
+    {
+      "Sarcină pe axă": "18000 kg",
+      "Viteză de testare": "5 - 7 km/h",
+      "Domeniu de măsurare": "+/- 20 m/km",
+      "Viteza de testare": "5 - 7 km/h",
+      "Dimensiunile unității de pardoseală (h × l × L)": "135 × 770 × 1020 mm"
+    },
+    [
+      "p25095.html",
+      "p25097.html",
+      "p1916.html",
+      "p1921.html",
+      "p1922.html"
+    ]
+  ],
+  "p1928.html": [
+    "PMS 3.5",
+    {
+      "Sarcină maximă pe axă": "3500 kg",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Presiune de lucru": "120 bar",
+      "Sarcina maximă pe roată": "1750 kg",
+      "Relocarea plăcii de încercare": "100 mm",
+      "Viteza de deplasare a plăcii de încercare": "70 mm/s",
+      "Dimensiunile plăcii de testare (L × l × h)": "625 × 625 × 8 mm",
+      "Adâncime de montaj": "175 mm",
+      "Forța maximă pe o parte": "11 kN",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "15 l"
+    },
+    [
+      "p1944.html"
+    ]
+  ],
+  "p1944.html": [
+    "LMS 20.0",
+    {
+      "Sarcină maximă pe axă": "20000 kg",
+      "Puterea sistemului de acționare": "2.5 kW / 2,5 kW",
+      "Presiune de lucru": "120 bar",
+      "Sarcina maximă pe roată": "10000 kg",
+      "Relocarea plăcii de încercare": "104mm",
+      "Viteza de deplasare a plăcii de încercare": "50 mm/s",
+      "Dimensiunile plăcii de testare (L × l × h)": "740 × 740 × 10 mm",
+      "Adâncime de montaj": "260 mm",
+      "Forța maximă pe o parte": "30 kN",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "25 l"
+    },
+    [
+      "p1928.html"
+    ]
+  ],
+  "p1985.html": [
+    "MSR 500/1 CAR",
+    {
+      "Viteză maximă de testare": "300 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile suportului (lățime × înălțime × adâncime)": "860 × 1500 × 420 mm",
+      "Siguranță fuzibilă gG": "63 A",
+      "Masa cu ambalaj": "cca 150 kg",
+      "Dimensiunile dulapului convertizorului (lățime × înălțime × adâncime)": "800 × 1000 × 400 mm",
+      "Masa rotativă a unui bloc cu role": "cca 280 kg",
+      "Ecartament minim": "700 mm",
+      "Ecartament maxim": "2200 mm",
+      "Diametrul rolei": "504 mm",
+      "Dimensiunile ansamblului de role (L × l × h)": "1095 × 3324 × 512mm",
+      "Presiunea maximă a aerului": "7 bar",
+      "Viteza maximă de testare": "300 km/h",
+      "Puterea statică maximă pe roți": "260 kW",
+      "Puterea dinamică maximă": "> 1000 kW",
+      "Forța maximă de tracțiune": "6 kN",
+      "Măsurarea puterii pe roți": "±2% din valoarea măsurată",
+      "Depășirea nivelului rolelor": "5 mm",
+      "Puterea motorului electric (opțional)": "22 kW"
+    },
+    [
+      "p2075.html"
+    ]
+  ],
+  "p2075.html": [
+    "FPS 2700",
+    {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "200 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Dimensiuni (L × l1/l2 × h1/h2)": "3539 × 718/930 × 450/725 mm",
+      "Masă": "aprox. 1250 kg",
+      "Ecartament minim": "736 mm",
+      "Ecartament maxim": "2438 mm",
+      "Diametrul rolei": "217 mm",
+      "Alimentare electrică": "230 V 50Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Presiunea aerului comprimat pentru fasciculul de ridicare": "6 - 10 bar",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Direcția de mișcare": "direcție",
+      "Viteza maximă de testare": "200 km/h",
+      "Precizia măsurării puterii pe roți": "+/- 3 %",
+      "Puterea maximă pe roți": "260 kW",
+      "Forța maximă de tracțiune": "6 kN",
+      "Modul de accelerare": "2700 kg",
+      "Dimensiunile ambalajului (L × l × h)": "4000 × 1100 × 1000 mm",
+      "Masa cu ambalaj": "aproximativ 1350 kg"
+    },
+    [
+      "p1985.html"
+    ]
+  ],
+  "p2026.html": [
+    "LPS 3000 Desk",
+    {
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "63 A",
+      "Dimensiunile suportului (înălțime × lățime × adâncime)": "1560 × 860 × 420 mm"
+    },
+    [
+      "p2041.html",
+      "p2071.html"
+    ]
+  ],
+  "p2041.html": [
+    "R 100/1",
+    {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "260 km/h",
+      "Forță maximă de tracțiune": "6 kN",
+      "Puterea maximă a frânei vortexului": "260 kW",
+      "Dimensiunile ansamblului de role (L × l × h)": "3345 × 1100 × 625 mm",
+      "Masă": "aproximativ 1200 kg",
+      "Ecartament minim": "800 mm",
+      "Ecartament maxim": "2300 mm",
+      "Diametrul minim al roții care trebuie verificată": "305 mm",
+      "Diametrul rolei": "318 mm",
+      "Alimentare electrică": "3/N/PE 230 V 50 Hz",
+      "Siguranță fuzibilă gG": "16 A",
+      "Presiunea minimă a aerului comprimat pentru fasciculul de ridicare": "5 bar",
+      "Viteza maximă de testare": "260 km/h",
+      "Puterea statică maximă pe roți": "260 kW",
+      "Puterea dinamică maximă": "> 520 kW",
+      "Forța maximă de tracțiune": "6 kN",
+      "Măsurarea puterii pe roți": "±2% din valoarea măsurată",
+      "Dimensiunile ambalajului (L × l × h)": "3500 × 1220 × 1100 mm",
+      "Masa cu ambalaj": "aproximativ 1400 kg"
+    },
+    [
+      "p2071.html",
+      "p2026.html"
+    ]
+  ],
+  "p2071.html": [
+    "R 200/2 divided",
+    {
+      "Sarcină pe axă": "15000 kg",
+      "Viteză maximă de testare": "200 km/h",
+      "Forță maximă de tracțiune": "15 kN",
+      "Puterea maximă a frânelor vortex": "2 × 150 kW",
+      "Dimensiunile unui ansamblu de role (L × l × h)": "2260 × 1100 × 865 mm",
+      "Masă": "aproximativ 2500 kg",
+      "Ecartament minim": "1 000 mm",
+      "Ecartament maxim": "2800 mm",
+      "Diametrul minim al roții care trebuie verificată": "500 mm",
+      "Diametrul rolei": "318 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă gG": "63 A",
+      "Viteza maximă de testare": "200 km/h",
+      "Puterea maximă pe roți": "300 kW",
+      "Puterea maximă pe roți în configurație opțională": "660 kW",
+      "Forța maximă de tracțiune": "15 kN",
+      "Măsurarea puterii pe roți": "±2% din valoarea măsurată",
+      "Dimensiunile ambalajului (L × l × h)": "4700 × 1300 × 1300 mm",
+      "Masa cu ambalaj": "aproximativ 2800 kg"
+    },
+    [
+      "p2041.html",
+      "p2026.html"
+    ]
+  ],
+  "p2086.html": [
+    "ASM-BF/1",
+    {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "3275 × 720 × 270/700 mm",
+      "Masă": "aproximativ 820 kg",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm",
+      "Diametrul rolei": "217 mm",
+      "Masa inerțială": "900 kg (2000 kg)",
+      "Alimentare electrică": "230 V 50 Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Presiunea aerului comprimat pentru fasciculul de ridicare": "6 - 10 bar",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Direcția de mișcare": "În ambele sensuri",
+      "Viteza maximă de testare": "160 km/h",
+      "Puterea maximă pe roți": "50 kW",
+      "Forța maximă de tracțiune": "3000 N",
+      "Modul de accelerare": "(6000 lb) 2700 kg",
+      "Modul de decelerare": "(2000 lb) 900 kg",
+      "Etapa de ajustare": "1 lb",
+      "Dimensiunile ambalajului (L × l × h)": "3600 × 750 × 1000 mm",
+      "Masa cu ambalaj": "aproximativ 920 kg"
+    },
+    [
+      "p2091.html",
+      "p2096.html",
+      "p2098.html",
+      "p2092.html"
+    ]
+  ],
+  "p2091.html": [
+    "ASM-AF",
+    {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "3275 × 720 × 270/570 mm",
+      "Masă": "aproximativ 820 kg",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm",
+      "Diametrul rolei": "217 mm",
+      "Masa inerțială": "900 kg (2000 kg)",
+      "Alimentare electrică": "230 V 50 Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Presiunea aerului comprimat pentru fasciculul de ridicare": "6 - 10 bar",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Direcția de mișcare": "În ambele sensuri",
+      "Viteza maximă de testare": "160 km/h",
+      "Puterea maximă pe roți": "50 kW",
+      "Forța maximă de tracțiune": "3000 N",
+      "Modul de accelerare": "(6000 lb) 2700 kg",
+      "Modul de decelerare": "(2000 lb) 900 kg",
+      "Etapa de ajustare": "1 lb",
+      "Dimensiunile ambalajului (L × l × h)": "3600 × 750 × 1000 mm",
+      "Masa cu ambalaj": "aproximativ 920 kg"
+    },
+    [
+      "p2086.html",
+      "p2096.html",
+      "p2098.html",
+      "p2092.html"
+    ]
+  ],
+  "p2092.html": [
+    "ASM-BF/2 4WD",
+    {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "3000 N",
+      "Dimensiuni (L × l × H)": "5660 × 3450 × 800 mm",
+      "Greutatea blocului cu role": "aproximativ 820 kg",
+      "Lungimea unei role": "850 mm",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm",
+      "Diametrul rolei": "217 mm",
+      "Distanța dintre axele rolelor": "444 mm",
+      "Progrese în deplasare": "1300 mm",
+      "Distanța axei": "2200 - 3500 mm",
+      "Masa inerțială": "900 kg (2000 kg)",
+      "Alimentare electrică": "230 V 50 Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Presiunea aerului comprimat pentru fasciculul de ridicare": "6 - 10 bar",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Viteza maximă de testare": "160 km/h",
+      "Puterea maximă pe roți": "50 kW",
+      "Forța maximă de tracțiune": "3000 N",
+      "Dimensiunile ambalajului (L × l × h)": "3600 × 850 × 1000 mm / 4100 × 1650 × 1000 mm",
+      "Masa cu ambalaj": "aproximativ 920 kg / aprox. 1550 kg",
+      "Ampatament, min/max.": "2200 / 3500 mm"
+    },
+    [
+      "p2086.html",
+      "p2091.html",
+      "p2096.html",
+      "p2098.html"
+    ]
+  ],
+  "p2096.html": [
+    "ASM-P",
+    {
+      "Sarcină pe axă": "2700 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "6000 N",
+      "Dimensiuni la montajul încastrat (L × l × h)": "3640 × 932 × 450 mm",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm",
+      "Diametrul rolei": "217 mm",
+      "Masa inerțială": "900 kg (2000 kg)",
+      "Alimentare electrică": "230 V 50 Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Presiunea aerului comprimat pentru fasciculul de ridicare": "6 - 10 bar",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Direcția de mișcare": "În ambele sensuri",
+      "Viteza maximă de testare": "160 km/h",
+      "Puterea maximă pe roți": "200 kW",
+      "Forța maximă de tracțiune": "6000 N",
+      "Modul de accelerare": "(6000 lb) 2700 kg",
+      "Modul de decelerare": "(2000 lb) 900 kg",
+      "Etapa de ajustare": "1 lb",
+      "Dimensiunile ambalajului (L × l × h)": "4000 × 1100 × 1000 mm",
+      "Masă": "aproximativ 1350 kg",
+      "Masa cu ambalaj": "aprox. 1450 kg"
+    },
+    [
+      "p2086.html",
+      "p2091.html",
+      "p2098.html",
+      "p2092.html"
+    ]
+  ],
+  "p2098.html": [
+    "ASM-P-PLUS",
+    {
+      "Sarcină pe axă": "5500 kg",
+      "Viteză maximă de testare": "160 km/h",
+      "Forță maximă de tracțiune": "6000 N",
+      "Dimensiuni la montajul încastrat (L × l × h)": "3640 × 932 × 450 mm",
+      "Ecartament minim": "740 mm",
+      "Ecartament maxim": "2440 mm",
+      "Diametrul rolei": "217 mm",
+      "Masa inerțială": "900 kg (2000 kg)",
+      "Alimentare electrică": "230 V 50 Hz",
+      "Siguranță fuzibilă": "20 A, activare întârziată",
+      "Diametrul minim al roții care trebuie verificată": "450 mm",
+      "Direcția de mișcare": "În ambele sensuri",
+      "Viteza maximă de testare": "160 km/h",
+      "Puterea maximă pe roți": "200 kW",
+      "Forța maximă de tracțiune": "6000 N",
+      "Modul de accelerare": "(6000 lb) 2700 kg",
+      "Modul de decelerare": "(2000 lb) 900 kg",
+      "Etapa de ajustare": "1 lb",
+      "Dimensiunile ambalajului (L × l × h)": "4000 × 1100 × 1000 mm",
+      "Masă": "aproximativ 1400 kg",
+      "Masa cu ambalaj": "aproximativ 1500 kg"
+    },
+    [
+      "p2096.html",
+      "p2086.html",
+      "p2091.html",
+      "p2092.html"
+    ]
+  ],
+  "p2099.html": [
+    "AIR 1",
+    {
+      "Viteza fluxului de aer": "70 km/h",
+      "Debit de aer": "6200 m³/h",
+      "Puterea motorului": "0.4 KW",
+      "Siguranță fuzibilă": "10 A",
+      "Alimentare electrică": "230 V 50 Hz"
+    },
+    [
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2114.html",
+      "p2115.html",
+      "p2116.html",
+      "p2117.html",
+      "p2118.html"
+    ]
+  ],
+  "p2103.html": [
+    "AIR 5",
+    {
+      "Viteza fluxului de aer": "78 km/h",
+      "Debit de aer": "21000 m³/h",
+      "Puterea motorului": "2.2 kW / 2,2 kW",
+      "Siguranță fuzibilă": "16 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50",
+      "Masă": "192 kg",
+      "Dimensiuni (h × l × L)": "900 × 730 × 1250 mm"
+    },
+    [
+      "p2112.html",
+      "p2113.html",
+      "p2114.html",
+      "p2115.html",
+      "p2116.html",
+      "p2117.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2112.html": [
+    "AIR 7",
+    {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "5.5 kW / 5,5 kW",
+      "Siguranță fuzibilă": "25 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg",
+      "Dimensiuni (h × l × L)": "900 × 730 × 1250 mm"
+    },
+    [
+      "p2103.html",
+      "p2113.html",
+      "p2114.html",
+      "p2115.html",
+      "p2116.html",
+      "p2117.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2113.html": [
+    "AIR 7/1",
+    {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "7.5 kW / 7,5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg",
+      "Dimensiuni (h × l × L)": "900 × 730 × 1250 mm"
+    },
+    [
+      "p2103.html",
+      "p2112.html",
+      "p2114.html",
+      "p2115.html",
+      "p2116.html",
+      "p2117.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2114.html": [
+    "AIR 7/1 TRUCK",
+    {
+      "Viteza fluxului de aer": "98 km/h",
+      "Debit de aer": "26500 m³/h",
+      "Puterea motorului": "7.5 kW / 7,5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm",
+      "Înălțimea medie a ieșirii": "1095 mm",
+      "Masă": "350 kg",
+      "Dimensiuni (h × l × L)": "1265 × 700 × 1620 mm"
+    },
+    [
+      "p2116.html",
+      "p2117.html",
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2115.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2115.html": [
+    "AIR 7/2",
+    {
+      "Viteza fluxului de aer": "78/98 km/h",
+      "Debit de aer": "21000 / 26500 m³/h",
+      "Puterea motorului": "1.9 / 6.5 kW / 1,9 / 6,5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Masă": "192 kg",
+      "Dimensiuni (h × l × L)": "900 × 730 × 1250 mm"
+    },
+    [
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2114.html",
+      "p2116.html",
+      "p2117.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2116.html": [
+    "AIR 7/2 TRUCK",
+    {
+      "Viteza fluxului de aer": "78 / 98 km/h",
+      "Debit de aer": "0 - 26500 m³/h",
+      "Puterea motorului": "2.5 / 6.5 kW / 2,5 / 6,5 kW",
+      "Siguranță fuzibilă": "35 A",
+      "Alimentare electrică": "3/N/PE x 400 V 50 Hz",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm",
+      "Înălțimea medie a ieșirii": "1095 mm",
+      "Masă": "350 kg",
+      "Dimensiuni (h × l × L)": "1265 × 700 × 1620 mm"
+    },
+    [
+      "p2114.html",
+      "p2117.html",
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2115.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2117.html": [
+    "AIR 8",
+    {
+      "Viteza fluxului de aer": "aprox. 100 km/h / aproximativ 100 km/h",
+      "Debit de aer": "aprox. 53000 m³/h",
+      "Puterea motorului": "2 × 7.5 KW",
+      "Siguranță fuzibilă": "50 A",
+      "Alimentare electrică": "400 V",
+      "Dimensiunile orificiului de evacuare (L × l)": "890 × 260 mm",
+      "Înălțimea primei și a celei de-a doua găuri de ieșire": "205 / 570 mm",
+      "Masă": "aproximativ 600 kg",
+      "Dimensiuni (h × l × L)": "1335 × 1227 × 1640 mm"
+    },
+    [
+      "p2114.html",
+      "p2116.html",
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2115.html",
+      "p2099.html",
+      "p2118.html"
+    ]
+  ],
+  "p2118.html": [
+    "Auxiliary component blower",
+    {
+      "Puterea motorului": "2.2 kW / 2,2 kW",
+      "Siguranță fuzibilă": "16 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Debitul volumului": "540 m³/h",
+      "Debitul maxim la ieșirea din duză": "140 km/h",
+      "Masa totală": "60 kg",
+      "Dimensiuni (h × l × L)": "1150 × 470 × 1650 mm (max. 2650 mm)",
+      "Plecarea maximă": "2000 mm"
+    },
+    [
+      "p2103.html",
+      "p2112.html",
+      "p2113.html",
+      "p2114.html",
+      "p2115.html",
+      "p2116.html",
+      "p2117.html",
+      "p2099.html"
+    ]
+  ],
+  "p2120.html": [
+    "MET 6.1",
+    {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm / 406 × 225 × 160 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Consumul de gaz": "3,5 l/min",
+      "Temperatură": "0–45 °C",
+      "Altitudine deasupra nivelului mării": "-100 până la +3000 m",
+      "Putere de la rețeaua de bord": "10:30 În curent direct",
+      "Clasa de precizie": "0 (OIML)",
+      "Masă": "aproximativ 4,6 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01"
+    },
+    [
+      "p25135.html",
+      "p25300.html",
+      "p25308.html"
+    ]
+  ],
+  "p25135.html": [
+    "M4GT / MAHA 4 Gastester",
+    {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm / 344 × 252 × 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Clasa de precizie": "0 (OIML)",
+      "Masă": "aproximativ 2,2 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01"
+    },
+    [
+      "p2120.html",
+      "p25300.html",
+      "p25308.html"
+    ]
+  ],
+  "p25300.html": [
+    "M4GT T",
+    {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm / 344 × 252 × 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Clasa de precizie": "0 (OIML)",
+      "Masă": "aproximativ 2,2 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01"
+    },
+    [
+      "p2120.html",
+      "p25135.html",
+      "p25308.html"
+    ]
+  ],
+  "p25308.html": [
+    "M4GT CT",
+    {
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "344 x 252 x 85 mm / 344 × 252 × 85 mm",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Clasa de precizie": "0 (OIML)",
+      "Masă": "aproximativ 2,2 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01"
+    },
+    [
+      "p2120.html",
+      "p25135.html",
+      "p25300.html"
+    ]
+  ],
+  "p2161.html": [
+    "MET 6.2",
+    {
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm / 406 × 225 × 160 mm",
+      "Masă": "aprox. 4.6 kg / aproximativ 4,6 kg",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Timpul de încălzire a camerei de măsurare": "150 s",
+      "Putere de la rețeaua de bord": "10:30 În curent direct",
+      "Domeniul de măsurare a opacității": "0-100%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1",
+      "Intervalul de măsurare a concentrației particulelor": "1-1100 mg/m³",
+      "Permisiunea de măsurare a concentrației particulelor": "1 mg/m³"
+    },
+    [
+      "p25143.html",
+      "p25313.html",
+      "p25321.html"
+    ]
+  ],
+  "p25143.html": [
+    "MO / MAHA Opazimeter",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm",
+      "Masă": "aproximativ 3,5 kg",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25313.html",
+      "p25321.html",
+      "p2161.html"
+    ]
+  ],
+  "p25313.html": [
+    "MO T",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm",
+      "Masă": "aproximativ 3,5 kg",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25143.html",
+      "p25321.html",
+      "p2161.html"
+    ]
+  ],
+  "p25321.html": [
+    "MO CT",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatură": "5 până la 40 °C",
+      "Dimensiuni (L × l × H)": "395 × 136 × 285 mm",
+      "Masă": "aproximativ 3,5 kg",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25143.html",
+      "p25313.html",
+      "p2161.html"
+    ]
+  ],
+  "p2172.html": [
+    "MET 6.3",
+    {
+      "Presiune de lucru": "750-1100 hPa",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Dimensiuni (L × l × H)": "406 x 225 x 160 mm / 406 × 225 × 160 mm",
+      "Putere de la rețeaua de bord": "10:30 În curent direct",
+      "Masă": "aproximativ 5,0 kg",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Principiul de măsurare (spectrometria cu infraroșu)": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Clasa de precizie": "0 (OIML)",
+      "CO": "0-15% vol./0,01",
+      "CO₂": "0-20% vol./0,01",
+      "HC": "0-30000 ppm/1",
+      "O₂": "0-25 % vol./0,01",
+      "Coeficientul λ (calculat)": "0-9.99/0.01",
+      "Principiul măsurării": "absorbție optică",
+      "Timpul de încălzire a camerei de măsurare": "150 s",
+      "Domeniul de măsurare a opacității": "0-100 %",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1",
+      "Intervalul de măsurare a concentrației particulelor": "1-1100 mg/m³",
+      "Permisiunea de măsurare a concentrației particulelor": "1 mg/m³"
+    },
+    [
+      "p25150.html",
+      "p25325.html",
+      "p25333.html",
+      "p25874.html"
+    ]
+  ],
+  "p25150.html": [
+    "MCT / MAHA Combi Tester",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Clasa de precizie": "0 (OIML)",
+      "Dimensiuni (L × l × H)": "344 × 252 × 85 mm / 395 × 136 × 285 mm",
+      "Masă": "aproximativ 2,2 kg / aproximativ 3,5 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25325.html",
+      "p25333.html",
+      "p25874.html",
+      "p2172.html"
+    ]
+  ],
+  "p25325.html": [
+    "MCT T",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Clasa de precizie": "0 (OIML)",
+      "Dimensiuni (L × l × H)": "344 × 252 × 85 mm / 395 × 136 × 285 mm",
+      "Masă": "aproximativ 2,2 kg / aproximativ 3,5 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 /0.01",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25150.html",
+      "p25333.html",
+      "p25874.html",
+      "p2172.html"
+    ]
+  ],
+  "p25333.html": [
+    "MCT CT",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Clasa de precizie": "0 (OIML)",
+      "Dimensiuni (L × l × H)": "344 × 252 × 85 mm / 395 × 136 × 285 mm",
+      "Masă": "aproximativ 2,2 kg / aproximativ 3,5 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25150.html",
+      "p25325.html",
+      "p25874.html",
+      "p2172.html"
+    ]
+  ],
+  "p25874.html": [
+    "MCT M",
+    {
+      "Domeniul de măsurare a opacității": "0-99.9%",
+      "Temperatura maximă a gazelor de eșapament": "200°C",
+      "Gaze măsurabile": "HC, CO, CO2, O2",
+      "Emițătoare cu infraroșu": "HC, CO, CO2",
+      "Definiție electrochimică": "O2",
+      "Temperatură": "5 până la 40 °C",
+      "Alimentare electrică": "110-230V 50/60 Hz",
+      "Clasa de precizie": "0 (OIML)",
+      "Dimensiuni (L × l × H)": "344 × 252 × 85 mm / 395 × 136 × 285 mm / 535 × 320 × 240 mm",
+      "Masă": "aproximativ 2,2 kg / aproximativ 3,5 kg / aproximativ 15 kg",
+      "CO": "0-15% vol. / 0,01",
+      "CO₂": "0-20% vol. / 0,01",
+      "HC": "0-9999 ppm/0.1",
+      "O₂": "0-25% vol. / 0,01",
+      "Coeficientul λ (calculat)": "0.5-9.99 / 0.01",
+      "Principiul măsurării": "absorbție optică",
+      "Temperatura maximă a gazelor de evacuare": "200°C",
+      "Rezoluția măsurării fumului": "0.1%",
+      "Intervalul de măsurare a factorului de absorbție": "0-9,99 m-1",
+      "Permisiunea de a măsura factorul de absorbție": "0,01 m-1"
+    },
+    [
+      "p25150.html",
+      "p25325.html",
+      "p25333.html",
+      "p2172.html"
+    ]
+  ],
+  "p24811.html": [
+    "C_MBT C 3.5 W220",
+    {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 3 kW / 2 × 3 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0-8 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2320 × 680 × 280 mm"
+    },
+    [
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p24812.html": [
+    "C_MBT C 3.5 W250",
+    {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 3 kW / 2 × 3 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0-8 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2644 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p24813.html": [
+    "C_MBT C 4.0 W220",
+    {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0-8 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2320 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24812.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p24814.html": [
+    "C_MBT C 4.0 W250",
+    {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0-8 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2644 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p24815.html": [
+    "C_MBT C 5.0 W280",
+    {
+      "Sarcină admisă pe axă la traversare": "5000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0-8 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2924 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p26119.html": [
+    "C_MBT S 4.0 W220",
+    {
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0 - 8 kN",
+      "Lungimea rolelor": "730 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "1420 × 680 × 280 mm"
+    },
+    [
+      "p26122.html",
+      "p26123.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p26122.html": [
+    "C_MBT S 4.0 W250",
+    {
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Sarcină admisă pe axă la traversare": "4000 kg",
+      "Ecartament maxim": "2500 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0 - 8 kN",
+      "Lungimea rolelor": "892 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "1582 × 680 × 280 mm"
+    },
+    [
+      "p26119.html",
+      "p26123.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p26123.html": [
+    "C_MBT S 5.0 W280",
+    {
+      "Sarcină admisă pe axă la traversare": "5000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 4 kW / 2 × 4 kW",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0 - 8 kN",
+      "Lungimea rolelor": "1032 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "1722 × 680 × 280 mm"
+    },
+    [
+      "p26119.html",
+      "p26122.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p27305.html": [
+    "C_MBT C 13.0 W280",
+    {
+      "Sarcină admisă pe axă la traversare": "13000 kg / 13 000 kg",
+      "Viteză de testare": "2.6 km/h",
+      "Puterea sistemului de acționare": "2 x 7.5 kW / 2 × 7,5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "2,6 km/h",
+      "Interval de afișare a măsurătorilor": "0-25 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2925 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p864.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p864.html": [
+    "MBT 2250 EUROSYSTEM",
+    {
+      "Sarcină admisă pe axă la traversare": "3500 kg",
+      "Viteză de testare": "5 km/h",
+      "Ecartament minim": "780 mm",
+      "Ecartament maxim": "2200 mm",
+      "Puterea sistemului de acționare": "2 × 3 kW",
+      "Viteza de testare": "5 km/h",
+      "Interval de afișare a măsurătorilor": "0 - 8 kN",
+      "Diametrul rolei": "202mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2320 × 680 × 280 mm"
+    },
+    [
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p957.html",
+      "p980.html",
+      "p981.html"
+    ]
+  ],
+  "p957.html": [
+    "MBT 3250 EUROSYSTEM",
+    {
+      "Sarcină admisă pe axă la traversare": "8000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 5.5 kW / 2 × 5,5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800 mm",
+      "Viteza de testare": "5 km/h",
+      "Domeniu de măsurare": "10 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "35 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2925 × 680 × 280 mm"
+    },
+    [
+      "p980.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p981.html"
+    ]
+  ],
+  "p980.html": [
+    "MBT 3200 LON",
+    {
+      "Sarcină admisă pe axă la traversare": "8000 kg",
+      "Viteză de testare": "5 km/h",
+      "Puterea sistemului de acționare": "2 x 5.5 kW / 2 × 5,5 kW",
+      "Ecartament minim": "870 mm",
+      "Ecartament maxim": "2800mm",
+      "Viteza de testare": "5 km/h",
+      "Domeniu de măsurare": "10 kN",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "400 mm",
+      "Siguranță fuzibilă gG": "35 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Dimensiunile ansamblului de role (L × l × h)": "2925 × 680 × 280 mm"
+    },
+    [
+      "p957.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p27305.html",
+      "p864.html",
+      "p981.html"
+    ]
+  ],
+  "p981.html": [
+    "MBT 4250 EUROSYSTEM",
+    {
+      "Sarcină admisă pe axă la traversare": "13000 kg / 13 000 kg",
+      "Viteză de testare": "2.3 km/h",
+      "Puterea sistemului de acționare": "2 x 9 kW / 2 × 9 kW",
+      "Viteza de testare": "2,3 km/h",
+      "Lungimea rolelor": "1 000 mm",
+      "Diametrul rolei": "202 mm",
+      "Distanța dintre axele rolelor": "430 mm",
+      "Siguranță fuzibilă gG": "50 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p26119.html",
+      "p26122.html",
+      "p26123.html",
+      "p24811.html",
+      "p24812.html",
+      "p24813.html",
+      "p24814.html",
+      "p24815.html",
+      "p27305.html",
+      "p864.html",
+      "p957.html",
+      "p980.html"
+    ]
+  ],
+  "p24974.html": [
+    "MA STAR 5.5",
+    {
+      "Capacitate de ridicare (CE)": "5500 kg",
+      "Înălțime maximă de ridicare": "2065 mm",
+      "Puterea sistemului de acționare": "2 × 4.0 kW / 2 × 4,0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "120 mm",
+      "Gama de reglare a plăcii de sprijin": "85 - 115 mm",
+      "Gama de pickup de labe de sprijin": "965 - 1845 mm",
+      "Lățime totală": "4200 mm",
+      "Pe marginile exterioare ale plăcilor de sprijin": "3789 mm",
+      "Pe marginile exterioare ale rafturilor": "3579 mm",
+      "Între marginile interioare ale rafturilor": "2949 mm",
+      "Lățimea pasajului": "2530 - 2780 mm",
+      "Înălțimea coloanei": "3243 mm",
+      "Înălțimea totală maximă cu săritură prin cablu": "5193 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă": "C32 A",
+      "Masă": "1320 kg",
+      "Dimensiuni ale fiecăreia dintre cele două locuri de ambalare": "3185 × 800 × 1000 mm",
+      "Gradul necesar de beton": "C20/25",
+      "Grosimea minimă a plăcii de beton fără șape": "180 mm"
+    },
+    [
+      "p25715.html",
+      "p4778.html",
+      "p4776.html"
+    ]
+  ],
+  "p25715.html": [
+    "MA STAR 6.5",
+    {
+      "Capacitate de ridicare (CE)": "6500 kg",
+      "Înălțime maximă de ridicare": "2065 mm",
+      "Puterea sistemului de acționare": "2 × 4.0 kW / 2 × 4,0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "44/44 sec.",
+      "Lumina sub picioare": "144 mm",
+      "Gama de reglare a plăcii de sprijin": "85 - 115 mm",
+      "Gama de pickup de labe de sprijin": "1037 - 1987 mm",
+      "Lățime totală": "4192 mm",
+      "Pe marginile exterioare ale plăcilor de sprijin": "4043 mm",
+      "Pe marginile exterioare ale rafturilor": "3603 mm",
+      "Între marginile interioare ale rafturilor": "2973 mm",
+      "Lățimea pasajului": "2630 - 2780 mm",
+      "Înălțimea coloanei": "3243 mm",
+      "Înălțimea totală maximă cu săritură prin cablu": "5193 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă": "C32 A",
+      "Masă": "1520 kg",
+      "Dimensiuni ale fiecăreia dintre cele două locuri de ambalare": "3185 × 800 × 1100 mm",
+      "Gradul necesar de beton": "C 20/25",
+      "Grosimea minimă a plăcii de beton fără șape": "220 mm"
+    },
+    [
+      "p24974.html",
+      "p4778.html",
+      "p4776.html"
+    ]
+  ],
+  "p4776.html": [
+    "MA STAR 3.5 A",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW / 2 × 3,0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "100 mm",
+      "Gama de reglare a plăcii de sprijin": "80 - 110 mm",
+      "Gama de extensie a labelor de suport scurt": "630 - 1240 mm",
+      "Gama de extensie a picioarelor lungi de sprijin": "920 - 1490 mm",
+      "Lățime totală": "3592 mm",
+      "Pe marginile exterioare ale plăcilor de sprijin": "3351 mm",
+      "Pe marginile exterioare ale rafturilor": "3242 mm",
+      "Între marginile interioare ale rafturilor": "2660 mm",
+      "Lățimea pasajului": "2300 - 2450 mm",
+      "Înălțimea coloanei": "2943 mm",
+      "Înălțimea totală maximă cu săritură prin cablu": "4499 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă": "C16 A",
+      "Masă": "650 kg",
+      "Dimensiunile ambalajului (L × l × h)": "2900 × 1100 × 710 mm",
+      "Gradul necesar de beton": "C 20/25",
+      "Grosimea necesara a placii de beton fara scafandru": "min. 180 mm"
+    },
+    [
+      "p4778.html",
+      "p24974.html",
+      "p25715.html"
+    ]
+  ],
+  "p4778.html": [
+    "MA STAR 3.5 S",
+    {
+      "Capacitate de ridicare (CE)": "3500 kg",
+      "Înălțime maximă de ridicare": "1995 mm",
+      "Puterea sistemului de acționare": "2 × 3.0 kW / 2 × 3,0 kW",
+      "Durata ridicării și coborârii în funcție de sarcină": "aproximativ 40/40 s.",
+      "Lumina sub picioare": "100 mm",
+      "Gama de reglare a plăcii de sprijin": "80 - 110 mm",
+      "Gama de extensie a picioarelor de sprijin": "630 - 1240 mm",
+      "Lățime totală": "3557 mm",
+      "Pe marginile exterioare ale plăcilor de sprijin": "3307 mm",
+      "Pe marginile exterioare ale rafturilor": "3097 mm",
+      "Între marginile interioare ale rafturilor": "2700 mm",
+      "Lățimea pasajului": "2200 - 2400 mm",
+      "Înălțimea coloanei": "2943 mm",
+      "Înălțimea totală maximă cu săritură prin cablu": "4499 mm",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz",
+      "Siguranță fuzibilă": "C16 A",
+      "Masă": "640 kg",
+      "Dimensiunile ambalajului (L × l × h)": "2900 × 1100 × 710 mm",
+      "Gradul necesar de beton": "C 20/25",
+      "Grosimea minimă a plăcii de beton fără șape": "180 mm"
+    },
+    [
+      "p24974.html",
+      "p25715.html",
+      "p4776.html"
+    ]
+  ],
+  "p25259.html": [
+    "TRUCKLIFT 2/1 RS 14.0",
+    {
+      "Capacitate de ridicare (CE)": "28000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "9.0 kW / 9,0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 /2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm",
+      "Lățimea suportului traversat": "1 000 mm",
+      "Diametrul coloanei": "2 × 125 mm",
+      "Încărcătură admisibilă pe podelele cu role atunci când trec o roată": "4000 kg",
+      "Lățimea podelei rolelor": "630 mm",
+      "Materiale pentru podelele cu role": "aluminiu",
+      "În funcție de sarcină": "aproximativ 60/60 de ani",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 130 l",
+      "Presiune de lucru": "70 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "800 × 800 × 300 mm",
+      "Siguranță fuzibilă gG": "25 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25264.html",
+      "p25266.html"
+    ]
+  ],
+  "p25264.html": [
+    "TRUCKLIFT 3/2 RS 14.0",
+    {
+      "Capacitate de ridicare (CE)": "42000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "13.0 kW / 13,0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 / 2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm",
+      "Lățimea suportului traversat": "1 000 mm",
+      "Diametrul coloanei": "2 × 125 mm",
+      "Încărcătură admisibilă pe podelele cu role atunci când trec o roată": "4000 kg",
+      "Lățimea podelei rolelor": "630 mm",
+      "Materiale pentru podelele cu role": "aluminiu",
+      "În funcție de sarcină": "aproximativ 60/60 s.",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 195 l",
+      "Presiune de lucru": "70 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "800 × 800 × 300 mm",
+      "Siguranță fuzibilă gG": "35 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25259.html",
+      "p25266.html"
+    ]
+  ],
+  "p25266.html": [
+    "TRUCKLIFT 4/3 RS 14.0",
+    {
+      "Capacitate de ridicare (CE)": "56000 kg",
+      "Înălțime maximă de ridicare": "2050 mm",
+      "Puterea sistemului de acționare": "16.0 kW / 16,0 kW",
+      "Capacitatea de ridicare a modulului de ridicare": "800 - 14000 kg",
+      "Adâncimea instalației": "2523 / 2723 mm",
+      "Gama de mișcare a modulului de ridicare mobil": "4020 mm",
+      "Lățimea suportului traversat": "1 000 mm",
+      "Diametrul coloanei": "2 × 125 mm",
+      "Încărcătură admisibilă pe podelele cu role atunci când trec o roată": "4000 kg",
+      "Lățimea podelei rolelor": "630 mm",
+      "Materiale pentru podelele cu role": "aluminiu",
+      "În funcție de sarcină": "aproximativ 60/60 s.",
+      "Volumul de ulei hidraulic (uleiul nu este inclus)": "aproximativ 260 l",
+      "Presiune de lucru": "70 bar",
+      "Unitate de comandă (înălțime × lățime × adâncime)": "800 × 800 × 300 mm",
+      "Siguranță fuzibilă gG": "35 A",
+      "Alimentare electrică": "3/N/PE 400 V 50 Hz"
+    },
+    [
+      "p25259.html",
+      "p25264.html"
+    ]
+  ],
+  "p27425.html": [
+    "MSR 3000/2",
+    {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "300 km/h",
+      "Masă": "aprox. 4200 kg",
+      "Masa rotativă a unui bloc cu role": "aproximativ 260 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm",
+      "Diametrul rolei": "502 mm",
+      "Dimensiunile ansamblului de role (L × l × h)": "1095 × 3360 × 512 mm",
+      "Dimensiuni (L × l × H)": "4300 - 5400 × 3360 × 690 mm",
+      "Presiunea maximă a aerului": "8 bar",
+      "Viteza maximă de testare": "300 km/h",
+      "Puterea statică maximă pe roțile axei spate": "260 kW",
+      "Puterea dinamică maximă": ">1000 kW / > 1000 kW",
+      "Puterea statică maximă pe roțile axei față": "260 kW",
+      "Forța maximă de tracțiune pe axa spate": "7000 N",
+      "Forța maximă de tracțiune pe axul frontal": "7000 N",
+      "Forța maximă de tracțiune a motorului electric al axului frontal": "1240 N",
+      "Forța maximă de tracțiune a motorului electric al axului spate": "1240 N",
+      "Precizia măsurării puterii statice maxime a motorului P-Mot": "+/- 2%",
+      "Repetabilitatea măsurării puterii statice maxime a motorului P-Mot": "+/- 1%",
+      "Putere cu Siemens Smart Line Converter": "36 kW",
+      "Viteza maximă aproximativă a axei motoare": "240 km/h",
+      "Accelerația maximă a axei motoare": "1,5 m/s²",
+      "Ampatament minim": "2200 mm",
+      "Ampatament maxim": "3400 mm",
+      "Gama de reglare a ampatamentului": "1200 mm",
+      "Numărul fitilului": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50/60 Hz",
+      "Dimensiuni ale dulapului de control": "1600 × 2200 × 600 mm"
+    },
+    [
+      "p27450.html",
+      "p27452.html"
+    ]
+  ],
+  "p27450.html": [
+    "MSR 3000/4",
+    {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "300 km/h",
+      "Masă": "aprox. 4800 kg",
+      "Masa rotativă a unui bloc cu role": "cca 280 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm",
+      "Diametrul rolei": "502 mm",
+      "Dimensiunile ansamblului de role (L × l × h)": "1095 × 4100 × 512 mm",
+      "Dimensiuni (L × l × H)": "4300 - 5400 × 4100 × 690 mm",
+      "Presiunea maximă a aerului": "8 bar",
+      "Viteza maximă de testare": "300 km/h",
+      "Viteza maximă de încercare în configurația opțională": "350 km/h",
+      "Puterea statică maximă pe roțile axei spate": "520 kW",
+      "Puterea dinamică maximă": "> 1500 kW",
+      "Puterea statică maximă pe roțile axei față": "520 kW",
+      "Forța maximă de tracțiune pe axa spate": "14000 N",
+      "Forța maximă de tracțiune pe axul frontal": "14000 N",
+      "Forța maximă de tracțiune a motorului electric al axului frontal": "1240 N",
+      "Forța maximă de tracțiune a motorului electric al axului spate": "1240 N",
+      "Precizia măsurării puterii statice maxime a motorului P-Mot": "+/- 2%",
+      "Repetabilitatea măsurării puterii statice maxime a motorului P-Mot": "+/- 1%",
+      "Putere cu Siemens Smart Line Converter": "36 kW",
+      "Viteza maximă aproximativă a axei motoare": "240 km/h",
+      "Accelerația maximă a axei motoare": "1,5 m/s²",
+      "Ampatament minim": "2200 mm",
+      "Ampatament maxim": "3400 mm",
+      "Gama de reglare a ampatamentului": "1200 mm",
+      "Numărul fitilului": "63 A",
+      "Alimentare electrică": "3/N/PE 400 V 50/60 Hz",
+      "Dimensiuni ale dulapului de control": "1600 × 2200 × 600 mm"
+    },
+    [
+      "p27425.html",
+      "p27452.html"
+    ]
+  ],
+  "p27452.html": [
+    "MSR 5000",
+    {
+      "Sarcină pe axă": "2500 kg",
+      "Viteză maximă de testare": "350 km/h",
+      "Masă": "aprox. 5000 kg",
+      "Masa rotativă a unui bloc cu role": "cca 280 kg",
+      "Ecartament minim": "850 mm",
+      "Ecartament maxim": "2200 mm",
+      "Diametrul rolei": "502 mm",
+      "Dimensiunile ansamblului de role (L × l × h)": "1095 × 4100 × 512 mm",
+      "Dimensiuni (L × l × H)": "4300 - 5400 × 4100 × 690 mm",
+      "Presiunea maximă a aerului": "8 bar",
+      "Viteza maximă de testare": "350 km/h",
+      "Puterea statică maximă pe roțile axei spate": "520 kW",
+      "Puterea dinamică maximă": "> 1500 kW",
+      "Puterea statică maximă pe roțile axei față": "520kW",
+      "Forța maximă de tracțiune pe axa spate": "14000 N",
+      "Forța maximă de tracțiune pe axul frontal": "14000 N",
+      "Forța maximă de tracțiune a motorului electric al axului frontal": "1570 N",
+      "Forța maximă de tracțiune a motorului electric al axului spate": "1570 N",
+      "Precizia măsurării puterii statice maxime a motorului P-Mot": "+/- 2%",
+      "Repetabilitatea măsurării puterii statice maxime a motorului P-Mot": "+/- 1%",
+      "Putere cu Siemens Smart Line Converter": "80 kW",
+      "Viteza maximă aproximativă a axei motoare": "300 km/h",
+      "Accelerația maximă a axei motoare": "3,0 m/s²",
+      "Ampatament minim": "2200 mm",
+      "Ampatament maxim": "3400 mm",
+      "Gama de reglare a ampatamentului": "1200 mm",
+      "Numărul fitilului": "125 A (opțional 63 A)",
+      "Alimentare electrică": "3/N/PE 400 V 50/60 Hz",
+      "Dimensiuni ale dulapului de control": "2000 × 2800 × 600 mm"
+    },
+    [
+      "p27425.html",
+      "p27450.html"
+    ]
+  ]
+}

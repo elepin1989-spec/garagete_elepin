@@ -1,0 +1,676 @@
+{
+  "auto34r.html": [
+    "Auto34R",
+    {
+      "Diametrul jantei": "10–34″",
+      "Diametrul maxim al anvelopei": "1651 mm (65″)",
+      "Lățimea maximă a roții": "482 mm (19″)",
+      "Acționare": "Până la 14 rot/min în sens orar, 7 rot/min în sens antiorar",
+      "Cuplu": "1175 N·m conform tabelului final",
+      "Alimentare electrică": "208–230 V, 6 A, 50 Hz, monofazat, ștecher de 16 A",
+      "Alimentare cu aer": "8–12 bar (115–175 psi)",
+      "Înălțime × lățime": "2067 × 1494 mm",
+      "Adâncimea cu cadrul pliat / desfăcut": "1651 / 2015 mm",
+      "Masă cu ambalaj": "531 kg"
+    },
+    [
+      "maverick.html",
+      "revolution.html",
+      "tc39.html",
+      "center-clamp.html",
+      "tcx630hd.html",
+      "tcx660hd.html",
+      "tcx635hd.html",
+      "automatic-swing-arm.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "automatic-swing-arm.html": [
+    "TCX59",
+    {
+      "Prindere exterioară": "10–26″",
+      "Prindere interioară": "12–28″",
+      "Cu adaptoare opționale": "6–30″",
+      "Diametrul maxim al anvelopei": "1 143 mm (45″)",
+      "Lățimea maximă a jantei": "356 mm (14″)",
+      "Deschiderea dispozitivului de desprindere": "432 mm (17″)",
+      "În sens orar": "7 sau 17 rot/min",
+      "În sens antiorar": "7 rot/min",
+      "Alimentare": "220 V, monofazat",
+      "Presiune de lucru": "7,6–10 bar",
+      "Volumul rezervorului": "24,6 l",
+      "Dimensiuni (L × A × H)": "1 397 × 1 473 × 2 082 mm",
+      "Masa cu ambalaj": "506 kg",
+      "Cu elevator și ambalaj": "545 kg",
+      "TCX59": "Fără levier",
+      "TCX59W": "Fără levier, cu elevator",
+      "TCX58": "Convențional",
+      "TCX58W": "Convențional, cu elevator",
+      "TCX59 Pro": "Hibrid, fără levier"
+    },
+    [
+      "automatic-tilt-back.html",
+      "center-clamp.html",
+      "revolution.html",
+      "tc39.html",
+      "auto34r.html",
+      "swing-arm.html"
+    ]
+  ],
+  "automatic-tilt-back.html": [
+    "Automatic Tilt-Back TCX52",
+    {
+      "Prindere exterioară": "11–22″",
+      "Prindere interioară": "13–25″",
+      "Diametru maxim anvelopă": "1 000 mm",
+      "Lățime maximă jantă": "12,5″",
+      "Deschidere paletă": "320 mm",
+      "Presiune de lucru": "8–10 bar",
+      "Alimentare TCX52-2-1-5": "220 V · 1~ · 50 Hz",
+      "Masă": "224 kg",
+      "L × A × H": "1 200 × 1 650 × 1 900 mm"
+    },
+    [
+      "automatic-swing-arm.html",
+      "swing-arm.html",
+      "revolution.html",
+      "tcx635hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "center-clamp.html": [
+    "TCX70",
+    {
+      "Diametrul jantei": "12–30″",
+      "Diametrul maxim al roții": "1 143 mm (45″)",
+      "Lățimea maximă a roții": "381 mm (15″)",
+      "În sens orar": "7 sau 17 rot/min",
+      "În sens antiorar": "7 rot/min",
+      "Cuplu": "880 N·m",
+      "Alimentare": "208–230 V, 16 A, monofazat, 50/60 Hz",
+      "Presiunea aerului": "8–12 bar",
+      "Lățime × înălțime": "1 425 × 2 135 mm",
+      "Adâncime fără elevator": "1 400 mm",
+      "Adâncime cu elevator": "1 675 mm",
+      "TCX70": "12–30″",
+      "Diametrul jantei, TCX70 Pro": "12–30″",
+      "Diametrul jantei, TCX51C": "10–30″",
+      "Diametrul jantei, TCX51M": "14–26″",
+      "Diametrul jantei, Auto34R": "10–34″"
+    },
+    [
+      "tcx630hd.html",
+      "tcx660hd.html",
+      "auto34r.html",
+      "automatic-swing-arm.html",
+      "maverick.html",
+      "revolution.html",
+      "tc39.html",
+      "tcx640hd.html",
+      "tcx635hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "maverick.html": [
+    "Maverick®",
+    {
+      "Diametrul jantei": "254–864 mm (10–34″)",
+      "Diametrul maxim al anvelopei": "1270 mm (50″)",
+      "Lățimea maximă a roții": "483 mm (19″)",
+      "Acționare": "Până la 17 rot/min cu reglare continuă în ambele sensuri, 949 N·m",
+      "Alimentare cu aer": "8,6 ± 1,7 bar (125 ± 25 psi)",
+      "Alimentare TCM": "220 V, monofazat, 60 Hz",
+      "Alimentare TCME-215": "220 V, monofazat, 50 Hz",
+      "Alimentare TCME-435": "400 V, trifazat, 50 Hz",
+      "Lățime × înălțime": "1346 × 1956 mm",
+      "Adâncime TCM": "1168–1448 mm",
+      "Adâncime TCMW": "1524–1803 mm",
+      "Adâncime TCMPRO": "1778–2057 mm",
+      "Masă fără ambalaj": "TCM — 483 kg, TCMW — 514 kg, TCMPRO — 520 kg",
+      "Masă la transport": "557–603 kg"
+    },
+    [
+      "auto34r.html",
+      "revolution.html",
+      "tc39.html",
+      "center-clamp.html",
+      "tcx630hd.html",
+      "tcx640hd.html",
+      "tcx660hd.html",
+      "tcx635hd.html"
+    ]
+  ],
+  "revolution.html": [
+    "Revolution™",
+    {
+      "Versiunea din broșură": "TCR1S",
+      "Diametrul jantei": "305–762 mm (12–30″)",
+      "Diametrul maxim al anvelopei": "1270 mm (50″)",
+      "Lățimea maximă a roții": "381 mm (15″)",
+      "Acționare": "Până la 15 rot/min în ambele sensuri, 1186 N·m",
+      "Alimentare": "380 V, trifazat, 6 A, 50 Hz",
+      "Alimentare cu aer": "125 ± 25 psi (aprox. 8,6 ± 1,7 bar)",
+      "Lățime × adâncime": "1272 × 1981 mm",
+      "Două înălțimi conform schiței cotate": "1994 și 1918 mm",
+      "Masă": "816 kg"
+    },
+    [
+      "auto34r.html",
+      "maverick.html",
+      "tc39.html",
+      "center-clamp.html",
+      "automatic-swing-arm.html",
+      "automatic-tilt-back.html"
+    ]
+  ],
+  "swing-arm.html": [
+    "TCX53",
+    {
+      "Prindere exterioară": "254–660 mm (10–26″)",
+      "Diametru maxim anvelopă": "1 168 mm (46″)",
+      "Deschidere maximă paletă": "406 mm",
+      "Braț pivotant": "Manual",
+      "Role superioare": "2",
+      "Turații TCX53HPLS": "7 și 17 rot/min",
+      "Acționare TCX53HPLS": "Electrică, 220 V",
+      "TCX53HPLS": "220 V · 7 și 17 rot/min",
+      "TCX53EPLS": "110 sau 220 V · 10 rot/min",
+      "TCX53APLS": "Motor pneumatic · până la 10 rot/min"
+    },
+    [
+      "automatic-tilt-back.html",
+      "automatic-swing-arm.html",
+      "tcx635hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "tc39.html": [
+    "TC39",
+    {
+      "Diametrul jantei": "10–26″",
+      "Diametrul maxim al anvelopei": "1168 mm (46″)",
+      "Lățimea maximă a anvelopei": "381 mm (15″)",
+      "Cuplu": "1175 N·m",
+      "Acționare": "0–14 rot/min în sens orar, 7 rot/min în sens antiorar",
+      "Alimentare": "220 V, monofazat, 15 A",
+      "Alimentare cu aer": "8–12 bar (115–175 psi)",
+      "Forța paletei opționale PowerOut™": "29,4 kN la 10 bar",
+      "Lățimea anvelopei cu paletă": "Până la 381 mm (15″)"
+    },
+    [
+      "auto34r.html",
+      "revolution.html",
+      "maverick.html",
+      "center-clamp.html",
+      "automatic-swing-arm.html",
+      "tcx630hd.html",
+      "tcx635hd.html",
+      "tcx660hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "tcx630hd.html": [
+    "TCX630HD",
+    {
+      "Diametrul jantei": "14–26″",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "63″ (aprox. 1 600 mm)",
+      "Lățimea maximă a roții": "30,7″ (aprox. 780 mm)",
+      "Masa maximă a roții": "1 200 kg",
+      "Turație": "4 rot/min",
+      "Cuplu": "2 400 N·m",
+      "Net / brut": "600 / 670 kg",
+      "Variante de alimentare": "230 sau 400 V, trifazat, 50 sau 60 Hz",
+      "Dimensiuni conform schemei": "Maximum 2 100 × 1 910 × 1 070 mm"
+    },
+    [
+      "tcx660hd.html",
+      "tcx640hd.html",
+      "center-clamp.html",
+      "auto34r.html",
+      "maverick.html",
+      "tc39.html",
+      "tcx635hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "tcx635hd.html": [
+    "TCX635HD",
+    {
+      "Diametrul jantei": "14,5–24,5″",
+      "Alezaj central minim": "100 mm",
+      "Diametru maxim anvelopă": "1473 mm",
+      "Lățime maximă roată": "686 mm",
+      "Masă maximă roată": "700 kg",
+      "Cuplu": "2 203 N·m",
+      "Rotire în ambele sensuri": "9 rot/min",
+      "TCX635-4-3-5": "400 V · trifazat · 50 Hz",
+      "Lățime utilaj": "2184 mm",
+      "Masă ambalată": "530 kg"
+    },
+    [
+      "tcx645hd.html",
+      "auto34r.html",
+      "center-clamp.html",
+      "tc39.html",
+      "tcx630hd.html",
+      "tcx660hd.html",
+      "automatic-tilt-back.html",
+      "maverick.html",
+      "swing-arm.html",
+      "tcx640hd.html"
+    ]
+  ],
+  "tcx640hd.html": [
+    "TCX640HD",
+    {
+      "Diametrul jantei": "14–46″, până la 56″ cu extensii",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "90,5″ (aprox. 2 299 mm)",
+      "Lățimea maximă a roții": "42″ (aprox. 1 067 mm)",
+      "Masa maximă a roții": "1 600 kg",
+      "Acționarea pompei": "1,5 kW",
+      "Acționarea transmisiei cu două viteze": "1,3–1,8 kW",
+      "Cuplu la viteză mică / mare": "4 300 / 3 000 N·m",
+      "Net / brut": "870 / 940 kg",
+      "Dimensiuni de lucru conform schemei": "2 032–2 388 × 1 626–2 108 × 940–1 550 mm",
+      "Variante de alimentare": "230 sau 400 V, trifazat, 50 sau 60 Hz"
+    },
+    [
+      "tcx630hd.html",
+      "tcx660hd.html",
+      "center-clamp.html",
+      "maverick.html",
+      "tcx635hd.html"
+    ]
+  ],
+  "tcx645hd.html": [
+    "TCX645HD",
+    {
+      "Jantă": "14–46″",
+      "Cu extensii": "56″",
+      "Alezaj minim": "100 mm",
+      "Diametru maxim anvelopă": "2 299 mm",
+      "Lățime maximă roată": "1 067 mm",
+      "Masă maximă roată": "2 200 lb (≈ 998 kg)",
+      "Turație": "5 / 10 rot/min",
+      "Cuplu": "4 300 / 3 000 Nm",
+      "Alimentare versiune 60 Hz": "230 V · 3~ · 26 A",
+      "Masă ambalată": "740 kg"
+    },
+    [
+      "tcx635hd.html",
+      "tcx630hd.html",
+      "auto34r.html",
+      "automatic-tilt-back.html",
+      "center-clamp.html",
+      "swing-arm.html",
+      "tc39.html",
+      "tcx660hd.html"
+    ]
+  ],
+  "tcx660hd.html": [
+    "TCX660HD",
+    {
+      "Diametrul jantei": "14–56″",
+      "Diametrul minim al orificiului central": "3,94″ (100 mm)",
+      "Diametrul maxim al roții": "102,4″ (aprox. 2 601 mm)",
+      "Lățimea maximă a roții": "59″ (aprox. 1 499 mm)",
+      "Masa maximă a roții": "2 500 kg",
+      "Cuplu": "5 150 N·m",
+      "Puterea de acționare a pompei": "4,4–5,9 l. s.",
+      "Acționarea transmisiei": "2,5–3,4 CP, 2 viteze",
+      "Net / brut": "1 410 / 1 610 kg",
+      "Variante de alimentare": "220 sau 400 V, trifazat, 50 Hz",
+      "Dimensiuni conform schemei": "Minimum 3 022 × 2 442 × 2 030 mm"
+    },
+    [
+      "tcx630hd.html",
+      "tcx640hd.html",
+      "center-clamp.html",
+      "auto34r.html",
+      "maverick.html",
+      "tc39.html",
+      "tcx635hd.html",
+      "tcx645hd.html"
+    ]
+  ],
+  "pa200-proalign.html": [
+    "PA200 ProAlign® HawkEye HS221",
+    {
+      "Diametrul jantei cu adaptoare standard": "10–24,5″ (254–622 mm)",
+      "Cu extensii": "Până la 28″",
+      "Diametrul exterior al anvelopei pentru kitul 20-1789-1": "534–1016 mm",
+      "Cursa traversei HS221ML2E": "1460 mm",
+      "Cursa traversei HS221CM2E": "902 mm",
+      "Lățimea traversei HS221ML și HS221CM": "2667 mm",
+      "Montarea camerelor lângă perete": "La 25 mm de perete",
+      "Monitor în configurația /22": "21,5″",
+      "Alimentarea consolei PA200": "220 V, 1,75 A, monofazat, 50 Hz"
+    },
+    [
+      "proalign.html"
+    ]
+  ],
+  "proalign.html": [
+    "ProAlign® HawkEye Lite",
+    {
+      "Cursa traversei HS222MLAS": "1460 mm",
+      "Cursa traversei HS222CMAE": "902 mm",
+      "Montarea camerelor lângă perete": "Aprox. 25 mm de perete",
+      "Dimensiuni PA210E": "1486 × 699 × 597 mm",
+      "Dimensiuni PA220E": "1016 × 914 × 534 mm",
+      "Dimensiuni PA260E": "1651–1727 × 813 × 635 mm",
+      "Alimentare": "220 V, 3,5–1,75 A în funcție de versiune, monofazat, 50 Hz",
+      "Diametrul exterior al anvelopei pentru QuickGrip": "Până la 940 mm (37″)",
+      "Masa țintei cu adaptor QuickGrip": "3,3 kg"
+    },
+    [
+      "pa200-proalign.html"
+    ]
+  ],
+  "hd-elite.html": [
+    "HD Elite™",
+    {
+      "Lățimea maximă a roții": "19,5″",
+      "Diametrul maxim al jantei": "30″",
+      "Diametrul maxim al roții": "1 219 mm cu elevator, 1 321 mm fără elevator",
+      "Masa maximă a anvelopei": "227 kg",
+      "Diametrul minim al anvelopei pentru utilizarea rolei de sarcină": "660 mm",
+      "Turația de echilibrare": "100 rot/min",
+      "Presiunea aerului comprimat": "7–12 bari",
+      "Alimentare electrică": "196–253 V, 10 A, 50/60 Hz, monofazat"
+    },
+    [
+      "road-force-walkaway.html",
+      "road-force-elite.html",
+      "smartweight-hn-swhn00e.html",
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp60e.html",
+      "smartweight-pro-swp70e.html"
+    ]
+  ],
+  "road-force-elite.html": [
+    "Road Force® Elite",
+    {
+      "Lățimea jantei": "38–521 mm",
+      "Interval standard de diametre ale jantei": "254–762 mm",
+      "Interval pentru jante din aliaj ușor ALU": "356–1 118 mm",
+      "Diametrul maxim al roții": "1 016 mm",
+      "Lățimea maximă a roții": "508 mm",
+      "Masa maximă a roții": "79 kg",
+      "Eroarea de măsurare a bătăii jantei": "0,051 mm",
+      "Precizia echilibrării": "±0,28 g",
+      "Precizia poziționării contragreutăților": "512 poziții, ±0,35°",
+      "Turația arborelui": "300 rot/min",
+      "Alimentare electrică": "196–253 V, 10 A, 50/60 Hz, monofazat",
+      "Presiunea în conducta de aer": "7–12 bari",
+      "Sarcina rolei": "Reglabilă, până la 567 kg conform broșurii",
+      "Motor": "De curent continuu, cu acționare programabilă"
+    },
+    [
+      "hd-elite.html",
+      "road-force-walkaway.html",
+      "smartweight-hn-swhn00e.html",
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp60e.html",
+      "smartweight-pro-swp70e.html"
+    ]
+  ],
+  "road-force-walkaway.html": [
+    "Road Force® WalkAway™ (RFW)",
+    {
+      "Lățimea jantei": "38–521 mm",
+      "Diametrul jantei": "254–762 mm",
+      "Diametrul jantei din aliaj ușor ALU": "356–1.016 mm",
+      "Diametrul maxim al anvelopei": "1 016 mm / 1.016 mm",
+      "Lățimea maximă a anvelopei": "508 mm",
+      "Masa maximă a anvelopei": "79 kg",
+      "Precizia măsurării bătăii radiale și laterale": "0,051 mm",
+      "Rezoluția măsurării dezechilibrului": "±0,28 g",
+      "Precizia poziționării contragreutății": "512 poziții, ±0,35°",
+      "Turația de echilibrare": "300 rot/min",
+      "Alimentare electrică": "196–253 V, 10 A, 50/60 Hz, monofazat, NEMA L6-20P / 196–253 V, 10 A, 50/60 Hz, monofazat",
+      "Presiunea necesară a aerului": "7–12 bari",
+      "Consum aproximativ de aer": "113 l/min",
+      "Forța rolei de încărcare": "Reglabil, până la 567 kg conform broșurii",
+      "Conectare la rețea": "Prin cablu sau modul wireless opțional, minimum 10 Mbit/s în ambele sensuri",
+      "Acționare": "Programabil, motor de curent continuu / Sistem de acționare programabil și motor de curent continuu",
+      "Lungimea cablului": "Aprox. 3 505 mm",
+      "Diametrul jantei în modul ALU": "356–1.016 mm",
+      "Forța maximă a rolei de sarcină": "567 kgf",
+      "Precizia poziționării greutății": "512 poziții, ±0,35°",
+      "Presiunea aerului comprimat": "7–12 bar",
+      "Lungimea utilă a cablului de alimentare": "aprox. 3.505 mm"
+    },
+    [
+      "smartweight-hn-swhn00e.html",
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp60e.html",
+      "smartweight-pro-swp70e.html",
+      "hd-elite.html",
+      "road-force-elite.html"
+    ]
+  ],
+  "smartweight-hn-swhn00e.html": [
+    "SmartWeight® HN — SWHN00E",
+    {
+      "Model": "SWHN00E",
+      "Lățimea jantei": "38–521 mm (1,5–20,5″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "356–1 016 mm (14–40″)",
+      "Diametrul maxim al anvelopei": "1 118 mm (44″)",
+      "Lățimea maximă a anvelopei": "508 mm (20″)",
+      "Masa maximă a anvelopei": "79 kg (175 lb)",
+      "Rezoluția măsurării dezechilibrului": "±0,28 g (±0,01 oz)",
+      "Precizia poziționării contragreutății": "512 poziții, ±0,35°",
+      "Turația de echilibrare": "300 rot/min",
+      "Alimentare electrică": "196–253 V, 10 A, 50/60 Hz, monofazat",
+      "Ștecherul cablului de alimentare": "NEMA L6-20P, 20 A",
+      "Aer comprimat": "7–12 bar (100–175 psi) pentru versiunile cu elevator pentru roți",
+      "Acționare": "Sistem de acționare programabil, motor de curent continuu",
+      "Dimensiuni l × H × A": "1 435 × 1 854 × 1 575 mm",
+      "Masa standului": "217 kg (479 lb)"
+    },
+    [
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp60e.html",
+      "smartweight-pro-swp70e.html",
+      "road-force-walkaway.html",
+      "hd-elite.html",
+      "road-force-elite.html"
+    ]
+  ],
+  "smartweight-pro-swp00e.html": [
+    "SmartWeight® Pro — SWP00E",
+    {
+      "Model": "SWP00E",
+      "În dotarea standard": "Configurația de bază SmartWeight Pro",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)",
+      "Lățimea maximă a anvelopei": "508 mm (20″)",
+      "Masa maximă a roții complete": "61 kg (135 lb)",
+      "Rezoluția măsurării dezechilibrului": "±1,0 g",
+      "Precizia poziționării contragreutății": "512 poziții, ±0,35°",
+      "Turația de echilibrare": "150 rot/min",
+      "Acționare": "Sistem de acționare programabil, motor de curent continuu",
+      "Alimentare electrică": "196–256 V, 3 A, 50/60 Hz, monofazat (broșura germană)",
+      "Ștecherul cablului de alimentare": "NEMA L6-20P, 20 A (broșura germană)",
+      "Aer comprimat": "7–12 bar (100–175 psi) pentru versiunile cu elevator pentru roți",
+      "Dimensiuni l × H × A": "1 066 × 1 549 × 711 mm",
+      "Masă": "131 kg"
+    },
+    [
+      "smartweight-pro-swp60e.html",
+      "smartweight-pro-swp70e.html",
+      "smartweight-hn-swhn00e.html",
+      "road-force-walkaway.html",
+      "hd-elite.html",
+      "road-force-elite.html"
+    ]
+  ],
+  "smartweight-pro-swp60e.html": [
+    "SmartWeight® Pro — SWP60E",
+    {
+      "Model": "SWP60E",
+      "În dotarea standard": "Capac de protecție",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)",
+      "Lățimea maximă a anvelopei": "508 mm (20″)",
+      "Masa maximă a roții complete": "61 kg (135 lb)",
+      "Rezoluția măsurării dezechilibrului": "±1,0 g",
+      "Precizia poziționării contragreutății": "512 poziții, ±0,35°",
+      "Turația de echilibrare": "150 rot/min",
+      "Acționare": "Sistem de acționare programabil, motor de curent continuu",
+      "Alimentare electrică": "196–256 V, 3 A, 50/60 Hz, monofazat (broșura germană)",
+      "Ștecherul cablului de alimentare": "NEMA L6-20P, 20 A (broșura germană)",
+      "Aer comprimat": "7–12 bar (100–175 psi) pentru versiunile cu elevator pentru roți",
+      "Dimensiuni l × H × A": "1 346 × 1 816 × 832 mm",
+      "Masă": "141 kg"
+    },
+    [
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp70e.html",
+      "smartweight-hn-swhn00e.html",
+      "road-force-walkaway.html",
+      "hd-elite.html",
+      "road-force-elite.html"
+    ]
+  ],
+  "smartweight-pro-swp70e.html": [
+    "SmartWeight® Pro — SWP70E",
+    {
+      "Model": "SWP70E",
+      "În dotarea standard": "Capac de protecție și laser extern",
+      "Lățimea jantei": "38–508 mm (1,5–20″)",
+      "Diametrul jantei": "254–762 mm (10–30″)",
+      "Interval ALU": "191–965 mm (7,5–38″)",
+      "Diametrul maxim al anvelopei": "965 mm (38″)",
+      "Lățimea maximă a anvelopei": "508 mm (20″)",
+      "Masa maximă a roții complete": "61 kg (135 lb)",
+      "Rezoluția măsurării dezechilibrului": "±1,0 g",
+      "Precizia poziționării contragreutății": "512 poziții, ±0,35°",
+      "Turația de echilibrare": "150 rot/min",
+      "Acționare": "Sistem de acționare programabil, motor de curent continuu",
+      "Alimentare electrică": "196–256 V, 3 A, 50/60 Hz, monofazat (broșura germană)",
+      "Ștecherul cablului de alimentare": "NEMA L6-20P, 20 A (broșura germană)",
+      "Aer comprimat": "7–12 bar (100–175 psi) pentru versiunile cu elevator pentru roți",
+      "Dimensiuni l × H × A": "1 346 × 1 816 × 832 mm",
+      "Masă": "141 kg"
+    },
+    [
+      "smartweight-pro-swp00e.html",
+      "smartweight-pro-swp60e.html",
+      "smartweight-hn-swhn00e.html",
+      "road-force-walkaway.html",
+      "hd-elite.html",
+      "road-force-elite.html"
+    ]
+  ],
+  "l-451l.html": [
+    "L-451L",
+    {
+      "Masa maximă a vehiculului": "8 164 kg",
+      "Lățimea fiecărei platforme": "26″ (aprox. 660 mm)",
+      "Ampatament maxim pentru întreținere generală, versiune alungită / standard": "5 766 / 4 902 mm",
+      "Ampatament maxim pentru geometria a două roți, versiune alungită / standard": "5 360 / 4 496 mm",
+      "Ampatament minim și maxim pentru geometria celor patru roți": "2 235–4 013 mm",
+      "Înălțimea platformelor coborâte / înălțimea de ridicare": "222 / 1 905 mm",
+      "Înălțimea totală a coloanelor": "2 489 mm",
+      "Ecartament la marginea interioară / exterioară": "1 016 / 2 337 mm",
+      "Poziții de blocare mecanică": "16",
+      "Motor": "3 l. s.",
+      "Alimentare și curent": "208–230 V c.a., monofazat, 26 A",
+      "Presiunea de lucru a aerului": "6,2–10,3 bar, aprox. 8,6 bar pentru capacitatea maximă de ridicare a traverselor",
+      "Certificare conform broșurii": "ALI, ANSI/ALI ALCTV și UL 201"
+    },
+    [
+      "rx45.html",
+      "rx45l.html"
+    ]
+  ],
+  "rx45.html": [
+    "RX45",
+    {
+      "Capacitate de ridicare RX45 / RX45L": "4 500 kg",
+      "Ampatament maxim pentru întreținere generală RX45, pe pardoseală / încastrat": "4 343 / 4 241 mm",
+      "Ampatament maxim pentru geometria a două roți RX45, pe pardoseală / încastrat": "4 216 / 4 115 mm",
+      "Ampatament minim și maxim pentru geometria celor patru roți": "2 235–4 013 mm",
+      "Înălțime în poziție coborâtă / înălțime maximă de ridicare": "222 / 1 829 mm",
+      "Lățimea platformei": "610 mm",
+      "Ecartament minim la interior / maxim la exterior": "1 016 / 2 235 mm",
+      "Poziție pentru geometria roților": "Oricare dintre cele 16 trepte de blocare",
+      "Timp de ridicare / coborâre": "55 s / 25–50 s",
+      "Presiunea de lucru a aerului": "6,2–10,3 bar",
+      "Alimentare electrică -215E": "208/230 V, monofazat, 50 Hz",
+      "Alimentare electrică -216E": "208/230 V, monofazat, 60 Hz",
+      "Alimentare electrică -435E": "208/230/400/460 V, trifazat, 50 Hz"
+    },
+    [
+      "rx45l.html",
+      "l-451l.html"
+    ]
+  ],
+  "rx45l.html": [
+    "RX45L",
+    {
+      "Capacitate de ridicare": "4 500 kg",
+      "Ampatament maxim pentru geometria a două roți, pe pardoseală / încastrat": "4 547 / 4 445 mm",
+      "Lungime conform desenului": "6 458 mm",
+      "Lățimea platformei": "610 mm",
+      "Presiunea de lucru a aerului": "6,2–10,3 bar",
+      "Alimentare electrică -215E": "208/230 V, monofazat, 50 Hz",
+      "Alimentare electrică -216E": "208/230 V, monofazat, 60 Hz",
+      "Alimentare electrică -435E": "208/230/400/460 V, trifazat, 50 Hz"
+    },
+    [
+      "rx45.html",
+      "rx54.html",
+      "l-451l.html"
+    ]
+  ],
+  "rx54.html": [
+    "RX54",
+    {
+      "Capacitate de ridicare": "5 400 kg",
+      "Înălțime minimă": "254 mm",
+      "Ampatament maxim pentru întreținere generală, pe pardoseală / încastrat": "4 673 / 4 572 mm",
+      "Ampatament maxim pentru geometria a două roți, pe pardoseală / încastrat": "4 547 / 4 445 mm"
+    },
+    [
+      "rx45l.html"
+    ]
+  ],
+  "quick-check-commercial.html": [
+    "Quick Check® Commercial",
+    {
+      "Îmbunătățirea eficienței consumului, conform Hunter": "2%",
+      "Creșterea duratei de viață a anvelopelor, conform Hunter": "20%",
+      "Rezultatele măsurării profilului anvelopelor": "3D",
+      "Imagini pentru fiecare vehicul": "40+",
+      "Verificare din mers conform Hunter": "Sub 30 de secunde",
+      "Măsurători pe anvelopă la verificarea geometriei": "16"
+    },
+    [
+      "quick-check-drive.html"
+    ]
+  ],
+  "quick-check-drive.html": [
+    "Quick Check Drive®",
+    {
+      "Identificarea necesității de reglare, conform Hunter": "De 5 ori mai frecvent",
+      "Rezultatele măsurării profilului anvelopelor": "3D",
+      "Imagini pentru fiecare vehicul": "40+",
+      "Aprobări ale producătorilor auto (OEM)": "25+",
+      "Sistem optic de verificare conform Hunter": "8 camere și 32 de lasere",
+      "Măsurători pe anvelopă la verificarea geometriei": "16"
+    },
+    [
+      "quick-check-commercial.html"
+    ]
+  ]
+}

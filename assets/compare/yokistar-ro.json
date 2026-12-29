@@ -1,0 +1,1024 @@
+{
+  "ehp.html": [
+    "EHP",
+    {
+      "Dimensiuni interioare, mm": "1500 × 800 × 1600",
+      "Încălzire": "Cuptor electric până la 200 °C",
+      "Dotări": "1,5 kW · 4000 m³/h",
+      "Izolație": "ROCKWOOL 150 mm",
+      "Dimensiuni exterioare, mm": "1880 × 1260 × 2000"
+    },
+    [
+      "gp.html",
+      "platform.html",
+      "water-booth.html"
+    ]
+  ],
+  "gp.html": [
+    "GP",
+    {
+      "Dimensiuni interioare, mm": "6000 × 2000 × 3000",
+      "Încălzire": "Cuptor pe gaz până la 300 °C",
+      "Dotări": "LPG / LNG · 6 arzătoare IR",
+      "Izolație": "ROCKWOOL 150 mm"
+    },
+    [
+      "ehp.html",
+      "platform.html",
+      "water-booth.html"
+    ]
+  ],
+  "platform.html": [
+    "Platformă cu trei axe",
+    {
+      "Sarcină": "300 kg",
+      "Înălțime, mm": "550–3000",
+      "Dotări": "3 kW · 36 V AC",
+      "Coș, mm": "900 × 650 × 900",
+      "Extensie": "500 mm",
+      "Zgomot": "≤ 70 dB",
+      "Temperatură": "−15 … +60 °C"
+    },
+    [
+      "ehp.html",
+      "gp.html"
+    ]
+  ],
+  "water-booth.html": [
+    "Cabină cu perdea de apă",
+    {
+      "Dimensiuni interioare, mm": "6000 × 3450 × 2650",
+      "Admisie": "5,5 kW",
+      "Evacuare": "5,5 kW",
+      "Poartă, mm": "3000 × 2600",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ehp.html",
+      "gp.html",
+      "water-cabinet.html"
+    ]
+  ],
+  "water-cabinet.html": [
+    "Dulap cu perdea de apă",
+    {
+      "Evacuare": "4 kW · 20000 m³/h",
+      "Pompă": "GD65-19 · 2,2 kW",
+      "Înălțime de pompare și debit": "19 m · 25 m³/h",
+      "Presiune": "360 Pa"
+    },
+    [
+      "water-booth.html"
+    ]
+  ],
+  "ys-wb1.html": [
+    "YS-WB1",
+    {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine noi",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    },
+    [
+      "ys-wb2.html",
+      "ys-wb3.html",
+      "ys-wb4.html"
+    ]
+  ],
+  "ys-wb2.html": [
+    "YS-WB2",
+    {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine noi",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    },
+    [
+      "ys-wb1.html",
+      "ys-wb3.html",
+      "ys-wb4.html"
+    ]
+  ],
+  "ys-wb3.html": [
+    "YS-WB3",
+    {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine existente",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    },
+    [
+      "ys-wb1.html",
+      "ys-wb2.html",
+      "ys-wb4.html"
+    ]
+  ],
+  "ys-wb4.html": [
+    "YS-WB4",
+    {
+      "Utilizare": "Uscarea vopselelor pe bază de apă în cabine existente",
+      "Aer": "Aer filtrat și încălzit din cabină"
+    },
+    [
+      "ys-wb1.html",
+      "ys-wb2.html",
+      "ys-wb3.html"
+    ]
+  ],
+  "kalux-b.html": [
+    "Kalux-B",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 2 × TAE-400-H",
+      "Ventilator de extracție": "Centrifugal cu aspirație dublă · TAE-560-H",
+      "Clapetă de evacuare": "Belimo NMU230 10 N",
+      "Filtru de evacuare": "G3 PA-50 + coloană de carbon",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3200 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 4 lateral"
+    },
+    [
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "kalux-o.html": [
+    "Kalux-O",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 20 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 1 × YDW-5.6M",
+      "Ventilator de extracție": "Centrifugal cu aspirație dublă · YDW-5.6M",
+      "Clapetă de evacuare": "Belimo NMU230 10 N",
+      "Filtru de evacuare": "G3 PA-50 + KC-8.0 (M)",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3200 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 4 lateral"
+    },
+    [
+      "kalux-b.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "kalux-t.html": [
+    "Kalux-T",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "232 kW · Riello RG5S",
+      "Clapetă de admisie": "Manuală",
+      "Ventilator de admisie": "Turboventilator cu aspirație simplă",
+      "Ventilator de extracție": "Turboventilator cu aspirație simplă",
+      "Clapetă de evacuare": "Belimo NMU230 10 N",
+      "Filtru de evacuare": "F5 C16-200",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3200 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 4 lateral"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "ojade-b.html": [
+    "Ojade-B",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 2 × TAE-400-H",
+      "Ventilator de extracție": "Centrifugal cu aspirație dublă · TAE-450-H",
+      "Clapetă de evacuare": "Manuală",
+      "Filtru de evacuare": "G3 PA-50 + carbon activ KC-8.0 în casetă M",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 2 lateral"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "ojade-o.html": [
+    "Ojade-O",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 4 kW · 25 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "7,5 kW · 20 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 2 × YDW-4.5L",
+      "Ventilator de extracție": "Centrifugal cu aspirație dublă · YDW-5.6M",
+      "Clapetă de evacuare": "Manuală",
+      "Filtru de evacuare": "G3 PA-50 + carbon activ KC-8.0 în casetă M",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 2 lateral"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "ojade-t.html": [
+    "Ojade-T",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "7,5 kW · 25 000 m³/h",
+      "Încălzire": "200 kW · Riello RG5S",
+      "Clapetă de admisie": "Manuală",
+      "Ventilator de admisie": "Turboventilator cu aspirație simplă",
+      "Ventilator de extracție": "Turboventilator cu aspirație simplă",
+      "Clapetă de evacuare": "Manuală",
+      "Filtru de evacuare": "G3 PA-50 + carbon F5 C16-200",
+      "Arzător diesel": "260 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "26,91 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon, 10 × 2 lateral"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "yubase-b.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "yubase-b.html": [
+    "Yubase-B",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 3 kW · 21 000 m³/h",
+      "Acționare": "Prin curea",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 2 × TAE-355-H",
+      "Arzător diesel": "200 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "10,35 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-o.html",
+      "yubase-t.html"
+    ]
+  ],
+  "yubase-o.html": [
+    "Yubase-O",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "2 × 3 kW · 21 000 m³/h",
+      "Acționare": "Motor integrat",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20",
+      "Clapetă de admisie": "Belimo NMU230 10 N",
+      "Ventilator de admisie": "Centrifugal cu aspirație dublă · 2 × YDW-4.5M",
+      "Arzător diesel": "200 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "10,35 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-t.html"
+    ]
+  ],
+  "yubase-t.html": [
+    "Yubase-T",
+    {
+      "Dimensiuni interioare, mm": "6900 × 3900 × 2650",
+      "L × l × H, mm": "7000 × 5350 × 3400",
+      "Admisie": "7,5 kW · 25 000 m³/h",
+      "Acționare": "Directă",
+      "Evacuare": "Fără ventilator separat",
+      "Încălzire": "200 kW · Riello G20",
+      "Clapetă de admisie": "Manuală",
+      "Ventilator de admisie": "Turboventilator cu aspirație simplă",
+      "Arzător diesel": "200 000 kcal/h",
+      "Sarcină pe roată": "600 kg",
+      "Filtru de pardoseală G3 EN 779": "10,35 m²",
+      "Poartă": "3000 × 2600 mm",
+      "Iluminare": "Philips 36 W · 10 × 4 plafon"
+    },
+    [
+      "kalux-b.html",
+      "kalux-o.html",
+      "kalux-t.html",
+      "ojade-b.html",
+      "ojade-o.html",
+      "ojade-t.html",
+      "yubase-b.html",
+      "yubase-o.html"
+    ]
+  ],
+  "ys-a10.html": [
+    "YS-A10",
+    {
+      "Comandă": "Mecanică",
+      "Durata de viață": "Peste 5 000 de ore",
+      "Dotări": "Lămpi IR cu unde scurte",
+      "Reflexie termică": "> 80%",
+      "Casete în imagine": "1"
+    },
+    [
+      "ys-a20.html",
+      "ys-a30.html",
+      "ys-c30.html"
+    ]
+  ],
+  "ys-a20.html": [
+    "YS-A20",
+    {
+      "Comandă": "Mecanică",
+      "Durata de viață": "Peste 5 000 de ore",
+      "Dotări": "Lămpi IR cu unde scurte",
+      "Reflexie termică": "> 80%",
+      "Casete în imagine": "2"
+    },
+    [
+      "ys-a10.html",
+      "ys-a30.html",
+      "ys-c30.html"
+    ]
+  ],
+  "ys-a30.html": [
+    "YS-A30",
+    {
+      "Comandă": "Electronică, independentă pentru fiecare lampă",
+      "Putere": "1–99%",
+      "Temporizator": "0–99 min",
+      "Dotări": "Ridicare hidraulică, rotire la 360°"
+    },
+    [
+      "ys-c30.html",
+      "ys-a10.html",
+      "ys-a20.html"
+    ]
+  ],
+  "ys-c30.html": [
+    "YS-C30",
+    {
+      "Comandă": "Electronică, independentă pentru fiecare lampă",
+      "Putere": "1–99%",
+      "Temporizator": "0–99 min",
+      "Dotări": "Ridicare hidraulică, rotire la 360°"
+    },
+    [
+      "ys-a30.html",
+      "ys-a10.html",
+      "ys-a20.html"
+    ]
+  ],
+  "ys-b1.html": [
+    "YS-B1",
+    {
+      "L × l × H, mm": "1000 × 800 × 2100",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    },
+    [
+      "ys-b2.html",
+      "ys-b3.html"
+    ]
+  ],
+  "ys-b2.html": [
+    "YS-B2",
+    {
+      "L × l × H, mm": "1200 × 800 × 1800",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    },
+    [
+      "ys-b1.html",
+      "ys-b3.html"
+    ]
+  ],
+  "ys-b3.html": [
+    "YS-B3",
+    {
+      "L × l × H, mm": "1200 × 1000 × 1850",
+      "Dotări": "Masă rotativă 360°, ventilator axial"
+    },
+    [
+      "ys-b1.html",
+      "ys-b2.html"
+    ]
+  ],
+  "ys-d302.html": [
+    "YS-D302",
+    {
+      "Programe": "4",
+      "Durata de viață": "Peste 8 000 de ore",
+      "Șine": "2 × 6,8 m + 2 × 3,7 m",
+      "Dotări": "Ridicare hidraulică, rotire la 360°",
+      "Moduri": "Chit, lac, bază, vopsea pe bază de apă"
+    },
+    [
+      "ys-d601.html"
+    ]
+  ],
+  "ys-d601.html": [
+    "YS-D601",
+    {
+      "Programe": "4",
+      "Durata de viață": "Peste 8 000 de ore",
+      "Șine": "2 × 6,8 m + 2 × 3,7 m",
+      "Dotări": "Ridicare hidraulică, rotire la 360°",
+      "Moduri": "Chit, lac, bază, vopsea pe bază de apă"
+    },
+    [
+      "ys-d302.html"
+    ]
+  ],
+  "ys-m1.html": [
+    "YS-M1",
+    {
+      "L × l × H, mm": "2030 × 1930 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    },
+    [
+      "ys-m2.html",
+      "ys-m3.html",
+      "ys-m4.html"
+    ]
+  ],
+  "ys-m2.html": [
+    "YS-M2",
+    {
+      "L × l × H, mm": "3030 × 1930 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    },
+    [
+      "ys-m1.html",
+      "ys-m3.html",
+      "ys-m4.html"
+    ]
+  ],
+  "ys-m3.html": [
+    "YS-M3",
+    {
+      "L × l × H, mm": "4530 × 2430 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    },
+    [
+      "ys-m1.html",
+      "ys-m2.html",
+      "ys-m4.html"
+    ]
+  ],
+  "ys-m4.html": [
+    "YS-M4",
+    {
+      "L × l × H, mm": "5530 × 2430 × 2500",
+      "Admisie": "Prin ușa frontală",
+      "Evacuare": "Prin peretele posterior",
+      "Dotări": "Motor antiexploziv, ventilator axial, panouri EPS"
+    },
+    [
+      "ys-m1.html",
+      "ys-m2.html",
+      "ys-m3.html"
+    ]
+  ],
+  "ys-of1.html": [
+    "YS-OF1",
+    {
+      "L × l × H, mm": "1175 × 1410 × 2270",
+      "Dotări": "Filtre din hârtie și fibră de sticlă, alimentare 3 × 380 V, 50 Hz"
+    },
+    [
+      "ys-of2.html",
+      "ys-of3.html"
+    ]
+  ],
+  "ys-of2.html": [
+    "YS-OF2",
+    {
+      "L × l × H, mm": "1545 × 1880 × 2270",
+      "Dotări": "Filtre din hârtie și fibră de sticlă, alimentare 3 × 380 V, 50 Hz"
+    },
+    [
+      "ys-of1.html",
+      "ys-of3.html"
+    ]
+  ],
+  "ys-of3.html": [
+    "YS-OF3",
+    {
+      "L × l × H, mm": "1545 × 2820 × 2270",
+      "Dotări": "Filtre din hârtie și fibră de sticlă, alimentare 3 × 380 V, 50 Hz"
+    },
+    [
+      "ys-of1.html",
+      "ys-of2.html"
+    ]
+  ],
+  "ys-pb1.html": [
+    "YS-PB1",
+    {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Transversal",
+      "Evacuare": "Perete posterior",
+      "Admisie": "Ușa frontală",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    },
+    [
+      "ys-pb2.html",
+      "ys-pb3.html",
+      "ys-pb4.html"
+    ]
+  ],
+  "ys-pb2.html": [
+    "YS-PB2",
+    {
+      "L × l × H, mm": "8080 × 3940 × 2700",
+      "Flux de aer": "Lateral descendent",
+      "Evacuare": "Pereți laterali",
+      "Admisie": "Cadru filtrant în plafon",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    },
+    [
+      "ys-pb1.html",
+      "ys-pb3.html",
+      "ys-pb4.html"
+    ]
+  ],
+  "ys-pb3.html": [
+    "YS-PB3",
+    {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Semidescendent",
+      "Evacuare": "Perete posterior",
+      "Admisie": "Jumătatea din față a plafonului",
+      "Iluminare": "10 × 4 plafon, 6 × 4 lateral"
+    },
+    [
+      "ys-pb1.html",
+      "ys-pb2.html",
+      "ys-pb4.html"
+    ]
+  ],
+  "ys-pb4.html": [
+    "YS-PB4",
+    {
+      "L × l × H, mm": "8000 × 3900 × 2700",
+      "Flux de aer": "Semidescendent",
+      "Evacuare": "Pereți laterali posteriori",
+      "Admisie": "Jumătatea din față a plafonului",
+      "Iluminare": "8 × 4 plafon, 6 × 4 lateral"
+    },
+    [
+      "ys-pb1.html",
+      "ys-pb2.html",
+      "ys-pb3.html"
+    ]
+  ],
+  "ys-prh-b.html": [
+    "YS-PRH-B",
+    {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Motoare integrate",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prh-g.html",
+      "ys-prh-r.html"
+    ]
+  ],
+  "ys-prh-g.html": [
+    "YS-PRH-G",
+    {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Motoare integrate",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prh-b.html",
+      "ys-prh-r.html"
+    ]
+  ],
+  "ys-prh-r.html": [
+    "YS-PRH-R",
+    {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "5,5 kW · 15 500 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "5,5 kW · 15 500 m³/h",
+      "Încălzire": "Riello G10 · 100 000 kcal/h · SUS304 180 kW",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Motoare integrate",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prh-b.html",
+      "ys-prh-g.html"
+    ]
+  ],
+  "ys-pri-b.html": [
+    "YS-PRI-B",
+    {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-pri-g.html",
+      "ys-pri-r.html"
+    ]
+  ],
+  "ys-pri-g.html": [
+    "YS-PRI-G",
+    {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-pri-b.html",
+      "ys-pri-r.html"
+    ]
+  ],
+  "ys-pri-r.html": [
+    "YS-PRI-R",
+    {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Admisie": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-pri-b.html",
+      "ys-pri-g.html"
+    ]
+  ],
+  "ys-prp-b.html": [
+    "YS-PRP-B",
+    {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prp-g.html",
+      "ys-prp-r.html"
+    ]
+  ],
+  "ys-prp-g.html": [
+    "YS-PRP-G",
+    {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prp-b.html",
+      "ys-prp-r.html"
+    ]
+  ],
+  "ys-prp-r.html": [
+    "YS-PRP-R",
+    {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "8 × 4 Philips 36 W"
+    },
+    [
+      "ys-prp-b.html",
+      "ys-prp-g.html"
+    ]
+  ],
+  "ys-prs-b.html": [
+    "YS-PRS-B",
+    {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    },
+    [
+      "ys-prs-g.html",
+      "ys-prs-r.html"
+    ]
+  ],
+  "ys-prs-g.html": [
+    "YS-PRS-G",
+    {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    },
+    [
+      "ys-prs-b.html",
+      "ys-prs-r.html"
+    ]
+  ],
+  "ys-prs-r.html": [
+    "YS-PRS-R",
+    {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "4 kW · 15 000 m³/h",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea"
+    },
+    [
+      "ys-prs-b.html",
+      "ys-prs-g.html"
+    ]
+  ],
+  "ys-prt-b.html": [
+    "YS-PRT-B",
+    {
+      "Evacuare": "Prin platformă",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "Philips 36 W"
+    },
+    [
+      "ys-prt-g.html",
+      "ys-prt-r.html"
+    ]
+  ],
+  "ys-prt-g.html": [
+    "YS-PRT-G",
+    {
+      "Evacuare": "Prin canale în pardoseală",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "Philips 36 W"
+    },
+    [
+      "ys-prt-b.html",
+      "ys-prt-r.html"
+    ]
+  ],
+  "ys-prt-r.html": [
+    "YS-PRT-R",
+    {
+      "Evacuare": "Prin dulapul posterior",
+      "Ventilator de extracție": "7,5 kW · 25 000 m³/h",
+      "Dimensiuni interioare, mm": "6300 × 3450 × 2700",
+      "Dotări": "Perdele PVC, plenum de 400 mm, lămpi Philips de 36 W",
+      "Servomotor": "Belimo NMU230",
+      "Ventilatoare": "Centrifugale cu aspirație dublă",
+      "Acționare": "Prin curea",
+      "Iluminare": "Philips 36 W"
+    },
+    [
+      "ys-prt-b.html",
+      "ys-prt-g.html"
+    ]
+  ],
+  "ys-tb12.html": [
+    "YS-TB12",
+    {
+      "L × l × H, mm": "12000 × 4500 × 4000",
+      "Poartă, mm": "3600 × 3800",
+      "Admisie": "62 000 m³/h",
+      "Evacuare": "50 000 m³/h",
+      "Admisie, grupuri × motoare": "2 × 2 × 5,5 kW",
+      "Extracție prin curea": "2 × 7,5 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb15.html",
+      "ys-tb18.html",
+      "ys-tb20.html",
+      "ys-tb23.html",
+      "ys-tb9.html"
+    ]
+  ],
+  "ys-tb15.html": [
+    "YS-TB15",
+    {
+      "L × l × H, mm": "15000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "80 000 m³/h",
+      "Evacuare": "56 000 m³/h",
+      "Admisie, grupuri × motoare": "2 × 2 × 7,5 kW",
+      "Extracție prin curea": "2 × 11 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb12.html",
+      "ys-tb18.html",
+      "ys-tb20.html",
+      "ys-tb23.html",
+      "ys-tb9.html"
+    ]
+  ],
+  "ys-tb18.html": [
+    "YS-TB18",
+    {
+      "L × l × H, mm": "18000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "93 000 m³/h",
+      "Evacuare": "84 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 5,5 kW",
+      "Extracție prin curea": "3 × 11 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb12.html",
+      "ys-tb15.html",
+      "ys-tb20.html",
+      "ys-tb23.html",
+      "ys-tb9.html"
+    ]
+  ],
+  "ys-tb20.html": [
+    "YS-TB20",
+    {
+      "L × l × H, mm": "20000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "126 000 m³/h",
+      "Evacuare": "108 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 7,5 kW",
+      "Extracție prin curea": "3 × 11 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb12.html",
+      "ys-tb15.html",
+      "ys-tb18.html",
+      "ys-tb23.html",
+      "ys-tb9.html"
+    ]
+  ],
+  "ys-tb23.html": [
+    "YS-TB23",
+    {
+      "L × l × H, mm": "23000 × 5000 × 5000",
+      "Poartă, mm": "4000 × 4600",
+      "Admisie": "126 000 m³/h",
+      "Evacuare": "108 000 m³/h",
+      "Admisie, grupuri × motoare": "3 × 2 × 7,5 kW",
+      "Extracție prin curea": "3 × 11 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb12.html",
+      "ys-tb15.html",
+      "ys-tb18.html",
+      "ys-tb20.html",
+      "ys-tb9.html"
+    ]
+  ],
+  "ys-tb9.html": [
+    "YS-TB9",
+    {
+      "L × l × H, mm": "9200 × 4500 × 3500",
+      "Poartă, mm": "3600 × 3400",
+      "Admisie": "40 000 m³/h",
+      "Evacuare": "36 000 m³/h",
+      "Admisie, grupuri × motoare": "1 × 2 × 7,5 kW",
+      "Extracție prin curea": "1 × 11 kW",
+      "Schimbător per grup": "SUS304 · 232 kW",
+      "Arzător diesel": "Riello RG5S · 260 000 kcal/h"
+    },
+    [
+      "ys-tb12.html",
+      "ys-tb15.html",
+      "ys-tb18.html",
+      "ys-tb20.html",
+      "ys-tb23.html"
+    ]
+  ]
+}

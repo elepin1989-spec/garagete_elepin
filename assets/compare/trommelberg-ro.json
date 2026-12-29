@@ -1,0 +1,119 @@
+{
+  "1590.html": [
+    "1590",
+    {
+      "Diametrul jantei": "14–42″",
+      "Diametrul maxim al roții": "2300 mm",
+      "Lățimea maximă a roții": "1100 mm",
+      "Masa maximă a roții": "1500 kg",
+      "Tensiune de alimentare": "380 V",
+      "Diametrul jantei cu extensii": "până la 56″"
+    },
+    [
+      "1850b.html",
+      "1885.html",
+      "1887itr.html"
+    ]
+  ],
+  "1850b.html": [
+    "1850B",
+    {
+      "Prindere exterioară a jantei": "10–22″",
+      "Prindere interioară a jantei": "12–25″",
+      "Diametrul maxim al roții": "965 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "230 / 380 V",
+      "Lățimea roții": "3–12″",
+      "Forța maximă de desprindere a talonului": "2 500 kgf"
+    },
+    [
+      "1885.html",
+      "1887itr.html",
+      "1590.html"
+    ]
+  ],
+  "1885.html": [
+    "1885",
+    {
+      "Prindere exterioară a jantei": "10–22″",
+      "Prindere interioară a jantei": "12–25″",
+      "Diametrul maxim al roții": "1120 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "230 / 380 V",
+      "Lățimea roții": "3–13″",
+      "Viteza platoului la alimentare monofazată": "6,5 rot/min"
+    },
+    [
+      "1850b.html",
+      "1887itr.html",
+      "1590.html"
+    ]
+  ],
+  "1887itr.html": [
+    "1887ITR",
+    {
+      "Prindere exterioară a jantei": "13–24″",
+      "Prindere interioară a jantei": "15–28″",
+      "Diametrul maxim al roții": "1120 mm",
+      "Presiunea de lucru a aerului": "8–10 bar",
+      "Tensiune de alimentare": "380 V",
+      "Coloană de montaj": "Rabatabilă",
+      "Viteza platoului": "6,5 și 13,5 rot/min",
+      "Umflare cu impuls": "Da"
+    },
+    [
+      "1850b.html",
+      "1885.html",
+      "1590.html"
+    ]
+  ],
+  "cb1448.html": [
+    "CB1448",
+    {
+      "Diametrul jantei": "10–24″",
+      "Masa maximă a roții": "200 kg",
+      "Durata măsurării": "10 s",
+      "Diametrul arborelui": "42 mm",
+      "Tensiune de alimentare": "380 V",
+      "Diametrul maxim al roții": "1 200 mm",
+      "Lățimea jantei": "1,5–20″"
+    },
+    [
+      "cb1950b.html",
+      "cb1990b.html"
+    ]
+  ],
+  "cb1950b.html": [
+    "CB1950B",
+    {
+      "Diametrul jantei": "10–24″",
+      "Masa maximă a roții": "70 kg",
+      "Durata măsurării": "7 s",
+      "Diametrul arborelui": "36 mm",
+      "Tensiune de alimentare": "220–230 V",
+      "Echilibrare": "Statică și dinamică",
+      "Mod pentru jante din aliaj": "ALU",
+      "Măsurarea distanței până la jantă": "Riglă mecanică"
+    },
+    [
+      "cb1448.html",
+      "cb1990b.html"
+    ]
+  ],
+  "cb1990b.html": [
+    "CB1990B",
+    {
+      "Diametrul jantei": "8–28″",
+      "Masa maximă a roții": "70 kg",
+      "Durata măsurării": "7 s",
+      "Diametrul arborelui": "40 mm",
+      "Tensiune de alimentare": "230 V",
+      "Introducerea parametrilor roții": "Automată",
+      "Precizia echilibrării": "±1 g"
+    },
+    [
+      "cb1448.html",
+      "cb1950b.html"
+    ]
+  ]
+}

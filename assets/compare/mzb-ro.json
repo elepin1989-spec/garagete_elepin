@@ -1,0 +1,170 @@
+{
+  "4v-1.05-12.5.html": [
+    "4V-1.05/12.5",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "500 l",
+      "Debit": "1153 l/min",
+      "Putere": "7,5 kW",
+      "Presiune": "12,5 bar",
+      "Alimentare": "380 V"
+    },
+    [
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "fl-50.html": [
+    "FL-50",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "50 l",
+      "Debit": "198 l/min",
+      "Putere": "2,2 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "220 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "v-0.25-8.html": [
+    "V-0.25/8",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "310 l/min",
+      "Putere": "2,2 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "220 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "v-0.6-8.html": [
+    "V-0.6/8",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "200 l",
+      "Debit": "850 l/min",
+      "Putere": "4 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "380 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "v-06.67-8.html": [
+    "V-06.67/8",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "200 l",
+      "Debit": "920 l/min",
+      "Putere": "5,5 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "380 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "w-0.36-8s.html": [
+    "W-0.36/8S",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "501 l/min",
+      "Putere": "3 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "220 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8t.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "w-0.36-8t.html": [
+    "W-0.36/8T",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "100 l",
+      "Debit": "501 l/min",
+      "Putere": "3 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "380 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.9-8.html"
+    ]
+  ],
+  "w-0.9-8.html": [
+    "W-0.9/8",
+    {
+      "Tip": "Cu piston",
+      "Transmisie": "Prin curea",
+      "Rezervor": "300 l",
+      "Debit": "1051 l/min",
+      "Putere": "7,5 kW",
+      "Presiune": "8 bar",
+      "Alimentare": "380 V"
+    },
+    [
+      "4v-1.05-12.5.html",
+      "fl-50.html",
+      "v-0.25-8.html",
+      "v-0.6-8.html",
+      "v-06.67-8.html",
+      "w-0.36-8s.html",
+      "w-0.36-8t.html"
+    ]
+  ]
+}
