@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+body{margin:0;background:#191b1d;color:#fafafa;font:17px/1.5 Arial,sans-serif;--accent:#ff812e}
+header,footer{background:#101214}
+header nav,footer div,.wrap,main>section,main>h2,main>p,.contact{width:min(89%,1500px);margin:auto}
+header nav,footer div{padding:24px 0;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+a{color:inherit;text-underline-offset:4px}
+.hero{background:linear-gradient(90deg,#0f1114 25%,#101216ed 39%,#10121611 84%),url(/assets/banners/ceegos.webp) right 40%/64% auto no-repeat,#101216}
+.hero .wrap{padding:clamp(36px,5vw,92px) 0}
+.hero p{max-width:51ch;color:#ddd;margin:18px 0 26px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.045em}
+h1{font-size:clamp(36px,4.6vw,80px);max-width:15ch;margin:0}
+em{font-style:normal;color:var(--accent)}
+h2{font-size:clamp(28px,2.7vw,48px);margin:0}
+.btn{font:bold 16px Arial;text-decoration:none;padding:16px 20px;display:inline-block;border-radius:7px;background:var(--accent);color:#131416;text-align:center;border:none;cursor:pointer}
+.btn:hover{background:#ffa05c}
+#plan,#price{scroll-margin-top:98px}
+#plan{padding:46px 0 0}
+#plan>p,main>p{color:#c6c9ce;margin-top:12px}
+.layout{display:grid;grid-template-columns:1.75fr 1fr;gap:22px;align-items:start}
+.map{background-color:#19232d;background-image:linear-gradient(#56748b2b 1px,transparent 1px),linear-gradient(90deg,#56748b2b 1px,transparent 1px);background-size:20px 20px;padding:18px;border:1px solid #475362;border-radius:14px}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.zone{position:relative;border:1px solid #546372;background:#23303cd9;padding:12px 6px;border-radius:8px;cursor:pointer;text-align:center;font:bold clamp(14px,1.2vw,22px) Arial;display:flex;flex-direction:column;align-items:center;gap:6px}
+.zone:hover,.zone:has(:checked){border-color:var(--accent)}
+.zone:has(:checked){background:#43322ce0;color:#ff9b51}
+.zone input{position:absolute;right:6px;top:6px;width:20px;height:20px;accent-color:var(--accent);cursor:pointer}
+.zone svg{width:92%;color:#cedeea;max-height:190px}
+.zone:has(:checked) svg{color:#ffb273}
+.map small{display:block;margin-top:14px;color:#c0ced7}
+.summary{background:#24272a;border:1px solid #43474c;border-radius:14px;padding:22px;min-width:0}
+.summary h3{margin:0 0 12px;font-size:25px}
+.item{border-top:1px solid #494d50;padding:12px 0}
+.item b{display:block}
+.item a{color:#ffc190;font-size:15px}
+.summary .btn{width:100%;margin-top:16px}
+.summary .btn:disabled{opacity:.5;cursor:default}
+.summary label,.summary small{display:block;color:#cdd1d4;font-size:14px;margin-top:12px}
+.summary input{display:block;width:100%;margin-top:5px;padding:12px;background:#17191b;color:white;font:16px Arial;border:1px solid #65696e;border-radius:6px}
+main>h2{margin-top:50px}
+main>section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}
+main>section a{background:#25282b;border:1px solid #494c50;padding:0 18px 20px;overflow:hidden;text-decoration:none;border-radius:10px;color:#d2d6db;font-size:16px}
+main>section a:hover{border-color:var(--accent)}
+section img{width:calc(100% + 36px);margin-left:-18px;height:178px;background:white;object-fit:contain}
+section h3{color:#fff;font-size:22px;margin:16px 0 8px}
+.contact{padding:20px 0 50px;display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+@media(max-width:950px){.layout{grid-template-columns:100%}.hero{background-size:cover;background-position:center}.hero .wrap{background:linear-gradient(90deg,#101216aa,transparent)}}
+@media(max-width:600px){.zones{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.map{padding:10px}.zone svg{max-height:104px}.hero{background:linear-gradient(0deg,#101216 51%,transparent 89%),url(/assets/banners/ceegos.webp) center top/100% auto no-repeat,#101216}.hero .wrap{padding-top:41vw;background:none}.summary{padding:16px}main>section{grid-template-columns:100%}}

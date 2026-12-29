@@ -106,3 +106,7 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 #lift-brands .flag-cn::before{background-image:url(lift-cn.svg)}
 .lift-oem,.lift-bmw{font-size:clamp(16px,1.05vw,19px)}
 .lift-oem{display:block;margin:14px 0;border-left:3px solid var(--orange);padding-left:12px}
+.gt-home .turnkey-link{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;width:89%;margin:36px auto;padding:clamp(22px,3vw,54px);border:1px solid #51555b;border-radius:12px;background:linear-gradient(90deg,#101214 15%,#10121488),url(/assets/banners/ceegos.webp) right 40%/cover;color:white;text-decoration:none}
+.turnkey-link strong{font:bold clamp(26px,2.5vw,50px)/1.1 Arial;letter-spacing:-.04em}
+.turnkey-link span{background:#ff812e;color:#111;padding:14px 18px;border-radius:7px;font:bold 16px Arial}
+.gt-home .turnkey-link:hover{border-color:#ff812e}
