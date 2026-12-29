@@ -103,6 +103,7 @@ function initLeadForm() {
       return;
     }
     if (status) status.textContent = currentLang === "ro" ? "Confirmați trimiterea în WhatsApp." : "Подтвердите отправку в WhatsApp.";
+    document.dispatchEvent(new Event("gt:quote-whatsapp"));
     window.open(`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   });
 }

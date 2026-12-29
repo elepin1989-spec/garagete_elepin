@@ -1,1 +1,81 @@
-(()=>{const cfg=window.GT_CONFIG||{};if(!/^G-[A-Z0-9]+$/.test(cfg.gaId||''))return;const ro=document.documentElement.lang==='ro';const key='gt-analytics-consent';function start(){window['ga-disable-'+cfg.gaId]=false;if(window.gtag)return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',cfg.gaId,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(cfg.gaId);document.head.append(s);}let choice;try{choice=localStorage.getItem(key)}catch{}if(choice==='yes')start();function panel(){document.querySelector('.gt-cookie')?.remove();const box=document.createElement('section');box.className='gt-cookie';box.setAttribute('aria-label',ro?'Preferințe cookie':'Настройки cookie');const p=document.createElement('p');p.textContent=ro?'Permiteți analiza utilizării site-ului prin Google Analytics?':'Разрешить аналитику посещений сайта через Google Analytics?';box.append(p);for(const [label,value] of [[ro?'Accept':'Разрешить','yes'],[ro?'Refuz':'Отклонить','no']]){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{try{localStorage.setItem(key,value)}catch{}box.remove();if(value==='yes')start();else{window['ga-disable-'+cfg.gaId]=true;if(choice==='yes')location.reload();}};box.append(b)}document.body.append(box)}if(!choice)panel();const b=document.createElement('button');b.textContent=ro?'Setări cookie':'Настройки cookie';b.onclick=panel;const f=document.querySelector('footer')||document.body;f.append(b);})();
+(() => {
+  const id = window.GT_CONFIG?.gaId;
+  if (!/^G-[A-Z0-9]+$/.test(id || '')) return;
+  const ro = document.documentElement.lang === 'ro';
+  const key = 'gt-analytics-consent';
+  let choice;
+  try { choice = localStorage.getItem(key); } catch {}
+
+  function start() {
+    window['ga-disable-' + id] = false;
+    if (window.gtag) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', id, {allow_google_signals:false, allow_ad_personalization_signals:false});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(script);
+  }
+
+  function track(event, placement) {
+    if (choice !== 'yes' || !window.gtag || window['ga-disable-' + id]) return;
+    const path = location.pathname.replace(/^\/ro\//,'/').slice(1);
+    const [brand, model] = path.replace(/\.html$/, '').split('/');
+    const catalog = ['hunter','maha','ceegos','trommelberg','mzb','yokistar'].includes(brand);
+    // Do not pass contact URLs, WhatsApp text or customer form fields.
+    gtag('event', event, {
+      send_to: id, site_language: ro ? 'ro' : 'ru', placement,
+      ...(catalog ? {equipment_brand:brand, ...(model ? {equipment_model:model} : {})} : {})
+    });
+  }
+  document.addEventListener('click', e => {
+    const path = e.composedPath();
+    const a = path.find(node => node instanceof HTMLAnchorElement);
+    if (!a) return;
+    const placement = path.includes(document.querySelector('header')) ? 'header' :
+      a.closest('footer') ? 'footer' : a.closest('#projects') ? 'projects' : 'content';
+    if (a.protocol === 'tel:') track('phone_click',placement);
+    else if (a.protocol === 'mailto:') track('email_click',placement);
+    else if (a.hostname === 'wa.me') track('whatsapp_click',placement);
+    else if (a.origin === location.origin && a.hash === '#contact') track('quote_click',placement);
+  }, true);
+  document.addEventListener('gt:quote-whatsapp', () => track('quote_whatsapp_open','form'));
+  function apply(value) {
+    choice = value;
+    if (choice === 'yes') start();
+    else window['ga-disable-' + id] = true;
+  }
+  window.addEventListener('storage', e => {
+    if (e.key === key || e.key === null) apply(e.newValue);
+  });
+  if (choice === 'yes') start();
+
+  function panel() {
+    document.querySelector('.gt-cookie')?.remove();
+    const box = document.createElement('section');
+    box.className = 'gt-cookie';
+    box.setAttribute('aria-label',ro ? 'Preferințe cookie' : 'Настройки cookie');
+    const p = document.createElement('p');
+    p.textContent = ro ? 'Permiteți analiza vizitelor și a clicurilor pe opțiunile de contact prin Google Analytics?' :
+      'Разрешить Google Analytics учитывать посещения сайта и нажатия на кнопки связи?';
+    box.append(p);
+    for (const [label,value] of [[ro?'Accept':'Разрешить','yes'],[ro?'Refuz':'Отклонить','no']]) {
+      const button = document.createElement('button');
+      button.textContent = label;
+      button.onclick = () => {
+        try { localStorage.setItem(key,value); } catch {}
+        apply(value);
+        box.remove();
+      };
+      box.append(button);
+    }
+    document.body.append(box);
+  }
+  if (!choice) panel();
+  const settings = document.createElement('button');
+  settings.textContent = ro ? 'Setări cookie' : 'Настройки cookie';
+  settings.onclick = panel;
+  (document.querySelector('footer') || document.body).append(settings);
+})();

@@ -67,7 +67,7 @@
   .lang{border:1px solid #686868;padding:10px;border-radius:50%;font-size:14px}
   .mobile,[hidden]{display:none!important}
   .shade{position:fixed;inset:82px 0 0;background:#07090b70;z-index:-1}
-  @media(max-width:1100px){
+  @media(max-width:1240px){
     .bar{height:68px;gap:14px}
     .logo{font-size:24px;padding-left:15px;letter-spacing:-1.5px}
     .logo small{font-size:7px;letter-spacing:3px}
@@ -99,6 +99,7 @@
     <nav id="menu">
       ${section('equipment',t('Оборудование','Echipamente'),equipment.map(([url,ru,rom])=>`<a href="${base+url}">${t(ru,rom)}</a>`).join(''))}
       ${section('brands',t('Бренды','Mărci'),brands.map(([name,ru,rom])=>`<a href="${base+name.toLowerCase()}.html"><b>${name.toUpperCase()}</b><small>${t(ru,rom)}</small></a>`).join(''))}
+      <a href="${home}#projects">${t("Проекты","Proiecte")}</a>
       <a class="mobile" href="${home}#roi">${t('Рассчитать окупаемость','Calculează amortizarea')}</a>
       <a href="${home}#visit">${t('Как нас найти','Cum ne găsești')}</a>
       <a class="mobile btn" href="tel:+37378222266">${t('Позвонить','Sună')} +373 78 2222 66</a>
@@ -110,7 +111,7 @@
   </div>`;
   const get = selector => root.querySelector(selector);
   const nav = get('nav'), toggle = get('.toggle'), lang = get('.lang');
-  const mobile = matchMedia('(max-width:1100px)');
+  const mobile = matchMedia('(max-width:1240px)');
   const buttons = [...root.querySelectorAll('.section button')];
   const sync = () => {
     const url = new URL(original.href);
