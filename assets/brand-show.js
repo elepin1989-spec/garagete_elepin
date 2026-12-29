@@ -1,7 +1,7 @@
 (() => {
   const root = document.querySelector('.gt-show');
   const slides = [...root.querySelectorAll('article')];
-  let timer;
+  let timer, warmup;
   const play = root.querySelector('#play');
   const ro = document.documentElement.lang.startsWith('ro');
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,6 +12,7 @@
     current = (index + slides.length) % slides.length;
     slides.forEach((slide, i) => {
       const active = current === i;
+      if (active) slide.classList.add('ready');
       slide.classList.toggle('active', active);
       slide.inert = !active;
     });
@@ -20,7 +21,11 @@
 
   function schedule() {
     clearTimeout(timer);
-    if (!paused) timer = setTimeout(() => show(current + 1), 4000);
+    clearTimeout(warmup);
+    if (!paused) {
+      warmup = setTimeout(() => slides[(current + 1) % slides.length].classList.add('ready'), 1800);
+      timer = setTimeout(() => show(current + 1), 4000);
+    }
   }
 
   function playback() {

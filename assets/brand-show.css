@@ -51,7 +51,7 @@
 .gt-show{height:calc(74vw + 288px)}
 }
 
-.gt-show .yoki:before{left:29%;background:url(yokistar/booth.jpg) right center/200% 100% no-repeat}
+.gt-show .yoki:before{left:29%;background:url(fast/yokistar-booth.webp) right center/200% 100% no-repeat}
 .gt-show .yoki:after{background:linear-gradient(90deg,#0a0d10 29%,#0a0d10ec 35%,#0a0d1066 54%,transparent 75%),linear-gradient(0deg,#080a0dcc,transparent 33%)}
 .gt-show .yoki .copy{color:white;text-decoration:none}
 .gt-show .yoki p{max-width:26em}
@@ -65,18 +65,24 @@
 
 .gt-show .tb9:before{
  left:0;
- background:url(yokistar/paint-booth.jpg) 87% 45% no-repeat,
+ background:url(yokistar/paint-booth-1000.webp) 87% 45% no-repeat,
  radial-gradient(ellipse 45% 95% at 77% 42%,white 35%,#d5d9de 58%,#0a0d10 100%);
  background-size:auto 90%,cover;
  background-blend-mode:multiply;
 }
 .gt-show .tb9:after{background:linear-gradient(90deg,#0a0d10 32%,transparent 60%),linear-gradient(0deg,#080b0ed9,transparent 19%)}
 @media(max-width:760px){
- .gt-show .tb9:before{background-position:center 28%,center;background-size:auto 87%,cover;background-image:url(yokistar/paint-booth.jpg),radial-gradient(ellipse 80% 80% at 50% 38%,white 40%,#d5d9de 63%,#0a0d10 100%)}
+ .gt-show .tb9:before{background-position:center 28%,center;background-size:auto 87%,cover;background-image:url(yokistar/paint-booth-1000.webp),radial-gradient(ellipse 80% 80% at 50% 38%,white 40%,#d5d9de 63%,#0a0d10 100%)}
  .gt-show .tb9:after{background:linear-gradient(transparent 51vw,#0a0d10 65vw)}
 }
 @media(min-width:761px) and (max-width:1200px){
  .gt-show .tb9:before{background-size:42vw auto,cover;background-position:95% center,center}
  .gt-show .tb9:after{background:linear-gradient(90deg,#0a0d10 40%,transparent 64%),linear-gradient(0deg,#080b0ee6,transparent 20%)}
  .gt-show .tb9 p{max-width:43vw}
+}
+
+/* Keep carousel backgrounds out of the critical path until needed. */
+.gt-show article[inert]:not(.ready)::before {background-image:none}
+@media(max-width:800px){
+  .gt-show article[style*="maha/show/b3.webp"]::before {background-image:url(fast/show-b3.webp)}
 }

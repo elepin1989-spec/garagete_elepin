@@ -56,7 +56,7 @@ body .maha-page{background:#191b1d;color:white;min-height:75vh;font-family:Arial
 .mx-film button{font-size:25px;line-height:1;width:46px}
 @media(max-width:1000px){.mx-tiles{grid-template-columns:1fr 1fr}.mx-hero{background-size:cover,cover,auto 100%;background-position:center,center,55% center}}
 @media(max-width:680px){
-.mx-hero{background:linear-gradient(0deg,#101316 53%,transparent 80%),url(b3.webp) top center/100% auto no-repeat,#101316;padding:51vw 5% 30px}
+.mx-hero{background:linear-gradient(0deg,#101316 53%,transparent 80%),url(../../fast/show-b3.webp) top center/100% auto no-repeat,#101316;padding:51vw 5% 30px}
 .mx-logo img{width:96px}.mx-logo{font-size:10px}.mx-hero h1{font-size:9.3vw;margin:20px 0 14px}.mx-hero p{font-size:15px;margin:0}.mx-buttons{gap:8px;margin-top:22px;align-items:stretch}.mx-buttons a{font-size:13px;text-align:center;padding:14px 10px;flex:1;display:grid;place-items:center}
 .mx-land{padding:32px 5%}.mx-title{display:block;margin-bottom:16px}.mx-title a{display:inline-block;font-size:14px;margin-top:12px}.mx-tiles{grid-template-columns:1fr;gap:16px}.mx-tiles span{font-size:20px;padding:14px 16px}.mx-title h2{font-size:29px}
 .maha-page>.container{width:90%}.maha-page .maha-search{width:100%}.mx-detail .maha-detail-intro figure{order:-1}
