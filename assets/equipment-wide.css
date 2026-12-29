@@ -1,0 +1,91 @@
+/* Shared scale for model lists and equipment detail pages. */
+:root {
+  --eq-edge: max(5.5%, (100% - 1800px) / 2);
+  --eq-gap: clamp(16px, 1.5vw, 30px);
+  --eq-name: clamp(20px, 1.42vw, 28px);
+  --eq-text: clamp(17px, 1.17vw, 23px);
+  --eq-small: clamp(16px, 1.04vw, 20px);
+  --eq-image: clamp(250px, 21vw, 430px);
+}
+body :is(.mx-land,main.product,main#all,main#models,main#catalog,
+          section#models,.intro,.details) {padding-inline:var(--eq-edge)}
+body .maha-page>.container,body.mx-detail main.maha-detail-main {
+  width:min(89%,1800px);
+  max-width:none;
+}
+
+/* Keep category tiles separate from the model lists. */
+body :is(.maha-grid,main#all .mx-tiles,main#models .mx-tiles,#all .mx-tiles) {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:var(--eq-gap);
+}
+body #models #list {--gap:var(--eq-gap)}
+body :is(.maha-page .maha-photo,#models .studio,#all .mx-tiles,main#models .mx-tiles) img {
+  width:100%;
+  height:var(--eq-image);
+  object-fit:contain;
+  aspect-ratio:auto;
+}
+body .maha-page .maha-card h4,body #models h3,
+body :is(#all,main#models) .mx-tiles span {
+  font-size:var(--eq-name);
+  line-height:1.22;
+  overflow-wrap:anywhere;
+}
+body .maha-specs div,body .maha-card :is(.maha-card-actions,.btn,p),body .maha-page .maha-photo figcaption,
+body #models :is(b,.back-types),body .mx-tiles small,body .yk small,
+body :is(.maha-nav,.tabs) a,body main :is(input[type=search],select) {
+  font-size:var(--eq-small);
+  line-height:1.4;
+}
+body .maha-title h2,body main .line h2,body #models #title {
+  font-size:clamp(28px,2.6vw,50px);
+  overflow-wrap:anywhere;
+}
+
+/* Detail pages */
+body main :is(h1,h2,h3,dt,dd,.btn,.tag) {overflow-wrap:anywhere}
+body main :is(.maha-detail-intro,.maha-detail-content,.yk-lead,.yk-columns,.details)>*,
+body main.product>* {min-width:0}
+body.mx-detail .maha-detail-intro h1,body .yk-lead h1 {
+  font-size:clamp(32px,3.85vw,78px);
+  line-height:1.09;
+}
+body.mx-detail .maha-detail-intro figure>img {
+  height:clamp(310px,33vw,670px);
+  max-height:none;
+  object-fit:contain;
+}
+body .yk-lead figure img {aspect-ratio:1.22;padding:4%;width:100%}
+body .intro .photo img {height:clamp(320px,36vw,730px);padding:3%}
+body main.product figure {height:min(41vw,820px)}
+body main.product figure img {object-fit:contain}
+body main :is(.maha-detail-summary,.yk-lead p,.intro p,.details p),
+body main.product p {font-size:var(--eq-text);line-height:1.5}
+body main :is(.maha-detail-content,.maha-detail-specs,.maha-detail-code,.mx-stats dt,
+              .yk-columns,.yk-columns dt,.yk-columns dd,.details dl,.actions a,.btn),
+body main.product dl {font-size:var(--eq-small);line-height:1.5}
+body main .mx-stats dd {font-size:var(--eq-name)}
+body main .maha-detail-content h2,body #all .yk-columns h2,body main.product h2 {
+  font-size:clamp(23px,1.8vw,36px);
+}
+@media(max-width:960px){
+  body :is(.maha-grid,main#all .mx-tiles,main#models .mx-tiles,#all .mx-tiles) {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  body #models .model {flex-basis:calc((100% - var(--gap))/2)}
+}
+@media(max-width:760px){
+  :root {--eq-edge:4%;--eq-image:clamp(210px,34vw,260px)}
+  body .maha-page>.container,body.mx-detail main.maha-detail-main {width:92%}
+  body main.product figure,body.mx-detail .maha-detail-intro figure>img,
+  body .intro .photo img {height:clamp(240px,72vw,420px)}
+  body .yk-lead figure img {aspect-ratio:1.4}
+}
+@media(max-width:600px){
+  :root {--eq-image:min(68vw,330px)}
+  body :is(.maha-grid,main#all .mx-tiles,main#models .mx-tiles,#all .mx-tiles) {
+    grid-template-columns:minmax(0,1fr);
+  }
+  body #models .model {flex-basis:100%}
+}
