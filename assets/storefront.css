@@ -34,13 +34,13 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 .store-row #gt-search button{order:-1}
 .store-row #gt-search input{padding-left:4px}
 .store-row #gt-results{width:100%}
-.store-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.store-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2vw}
 .store-grid a{border-radius:12px;background:#292c30;border:1px solid #45484c;overflow:hidden}
 .store-grid a:hover{border-color:var(--orange)}
-.store-grid a>div{background:radial-gradient(ellipse,#fff 14%,#e4e6e9 62%,#bcc0c5);height:13.8vw;isolation:isolate}
-.store-grid img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;padding:5%}
+.store-grid a>div{background:white;aspect-ratio:1.85}
+.store-grid img{display:block;width:100%;height:100%;object-fit:contain;padding:0}
 .store-grid .scene img{padding:0;object-fit:cover;mix-blend-mode:normal}
-.store-grid strong{gap:5px;padding:8px 16px;min-height:68px;font-size:max(15px,1.26vw);letter-spacing:-.035em;line-height:1.18}
+.store-grid strong{gap:5px;padding:8px 16px;min-height:68px;font-size:max(15px,1.48vw);letter-spacing:-.035em;line-height:1.18}
 .store-grid strong span{font-size:23px}
 .gt-home .gt-planning,.gt-home #visit{background:transparent;padding:3vw 0}
 .gt-home .gt-planning .section{display:flex;flex-direction:column;gap:16px;grid-row:auto;padding:2.6vw;background:linear-gradient(120deg,#2b2e32,#222428);border:1px solid #46494c;border-radius:14px}
@@ -61,7 +61,7 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 .store-menu{display:block;background:none;color:white;border:none;font:22px Arial;cursor:pointer;padding:4px}
 .store-head .store-phone{margin-left:auto}
 .store-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.store-grid a>div{height:18vw}
+
 .store-row #gt-search{flex-basis:45%}
 }
 @media(max-width:760px){
@@ -82,27 +82,22 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 #equipment{padding:26px 0}
 .store-row{display:block;margin-bottom:15px}.store-row h2{font-size:26px}
 .store-row #gt-search{margin-top:16px;width:100%;font-size:14px}
-.store-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-.store-grid a>div{height:33vw}.store-grid strong{min-height:54px;font-size:14px;padding:6px 9px}.store-grid strong span{font-size:16px}
 .gt-home .gt-planning .section{padding:20px}
 .gt-home #visit .visit-grid{grid-template-columns:100%;gap:20px}
 #visit .visit-grid .entrance img{min-height:0;aspect-ratio:1.65}
 }
-@media(max-width:370px){.store-head{gap:4px;padding:0 2%}.store-logo{font-size:18px}.store-head .store-phone{font-size:12px}.store-actions a{font-size:12px;padding-inline:7px}.store-grid strong{font-size:13px;padding-inline:6px;overflow-wrap:anywhere}}
+@media(max-width:370px){.store-head{gap:4px;padding:0 2%}.store-logo{font-size:18px}.store-head .store-phone{font-size:12px}.store-actions a{font-size:12px;padding-inline:7px}}
 .gt-home a.store-phone[href^="tel:"]{color:var(--orange)!important}
 .gt-home a.store-phone[href^="tel:"]:hover{color:#ffa36a!important}
 
-.store-grid .check-pair{display:grid;grid-template-rows:1fr 1fr;gap:8px;scroll-margin-top:90px;container-type:inline-size}
-.check-pair a{display:grid;grid-template-columns:43% 57%;position:relative}
-.check-pair img{position:absolute;width:43%;height:100%;object-fit:cover;padding:0;mix-blend-mode:normal}
-.check-pair strong{grid-column:2;font-size:clamp(15px,5.3cqw,32px);padding:0 6%;text-wrap:balance}
-.check-pair a:focus-visible{outline:2px solid var(--orange)}
-@container (max-width:245px){
- .check-pair a{grid-template-columns:36% 64%}
- .check-pair img{width:36%}
- .check-pair strong{font-size:clamp(12px,7.5cqw,16px);padding:4px 6%;gap:2px}
- .check-pair strong span{font-size:14px}
+#maha-checks{scroll-margin-top:95px}
+.store-grid a:focus-visible{outline:2px solid var(--orange)}
+@media(max-width:930px){
+ .store-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .store-grid strong{min-height:54px;font-size:clamp(13px,3.6vw,18px);padding:10px 7px;overflow-wrap:anywhere}
+ .store-grid strong span{font-size:16px}
 }
+@media(max-width:560px){.store-grid a>div{aspect-ratio:1.35}}
 
 #lift-brands .lift-origin{display:flex;align-items:center;gap:12px;color:#ff8b40;font:bold 16px Arial;margin:0 0 7px}
 #lift-brands .lift-origin::before{content:"";width:42px;height:26px;background:center/100% 100% no-repeat;border-radius:4px;box-shadow:0 0 0 1px #ffffff22,0 2px 6px #1116}

@@ -16,7 +16,7 @@ window.gtCatalog.push(...[
     "maha.html#maha-emissions"
   ],
   [
-    "Verificarea farurilor · MAHA",
+    "Reglarea farurilor · Verificarea farurilor · MAHA",
     "maha.html#maha-headlights"
   ]
 ]);
