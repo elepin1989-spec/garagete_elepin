@@ -50,7 +50,7 @@
   .logo{font:bold 34px/.96 Arial;letter-spacing:-2px;position:relative;padding-left:20px}
   .logo:before{content:'';background:#ff791d;position:absolute;left:5px;top:3px;width:9px;height:25px;transform:skew(-20deg)}
   .logo small{display:block;font:bold 9px Arial;letter-spacing:4px;margin-top:6px}
-  nav{display:flex;align-items:center;gap:3vw;margin:auto;height:100%}
+  nav{display:flex;align-items:center;gap:clamp(18px,2vw,48px);margin:auto;height:100%}
   .section,.section button{height:100%}
   .section button{border-bottom:3px solid transparent}
   button:after{content:'';display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);margin-left:10px}
@@ -99,6 +99,7 @@
     <nav id="menu">
       ${section('equipment',t('Оборудование','Echipamente'),equipment.map(([url,ru,rom])=>`<a href="${base+url}">${t(ru,rom)}</a>`).join(''))}
       ${section('brands',t('Бренды','Mărci'),brands.map(([name,ru,rom])=>`<a href="${base+name.toLowerCase()}.html"><b>${name.toUpperCase()}</b><small>${t(ru,rom)}</small></a>`).join(''))}
+      <a href="${base}service.html">${t("Сервис","Service")}</a>
       <a href="${home}#projects">${t("Проекты","Proiecte")}</a>
       <a class="mobile" href="${home}#roi">${t('Рассчитать окупаемость','Calculează amortizarea')}</a>
       <a href="${home}#visit">${t('Как нас найти','Cum ne găsești')}</a>

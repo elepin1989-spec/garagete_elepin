@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+body{margin:0;background:#181a1c;color:#fff;font:clamp(16px,1.18vw,21px)/1.5 Arial,sans-serif;--edge:max(5.5%,(100% - 1800px)/2);--accent:#ff812c}
+section,footer{padding:clamp(32px,4vw,80px) var(--edge)}
+a,em,strong,.cards span{color:var(--accent);text-decoration:none;font-style:normal}
+a:hover{text-decoration:underline}
+.hero{background:linear-gradient(90deg,#0d1013 38%,transparent 79%),url(hunter/elite/demo.webp) right 45% / 62% auto no-repeat #101215}
+.hero div{width:51%}
+.hero p{max-width:43ch}
+strong{letter-spacing:.15em;font-size:.8em}
+h1,h2,h3{letter-spacing:-.04em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,5.6vw,108px);margin-top:18px}
+h1 em{display:block}
+h2{font-size:clamp(32px,3.2vw,64px);margin-bottom:26px}
+h3{font-size:clamp(22px,1.75vw,34px);margin-top:24px}
+p,small{color:#d0d4d9}
+.cta{display:inline-block;font:bold 17px Arial;color:#111;background:var(--accent);padding:16px 24px;border:0;border-radius:7px;cursor:pointer}
+.cta:hover{background:#ffa05d;text-decoration:none}
+.cards,#request,form{display:grid;gap:clamp(16px,1.4vw,28px)}
+.cards{grid-template-columns:repeat(3,1fr)}
+.cards a,form{padding:clamp(20px,2.1vw,40px);border:1px solid #414549;border-radius:14px;color:white;background:#24272a}
+.cards a:hover,.cards a:focus-visible{border-color:var(--accent);text-decoration:none}
+.cards span{display:flex;justify-content:space-between;font-weight:bold}
+.cards p{margin-bottom:0}
+#request{scroll-margin-top:80px;background:#101214;grid-template-columns:2fr 3fr;gap:5vw;align-items:start;overflow-wrap:anywhere}
+#request h3{margin-top:40px}
+form[hidden],#hint:empty{display:none}
+#hint{margin:0}
+input,select,textarea{display:block;width:100%;padding:12px;margin-top:6px;border-radius:6px;border:1px solid #64696f;background:#17191b;color:white;font:inherit}
+form,form>*{min-width:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{font-size:15px;color:#ced2d6}
+@media(max-width:1000px){
+ .cards{grid-template-columns:1fr 1fr}
+ .hero{background-size:cover,cover;background-image:linear-gradient(90deg,#0d1013 10%,#0d101388),url(hunter/elite/demo.webp)}
+ .hero div{width:80%}
+}
+@media(max-width:740px){
+ .cards,#request{grid-template-columns:100%}
+ .hero div{width:auto}
+ .hero{background:linear-gradient(0deg,#101214 calc(100% - 56vw),transparent 92%),url(hunter/elite/demo.webp) top center/100% auto no-repeat #101214;padding-top:50vw}
+}

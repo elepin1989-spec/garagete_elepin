@@ -110,3 +110,4 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 .turnkey-link strong{font:bold clamp(26px,2.5vw,50px)/1.1 Arial;letter-spacing:-.04em}
 .turnkey-link span{background:#ff812e;color:#111;padding:14px 18px;border-radius:7px;font:bold 16px Arial}
 .gt-home .turnkey-link:hover{border-color:#ff812e}
+.gt-home .service-link{background:linear-gradient(90deg,#101214 20%,#101214a8),url(/assets/hunter/elite/demo.webp) center 40%/cover}
