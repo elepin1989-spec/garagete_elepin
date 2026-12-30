@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;color:white;background:#181a1d;font:clamp(16px,1.18vw,21px)/1.5 Arial,sans-serif}
+main{width:min(89%,1800px);margin:3vw auto}
+a{color:#ff852d;text-decoration:none;font-weight:bold}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.12;letter-spacing:-.04em;overflow-wrap:anywhere}
+h1{font-size:clamp(35px,4.6vw,86px);max-width:22ch;margin:.45em 0;text-wrap:balance}
+h2{font-size:clamp(26px,2.4vw,46px)}
+p{max-width:78ch;color:#d1d5d9}
+.quote{display:inline-block;background:#ff8128;color:#101214;padding:14px 20px;border-radius:7px}
+aside{border-left:4px solid #ff8128;background:#24272b;padding:1px 4%;margin:38px 0}
+section div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+section a{color:white;background:#26292c;border:1px solid #484b50;border-radius:12px;overflow:hidden}
+section a:hover{border-color:#ff8128;text-decoration:none}
+section img{display:block;width:100%;aspect-ratio:1.45;object-fit:contain;background:white;padding:4%}
+h3,dl{margin:1.2rem}
+h3{font-size:clamp(21px,1.55vw,30px)}
+dl{font-size:.94em;overflow-wrap:anywhere}
+dt{color:#bec4c9;font-weight:400}
+dd{margin:0 0 .6rem}
+footer{margin:50px 0}
+@media(max-width:940px){section div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){section div{grid-template-columns:100%}main{width:92%}}
