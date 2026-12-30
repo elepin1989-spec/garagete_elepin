@@ -97,7 +97,7 @@
       const box=get('.models');
       box.replaceChildren();
       dialog.style.setProperty('--cols',ids[2]?3:2);
-      for(let i=0;i<(ids[2]?3:2);i++){
+      for(let i=0;i<(choices.length>1?3:2);i++){
         const col=document.createElement('div'), id=ids[i];
         if(id){
           const link=document.createElement('a'), img=document.createElement('img');
