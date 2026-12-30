@@ -127,7 +127,7 @@
     const total=[...cart.values()].reduce((a,b)=>a+b,0);
     basket.querySelector('span').textContent=total;
     basket.ariaLabel=cartTitle+' '+total;
-    for(const area of [document,root,document.querySelector("gt-recommendations")?.shadowRoot].filter(Boolean))area.querySelectorAll('[data-cart-id]').forEach(paintButton);
+    for(const area of [document,root,document.querySelector("gt-recommendations")?.shadowRoot,document.querySelector("gt-recent")?.shadowRoot].filter(Boolean))area.querySelectorAll('[data-cart-id]').forEach(paintButton);
     drawer?.render(cart,volatile);
   }
   function setQty(id,n,placement='cart'){
@@ -365,6 +365,9 @@
   if(buttons.size)import('/assets/picker/recommendations.js')
     .then(({recommend})=>recommend(path,base,t,cartButton))
     .catch(error=>console.warn('Recommendations unavailable',error));
+  if(buttons.size||row)import('/assets/picker/recent.js')
+    .then(({recent})=>recent(path,base,t,cartButton,buttons))
+    .catch(error=>console.warn('Recently viewed unavailable',error));
   if(buttons.size)import('/assets/picker/support.js')
     .then(({addSupport})=>addSupport(path,t))
     .catch(error=>console.warn('Service information unavailable',error));
