@@ -1,0 +1,2004 @@
+{
+  "products": {
+    "align": {
+      "id": "hunter/hawkeye-elite.html",
+      "image": "/assets/hunter/elite/mobile.webp",
+      "name": [
+        "HUNTER HawkEye® Elite",
+        "HUNTER HawkEye® Elite"
+      ],
+      "task": [
+        "Сход-развал",
+        "Geometria roților"
+      ]
+    },
+    "lift": {
+      "id": "hunter/rx45.html",
+      "image": "/assets/hunter/brochures/photo-e0d6cd359ea7238f.webp",
+      "name": [
+        "HUNTER RX45",
+        "HUNTER RX45"
+      ],
+      "task": [
+        "Автоподъёмники",
+        "Elevatoare"
+      ]
+    },
+    "adas": {
+      "id": "hunter/ultimate-adas.html",
+      "image": "/assets/hunter/adas/hero.jpg",
+      "name": [
+        "Hunter Ultimate ADAS®",
+        "Hunter Ultimate ADAS®"
+      ],
+      "task": [
+        "ADAS",
+        "ADAS"
+      ]
+    },
+    "balance": {
+      "id": "hunter/road-force-elite.html",
+      "image": "/assets/hunter/brochures/photo-89a7801e65d9bfff.webp",
+      "name": [
+        "HUNTER Road Force® Elite",
+        "HUNTER Road Force® Elite"
+      ],
+      "task": [
+        "Балансировочные стенды",
+        "Mașini de echilibrat"
+      ]
+    },
+    "tires": {
+      "id": "hunter/maverick.html",
+      "image": "/assets/hunter/maverick/hero.jpg",
+      "name": [
+        "HUNTER Maverick®",
+        "HUNTER Maverick®"
+      ],
+      "task": [
+        "Шиномонтажные станки",
+        "Mașini de dejantat"
+      ]
+    },
+    "brake": {
+      "id": "hunter/autocomp-elite.html",
+      "image": "/assets/hunter/brochures/photo-e34bfd40fc1a7389.webp",
+      "name": [
+        "HUNTER AutoComp Elite®",
+        "HUNTER AutoComp Elite®"
+      ],
+      "task": [
+        "Проточка тормозов",
+        "Rectificarea frânelor"
+      ]
+    },
+    "truck": {
+      "id": "hunter/hawkeye-xl.html",
+      "image": "/assets/hunter/xl/hero.webp",
+      "name": [
+        "HUNTER HawkEye® XL",
+        "HUNTER HawkEye® XL"
+      ],
+      "task": [
+        "Сход-развал",
+        "Geometria roților"
+      ]
+    },
+    "hd": {
+      "id": "hunter/hd-elite.html",
+      "image": "/assets/hunter/hd-elite-cutout.png",
+      "name": [
+        "HUNTER HD Elite™",
+        "HUNTER HD Elite™"
+      ],
+      "task": [
+        "Балансировочные стенды",
+        "Mașini de echilibrat"
+      ]
+    },
+    "heavy": {
+      "id": "hunter/tcx640hd.html",
+      "image": "/assets/hunter/brochures/photo-425e2e4bac1b13e7.webp",
+      "name": [
+        "HUNTER TCX640HD",
+        "HUNTER TCX640HD"
+      ],
+      "task": [
+        "Шиномонтажные станки",
+        "Mașini de dejantat"
+      ]
+    },
+    "inspection": {
+      "id": "maha/p864.html",
+      "image": "/assets/maha/show/542803d75cd8.webp",
+      "name": [
+        "MAHA MBT 2250 EUROSYSTEM",
+        "MAHA MBT 2250 EUROSYSTEM"
+      ],
+      "task": [
+        "Тормозные стенды",
+        "Standuri de frânare"
+      ]
+    },
+    "light": {
+      "id": "maha/p1831.html",
+      "image": "/assets/maha/show/53fe2ade427e.webp",
+      "name": [
+        "MAHA MLT 1000",
+        "MAHA MLT 1000"
+      ],
+      "task": [
+        "Проверка фар",
+        "Verificarea farurilor"
+      ]
+    },
+    "emissions": {
+      "id": "maha/p2172.html",
+      "image": "/assets/maha/show/780e81745d42.webp",
+      "name": [
+        "MAHA MET 6.3",
+        "MAHA MET 6.3"
+      ],
+      "task": [
+        "Контроль выбросов",
+        "Controlul emisiilor"
+      ]
+    },
+    "shocks": {
+      "id": "maha/p1904.html",
+      "image": "/assets/maha/show/84f8b0ba991b.webp",
+      "name": [
+        "MAHA MSD 3000",
+        "MAHA MSD 3000"
+      ],
+      "task": [
+        "Диагностика автомобилей",
+        "Diagnosticarea vehiculelor"
+      ]
+    },
+    "trucktest": {
+      "id": "maha/p1051.html",
+      "image": "/assets/maha/show/469c8a5eaa34.webp",
+      "name": [
+        "MAHA MBT 7250 EUROSYSTEM",
+        "MAHA MBT 7250 EUROSYSTEM"
+      ],
+      "task": [
+        "Тормозные стенды",
+        "Standuri de frânare"
+      ]
+    },
+    "bike": {
+      "id": "maha/p941.html",
+      "image": "/assets/maha/show/14a81bc7334d.webp",
+      "name": [
+        "MAHA MBT 1000 EUROSYSTEM",
+        "MAHA MBT 1000 EUROSYSTEM"
+      ],
+      "task": [
+        "Тормозные стенды",
+        "Standuri de frânare"
+      ]
+    },
+    "dyno": {
+      "id": "maha/p1965.html",
+      "image": "/assets/maha/show/e8d3b8870bde.webp",
+      "name": [
+        "MAHA MSR 400",
+        "MAHA MSR 400"
+      ],
+      "task": [
+        "Измерение мощности",
+        "Măsurarea puterii"
+      ]
+    },
+    "air": {
+      "id": "mzb/v-0.6-8.html",
+      "image": "/assets/mzb/126.jpg",
+      "name": [
+        "MZB V-0.6/8",
+        "MZB V-0.6/8"
+      ],
+      "task": [
+        "Компрессоры MZB",
+        "Compresoare MZB"
+      ]
+    },
+    "portable": {
+      "id": "mzb/fl-50.html",
+      "image": "/assets/mzb/25.jpg",
+      "name": [
+        "MZB FL-50",
+        "MZB FL-50"
+      ],
+      "task": [
+        "Компрессоры MZB",
+        "Compresoare MZB"
+      ]
+    },
+    "repair": {
+      "id": "ceegos/l-2040.html",
+      "image": "/assets/ceegos/models/6f756d0d67d18f.jpg",
+      "name": [
+        "CEEGOS L-2040",
+        "CEEGOS L-2040"
+      ],
+      "task": [
+        "Автоподъёмники",
+        "Elevatoare"
+      ]
+    },
+    "booth": {
+      "id": "yokistar/ojade-o.html",
+      "image": "/assets/yokistar/catalog/3-127-49-213-123.jpg",
+      "name": [
+        "YOKISTAR Ojade-O",
+        "YOKISTAR Ojade-O"
+      ],
+      "task": [
+        "Окрасочные камеры",
+        "Cabine de vopsire"
+      ]
+    },
+    "prep": {
+      "id": "yokistar/ys-prh-b.html",
+      "image": "/assets/yokistar/catalog/9-201-321-391-436.jpg",
+      "name": [
+        "YOKISTAR YS-PRH-B",
+        "YOKISTAR YS-PRH-B"
+      ],
+      "task": [
+        "Зоны подготовки",
+        "Zone de pregătire"
+      ]
+    },
+    "dry": {
+      "id": "yokistar/ys-a10.html",
+      "image": "/assets/yokistar/catalog/17-39-41-110-165.jpg",
+      "name": [
+        "YOKISTAR YS-A10",
+        "YOKISTAR YS-A10"
+      ],
+      "task": [
+        "Инфракрасные сушки",
+        "Uscătoare cu infraroșu"
+      ]
+    },
+    "mixing": {
+      "id": "yokistar/ys-m1.html",
+      "image": "/assets/yokistar/catalog/14-39-29-177-147.jpg",
+      "name": [
+        "YOKISTAR YS-M1",
+        "YOKISTAR YS-M1"
+      ],
+      "task": [
+        "Окрасочные камеры",
+        "Cabine de vopsire"
+      ]
+    },
+    "wheel": {
+      "id": "trommelberg/cb1950b.html",
+      "image": "/assets/trommelberg/CB1950B.webp",
+      "name": [
+        "TROMMELBERG CB1950B",
+        "TROMMELBERG CB1950B"
+      ],
+      "task": [
+        "Балансировочные стенды",
+        "Mașini de echilibrat"
+      ]
+    },
+    "changer": {
+      "id": "trommelberg/1887itr.html",
+      "image": "/assets/trommelberg/1887ITR.webp",
+      "name": [
+        "TROMMELBERG 1887ITR",
+        "TROMMELBERG 1887ITR"
+      ],
+      "task": [
+        "Шиномонтажные станки",
+        "Mașini de dejantat"
+      ]
+    }
+  },
+  "groups": {
+    "ceegos/300ps.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/301lp.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/305lp.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/350fc.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/400fc.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/405lp.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/8030p.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/8050p.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/bp320.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/bs-120e.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/dl-2155s.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040bh.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040cs.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040cs.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040gs.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040s.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2040s.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2050b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2050cs.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2050cs.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2055s.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140cs.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140cs.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140s.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2140s.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2150b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2150cs.ce.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2150cs.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-2160b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-4012.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-4040wa-e.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4040wa.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4045wa-e.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4045wa.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4050wa-e.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4055wa-e.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4055wa.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4063wa.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4065wa-e.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4080wa.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "ceegos/l-4c-60b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/l-4c-80b.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ls-440.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ls-455.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/m30.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/m30e.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/mp35.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/mp35e.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ms301.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ms305.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/mt35.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/mt35e.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/s401p.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/s505p.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ts401.hr.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ts401.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ts501.hr.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "ceegos/ts501.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1044.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1050.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1051.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1075.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1076.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1111.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p1283.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1290.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1292.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1301.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1313.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1350.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1462.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1463.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1621.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1643.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1644.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1655.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1663.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1665.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1705.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1721.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1727.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1754.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p1811.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1815.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1818.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1821.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1826.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p1831.html": [
+      "inspection",
+      "emissions",
+      "adas"
+    ],
+    "maha/p1882.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1892.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1898.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1901.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1904.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1916.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1921.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1922.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1928.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1944.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1956.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p1965.html": [
+      "bike",
+      "portable"
+    ],
+    "maha/p1985.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2026.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2041.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2071.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2075.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2086.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2091.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2092.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2096.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2098.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2099.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2103.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2112.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2113.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2114.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2115.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2116.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2117.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2118.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p2120.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p2161.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p2172.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p24811.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p24812.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p24813.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p24814.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p24815.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p24974.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25090.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25091.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25092.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25093.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25094.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25095.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25097.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p25118.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p25135.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25143.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25150.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25259.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p25264.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p25266.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p25268.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25277.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25278.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25280.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25285.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25286.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25287.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25289.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25290.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25292.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25293.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25294.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25295.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25296.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25297.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25298.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25299.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25300.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25308.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25313.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25321.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25325.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25333.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25406.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25715.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25824.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25826.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25828.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25830.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25831.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25835.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25836.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25837.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25838.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25840.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25841.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25842.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p25874.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p25889.html": [
+      "inspection",
+      "light",
+      "shocks"
+    ],
+    "maha/p26119.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p26122.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p26123.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p26146.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p26286.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26321.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26322.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26327.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26331.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26332.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26337.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26339.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26340.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26342.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26649.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p26744.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p26769.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p27303.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p27305.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p27425.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p27450.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p27452.html": [
+      "emissions",
+      "inspection",
+      "shocks"
+    ],
+    "maha/p27475.html": [
+      "inspection",
+      "emissions",
+      "adas"
+    ],
+    "maha/p27479.html": [
+      "inspection",
+      "emissions",
+      "adas"
+    ],
+    "maha/p27845.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "maha/p28224.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p28284.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p28288.html": [
+      "inspection",
+      "light",
+      "emissions"
+    ],
+    "maha/p28551.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4311.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4327.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4328.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4330.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4331.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4467.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p4745.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4751.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4760.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4776.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p4778.html": [
+      "brake",
+      "tires",
+      "balance"
+    ],
+    "maha/p864.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p941.html": [
+      "dyno",
+      "portable"
+    ],
+    "maha/p957.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p980.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "maha/p981.html": [
+      "shocks",
+      "light",
+      "emissions"
+    ],
+    "hunter/auto34r.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/autocomp-elite.html": [
+      "repair",
+      "inspection",
+      "shocks"
+    ],
+    "hunter/automatic-swing-arm.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/automatic-tilt-back.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/bl-series.html": [
+      "repair",
+      "inspection",
+      "shocks"
+    ],
+    "hunter/center-clamp.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/dsp700.html": [
+      "lift",
+      "adas",
+      "balance"
+    ],
+    "hunter/hawkeye-elite.html": [
+      "lift",
+      "adas",
+      "balance"
+    ],
+    "hunter/hawkeye-xl.html": [
+      "hd",
+      "heavy",
+      "trucktest"
+    ],
+    "hunter/hd-elite.html": [
+      "truck",
+      "heavy",
+      "trucktest"
+    ],
+    "hunter/heavy-duty-tyre-changers.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/hunternet.html": [
+      "align",
+      "balance",
+      "tires"
+    ],
+    "hunter/l-451l.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "hunter/maverick.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/pa200-proalign.html": [
+      "lift",
+      "adas",
+      "balance"
+    ],
+    "hunter/proalign.html": [
+      "lift",
+      "adas",
+      "balance"
+    ],
+    "hunter/quick-check-commercial.html": [
+      "truck",
+      "hd",
+      "heavy"
+    ],
+    "hunter/quick-check-drive.html": [
+      "align",
+      "lift",
+      "balance"
+    ],
+    "hunter/revolution.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/road-force-elite.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/road-force-walkaway.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/rx45.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "hunter/rx45l.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "hunter/rx54.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "hunter/scissor-alignment-lifts.html": [
+      "align",
+      "adas",
+      "balance"
+    ],
+    "hunter/smartweight-hn-swhn00e.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/smartweight-pro-swp00e.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/smartweight-pro-swp60e.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/smartweight-pro-swp70e.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/smartweight.html": [
+      "tires",
+      "align",
+      "air"
+    ],
+    "hunter/swing-arm.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/tc39.html": [
+      "balance",
+      "air",
+      "align"
+    ],
+    "hunter/tcx630hd.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/tcx635hd.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/tcx640hd.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/tcx645hd.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/tcx660hd.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "hunter/ultimate-adas.html": [
+      "align",
+      "lift",
+      "light"
+    ],
+    "trommelberg/1590.html": [
+      "truck",
+      "hd",
+      "trucktest"
+    ],
+    "trommelberg/1850b.html": [
+      "wheel",
+      "air",
+      "align"
+    ],
+    "trommelberg/1885.html": [
+      "wheel",
+      "air",
+      "align"
+    ],
+    "trommelberg/1887itr.html": [
+      "wheel",
+      "air",
+      "align"
+    ],
+    "trommelberg/cb1448.html": [
+      "truck",
+      "heavy",
+      "trucktest"
+    ],
+    "trommelberg/cb1950b.html": [
+      "changer",
+      "air",
+      "align"
+    ],
+    "trommelberg/cb1990b.html": [
+      "changer",
+      "air",
+      "align"
+    ],
+    "trommelberg/pl1390h.html": [
+      "wheel",
+      "air",
+      "align"
+    ],
+    "mzb/4v-1.05-12.5.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/fl-50.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/v-0.25-8.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/v-0.6-8.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/v-06.67-8.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/w-0.36-8s.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/w-0.36-8t.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "mzb/w-0.9-8.html": [
+      "changer",
+      "wheel",
+      "repair"
+    ],
+    "yokistar/ehp.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/gp.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/kalux-b.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/kalux-o.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/kalux-t.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ojade-b.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ojade-o.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ojade-t.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/platform.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/water-booth.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/water-cabinet.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-a10.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-a20.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-a30.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-b1.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-b2.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-b3.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-c30.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-d302.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-d601.html": [
+      "prep",
+      "booth",
+      "air"
+    ],
+    "yokistar/ys-m1.html": [
+      "prep",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-m2.html": [
+      "prep",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-m3.html": [
+      "prep",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-m4.html": [
+      "prep",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-of1.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-of2.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-of3.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-prh-b.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prh-g.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prh-r.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-pri-b.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-pri-g.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-pri-r.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prp-b.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prp-g.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prp-r.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prs-b.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prs-g.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prs-r.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prt-b.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prt-g.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-prt-r.html": [
+      "booth",
+      "dry",
+      "air"
+    ],
+    "yokistar/ys-tb12.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-tb15.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-tb18.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-tb20.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-tb23.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-tb9.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-wb1.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-wb2.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-wb3.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/ys-wb4.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/yubase-b.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/yubase-o.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "yokistar/yubase-t.html": [
+      "prep",
+      "dry",
+      "mixing"
+    ],
+    "welding.html": [
+      "prep",
+      "dry",
+      "booth"
+    ]
+  }
+}

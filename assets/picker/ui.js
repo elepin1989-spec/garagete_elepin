@@ -106,7 +106,7 @@
     const total=[...cart.values()].reduce((a,b)=>a+b,0);
     basket.querySelector('span').textContent=total;
     basket.ariaLabel=cartTitle+' '+total;
-    for(const area of [document,root])area.querySelectorAll('[data-cart-id]').forEach(paintButton);
+    for(const area of [document,root,document.querySelector("gt-recommendations")?.shadowRoot].filter(Boolean))area.querySelectorAll('[data-cart-id]').forEach(paintButton);
     drawer?.render(cart,volatile);
   }
   function setQty(id,n,placement='cart'){
@@ -128,14 +128,14 @@
       refreshCart();
     }catch{alert(t('Не удалось открыть корзину. Обновите страницу.','Reîncărcați pagina pentru a deschide coșul.'))}
   }
-  function cartButton(id){
+  function cartButton(id,source){
     const btn=document.createElement('button');
     btn.type='button';
     btn.dataset.cartId=id;
     btn.innerHTML=icon+'<span></span>';
     btn.style.cssText='display:inline-flex;align-items:center;justify-content:center;gap:7px;vertical-align:middle;width:auto;max-width:100%;margin:6px 6px 6px 0;padding:12px 14px;border:0;border-radius:8px;background:#ff812e;color:#111;font:bold 16px Arial;cursor:pointer';
     paintButton(btn);
-    btn.onclick=()=>openCart(id,btn.getRootNode()===root?mode:'product');
+    btn.onclick=()=>openCart(id,source||(btn.getRootNode()===root?mode:'product'));
     return btn;
   }
   basket.onclick=()=>openCart();
@@ -338,6 +338,9 @@
   if(row)addButton(row);
   if(/^(ceegos|maha|hunter|trommelberg|mzb|yokistar)\/[^/]+\.html$/.test(path))addButton(document.querySelector('h1'),path);
   if(path==='welding.html')document.querySelectorAll('article[id] h2').forEach(h=>addButton(h,path+'#'+h.closest('article').id));
+  if(buttons.size)import('/assets/picker/recommendations.js')
+    .then(({recommend})=>recommend(path,base,t,cartButton))
+    .catch(error=>console.warn('Recommendations unavailable',error));
   if(buttons.size)import('/assets/picker/support.js')
     .then(({addSupport})=>addSupport(path,t))
     .catch(error=>console.warn('Service information unavailable',error));
