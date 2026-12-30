@@ -177,6 +177,7 @@
       info.className='info';link.href=base+id;link.textContent=r.name+' →';
       detail.textContent=[r.kind||r.task,...Object.values(r.specs).slice(0,2)].join(' · ');
       info.append(link,detail);
+      if(Object.keys(data).some(k=>k!==id&&data[k].task===r.task))info.append(compareButton(id));
       const btn=document.createElement('button');
       mark(btn,saved.includes(id),true);
       btn.onclick=()=>toggle(id);
@@ -220,6 +221,24 @@
   task.onchange=updateTypes;
   kind.onchange=updateBrands;
   brand.onchange=tons.oninput=term.oninput=render;
+  function compareButton(id){
+    const btn=document.createElement('button');
+    btn.type='button';
+    btn.textContent=t('Сравнить модели','Compară modelele');
+    btn.setAttribute('aria-haspopup','dialog');
+    btn.style.cssText='display:inline-block;width:auto;margin:6px 0;padding:12px;border:1px solid #70757a;color:white;background:#25282b;border-radius:8px;font:bold 15px Arial;cursor:pointer';
+    btn.onclick=async()=>{
+      btn.disabled=true;
+      try{
+        if(!window.gtCompare)await import('/assets/compare/view.js');
+        const catalog=data||await fetch('/assets/picker/'+lang+'.json').then(r=>r.json());
+        await window.gtCompare(catalog,id,saved);
+      }catch{
+        btn.textContent=t('Повторить сравнение','Reîncearcă comparația');
+      }finally{btn.disabled=false}
+    };
+    return btn;
+  }
   function addButton(after,id){
     const button=document.createElement('button');
     button.type='button';
@@ -233,6 +252,11 @@
       button.onclick=()=>open('pick');
     }
     after.after(button);
+    if(id && !/hunter\/(ultimate-adas|hunternet)/.test(id)){
+      const compare=compareButton(id);
+      compare.style.marginInlineStart='6px';
+      button.after(compare);
+    }
   }
   const row=document.querySelector('#equipment .store-row');
   if(row)addButton(row);
