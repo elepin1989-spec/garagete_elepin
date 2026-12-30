@@ -11,7 +11,7 @@
 <script defer src="/assets/navigation.js?v=service1"></script>
 <script defer src="/assets/picker/ui.js"></script>
 <script defer src="/assets/analytics.js?v=contacts1"></script>
-<script defer src="/assets/service.js"></script>
+<script defer src="/assets/service.js?v=33"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Întreținerea echipamentelor pentru service auto", "areaServed": "Moldova", "provider": {"@type": "Organization", "name": "GarageTech Moldova", "url": "https://garagetech.md/ro/index.html", "telephone": "+37378222266"}, "url": "https://garagetech.md/ro/service.html", "serviceType": ["Montaj și punere în funcțiune", "Instruirea echipei", "Întreținere periodică", "Diagnosticare și reparații", "Piese de schimb", "Cerere de garanție"]}</script>
 </head><body>
 <header><a href="index.html">GarageTech Moldova</a> <a href="/service.html">RU</a></header>
@@ -36,7 +36,9 @@
 <form hidden>
 <label>Serviciu<select required><option value="">Alegeți serviciul</option><option>Montaj și punere în funcțiune</option><option>Instruirea echipei</option><option>Întreținere periodică</option><option>Diagnosticare și reparații</option><option>Piese de schimb</option><option>Cerere de garanție</option></select></label>
 <p id="hint" aria-live="polite"></p>
-<label>Marcă și model<input required maxlength="90" placeholder="Hunter HawkEye Elite"></label>
+<label>Marcă și model<input required id="model" list="models" maxlength="180" placeholder="Hunter HawkEye Elite"></label>
+<datalist id="models"></datalist>
+<label>Număr de serie (opțional)<input maxlength="80"></label>
 <label>Localitate<input required maxlength="80" autocomplete="address-level2" placeholder="Chișinău"></label>
 <label>Descrierea solicitării<textarea required maxlength="650" rows="4"></textarea></label>
 <button class="cta">Deschide WhatsApp ↗</button>

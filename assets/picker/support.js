@@ -47,6 +47,7 @@ export function addSupport(path,t){
     small{display:block;font-size:15px;color:#bbc2ca;margin-top:5px}
     footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:10px;gap:4px 16px;color:#c6cbd0;font-size:15px}
     a{display:inline-flex;align-items:center;min-height:44px;color:#ff903e;text-decoration:none;font-weight:bold}
+    .service{background:#ff8024;color:#101214;padding:0 16px;border-radius:7px}
     a:hover,a:focus-visible{text-decoration:underline}
     @container(max-width:820px){ul{grid-template-columns:repeat(2,minmax(0,1fr))}li{padding:16px;gap:10px}}
     @container(max-width:550px){li{display:block;padding:14px 10px;font-size:15px}svg{display:block;width:24px;height:24px;margin-bottom:8px}small{font-size:13px}footer{font-size:14px;margin-top:14px}}
@@ -55,5 +56,6 @@ export function addSupport(path,t){
   <section aria-labelledby="support-title"><h2 id="support-title">${software?t('Подключение и поддержка','Conectare și asistență'):t('Гарантия и сервис','Garanție și service')}</h2>
   <ul>${(software?[0,3,4]:[0,1,2,3,4,5]).map(i=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="${paths[i]}"/></svg><div><b>${cards[i][0]}</b><small>${cards[i][1]}</small></div></li>`).join('')}</ul>
   <footer>${t('Уточните, какие услуги входят в стоимость вашей комплектации.','Aflați ce servicii sunt incluse în prețul configurației alese.')}
-  <a target="_blank" rel="noopener" href="https://wa.me/37378222266?text=${encodeURIComponent(message)}">${t('Уточнить условия','Solicită detalii')}　→</a></footer></section>`;
+  <a target="_blank" rel="noopener" href="https://wa.me/37378222266?text=${encodeURIComponent(message)}">${t('Уточнить условия','Solicită detalii')}　→</a>
+  <a class="service" href="${t('/','/ro/')}service.html${welding?'':'?product='+encodeURIComponent(path)}#request">${t('Заявка в сервис','Solicită service')} →</a></footer></section>`;
 }
