@@ -92,6 +92,17 @@
     .wa{margin-top:10px;background:none;color:white;border:1px solid #62676a!important}
     .shade{top:68px}
   }
+  @media(max-width:1240px){
+    .bar .call,.bar .lang,.bar .saved,.bar .toggle{
+      min-width:44px;min-height:44px;justify-content:center
+    }
+    .bar .lang{display:grid;place-items:center;width:44px;height:44px;padding:0;font-size:14px}
+    .bar .saved{font-size:14px;gap:2px}
+    .bar .logo{display:flex;flex-direction:column;justify-content:center;min-height:44px}
+    .bar .logo:before{top:calc(50% - 13px)}
+    #brands b{font-size:clamp(14px,3.7vw,18px)}
+  }
+  @media(max-width:370px){.bar.bar{gap:2px;padding:0 2%}}
   </style>
   <div class="bar">
     <a class="logo" href="${home}#top">GarageTech<small>MOLDOVA</small></a>

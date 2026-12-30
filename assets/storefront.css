@@ -111,3 +111,15 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
 .turnkey-link span{background:#ff812e;color:#111;padding:14px 18px;border-radius:7px;font:bold 16px Arial}
 .gt-home .turnkey-link:hover{border-color:#ff812e}
 .gt-home .service-link{background:linear-gradient(90deg,#101214 20%,#101214a8),url(/assets/hunter/elite/demo.webp) center 40%/cover}
+
+@media(max-width:760px){
+  .gt-home #gt-search input,.gt-home #roiForm :is(input,select),
+  .gt-home #leadForm :is(input,select,textarea){font-size:16px;min-height:44px}
+  .gt-home #gt-results a,.gt-home .store-brands a,
+  .gt-home .lift-option a,.gt-home #gt-search button{
+    display:flex;align-items:center;min-height:44px
+  }
+  .gt-home .store-brands a{justify-content:center;font-size:clamp(14px,4vw,19px)}
+  .gt-home #gt-search button{min-width:44px;justify-content:center}
+  .gt-home #gt-results{max-height:38dvh;overflow-y:auto}
+}

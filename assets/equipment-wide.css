@@ -89,3 +89,10 @@ body main .maha-detail-content h2,body #all .yk-columns h2,body main.product h2 
   }
   body #models .model {flex-basis:100%}
 }
+@media(max-width:760px){
+  main .maha-card-actions a,main .mx-back,main .all,main .request,
+  main .mx-title>a,main#models button,main .back-types{
+    display:inline-flex;align-items:center;min-height:44px;font-size:16px
+  }
+  main .mx-title,main .line,main .row{flex-wrap:wrap}
+}

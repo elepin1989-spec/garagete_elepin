@@ -86,3 +86,11 @@
 @media(max-width:800px){
   .gt-show article[style*="maha/show/b3.webp"]::before {background-image:url(fast/show-b3.webp)}
 }
+
+/* Let the longest translation reserve room above the carousel controls. */
+@media(max-width:760px){
+  .gt-show:has(.rail){display:grid;height:auto}
+  .gt-show:has(.rail) article{grid-area:1/1;position:relative;min-width:0;padding-bottom:76px}
+  .gt-show .controls{gap:8px}
+  .gt-show button.round,.gt-show #play{width:44px;height:44px;font-size:19px}
+}

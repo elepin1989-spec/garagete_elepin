@@ -52,6 +52,15 @@
   });
   if (choice === 'yes') start();
 
+  const mobileStyle = document.createElement('style');
+  mobileStyle.textContent = `
+    @media(max-width:760px),(max-height:500px){
+      body .gt-cookie{box-sizing:border-box;max-height:48dvh;overflow:auto;padding:12px;border-radius:10px;background:white;color:#17191b}
+      body .gt-cookie p{font:15px/1.35 Arial,sans-serif;margin:0;color:inherit}
+      body .gt-cookie button{font:15px Arial;min-height:44px;padding:6px 10px;margin:8px 6px 0 0;border:1px solid #666;border-radius:6px;background:#eee;color:#17191b}
+      .gt-cookie-settings{min-height:44px}
+    }`;
+  document.head.append(mobileStyle);
   function panel() {
     document.querySelector('.gt-cookie')?.remove();
     const box = document.createElement('section');
@@ -75,6 +84,7 @@
   }
   if (!choice) panel();
   const settings = document.createElement('button');
+  settings.classList.add("gt-cookie-settings");
   settings.textContent = ro ? 'Setări cookie' : 'Настройки cookie';
   settings.onclick = panel;
   (document.querySelector('footer') || document.body).append(settings);
