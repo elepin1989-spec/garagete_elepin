@@ -123,3 +123,19 @@ body.gt-home{--orange:#ff7922;background:#1b1d20;color:white;font:16px/1.45 Aria
   .gt-home #gt-search button{min-width:44px;justify-content:center}
   .gt-home #gt-results{max-height:38dvh;overflow-y:auto}
 }
+
+/* Home catalog autocomplete */
+.gt-home #gt-search{z-index:6}
+.gt-home #gt-results{width:100%;max-height:min(440px,48dvh);overscroll-behavior:contain;border-radius:12px;padding:6px;background:#1c1f22;box-shadow:0 14px 34px #0007;text-align:left}
+.gt-home #gt-results div{padding:8px 12px;font:14px/1.4 Arial;color:#ccd1d6}
+.gt-home #gt-results a{display:flex;align-items:center;gap:14px;border-radius:8px;padding:9px;color:white;text-decoration:none;line-height:1.25}
+.gt-home #gt-results a:hover,.gt-home #gt-results a[aria-selected=true]{background:#34383c;box-shadow:inset 3px 0 #ff812e}
+.gt-home #gt-results span{flex:none;display:grid;place-items:center;width:68px;height:56px;border-radius:6px;overflow:hidden;background:#34383c;color:#ff812e;font-size:24px}
+.gt-home #gt-results img{display:block;width:68px;height:56px;object-fit:contain;background:white}
+.gt-home #gt-results b{font:bold 16px/1.3 Arial;min-width:0;overflow-wrap:anywhere}
+.gt-home #gt-results small{display:block;color:#bdc4ca;margin-top:4px;font:14px/1.25 Arial}
+@media(max-width:650px){
+  .gt-home #gt-search input{font-size:16px}
+  .gt-home #gt-results a{gap:10px;padding:8px}
+  .gt-home #gt-results b{font-size:15px}
+}
