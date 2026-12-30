@@ -57,7 +57,7 @@
       <label>${t('Модель или параметр','Model sau specificație')}<input type="search" id="term" placeholder="${t('Например, 380 В','De exemplu, 380 V')}"></label>
     </div>
     <p role="status"></p><div id="list"></div>
-    <div class="actions"><button></button><a class="quote" target="_blank" rel="noopener"></a></div>
+    <div class="actions"><button></button><button class="quote"></button></div>
   </dialog>`;
   const modal = get('dialog'), list = get('#list'), task = get('#task'), kind = get('#kind');
   const brand = get('#brand'), tons = get('#tons'), term = get('#term'), quote = get('.quote');
@@ -186,10 +186,16 @@
     actions.textContent=picking?title+' ('+saved.length+')':pick;
     quote.hidden=picking||!ids.length;
     if(!quote.hidden){
-      const msg=t('Здравствуйте! Прошу прислать коммерческое предложение с ценами и сроками поставки.','Bună ziua! Vă rog să-mi trimiteți o ofertă cu prețuri și termene de livrare.');
-      const text=[msg,...ids.map((id,i)=>(i+1)+'. '+data[id].name)].join('\n');
-      quote.textContent=t('Запросить предложение в WhatsApp','Solicită oferta pe WhatsApp')+' →';
-      quote.href='https://wa.me/37378222266?text='+encodeURIComponent(text);
+      quote.textContent=t('Запросить предложение','Solicită oferta')+' →';
+      quote.onclick=async()=>{
+        quote.disabled=true;
+        try{
+          const {showQuote}=await import('/assets/picker/quote.js');
+          showQuote(ids.map(id=>({...data[id],id})),t,base);
+        }catch{
+          quote.textContent=t('Повторить загрузку','Reîncearcă');
+        }finally{quote.disabled=false}
+      };
     }
   }
   async function open(view){
