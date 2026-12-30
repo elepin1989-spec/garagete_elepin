@@ -111,7 +111,7 @@
           if(i===2)sel.add(new Option(id?t('Убрать третью','Elimină al treilea'):t('+ Модель','+ Model'),''));
           for(const key of choices)if(key===id||!ids.includes(key))sel.add(new Option(data[key].name.replace(/^hunter /i,''),key));
           sel.value=id;
-          sel.onchange=()=>{ids[i]=sel.value;models();render();box.querySelectorAll('select')[i-1].focus()};
+          sel.onchange=()=>{ids[i]=sel.value;compareEvent();models();render();box.querySelectorAll('select')[i-1].focus()};
           if(!id)col.className='add';
           col.append(sel);
         }
@@ -156,6 +156,9 @@
     get('button').onclick=()=>dialog.close();
     dialog.onclose=()=>host.remove();
     filter.onchange=render;
-    models();dialog.showModal();render();
+    function compareEvent(){
+      window.gtEquipment?.('compare_items',ids.filter(Boolean).map(k=>[k,1]),'comparison');
+    }
+    models();dialog.showModal();render();compareEvent();
   };
 })();

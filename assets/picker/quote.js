@@ -51,6 +51,8 @@ export function showQuote(items,t,base,basket){
   get('header button').onclick=()=>dialog.close();
   dialog.onclose=()=>host.remove();
   const count=id=>quantities.get(id)||1;
+  const selection=()=>items.map(i=>[i.id,count(i.id)]);
+  const source=basket?'cart':'saved';
   for(const item of items){
     if(item.id==='hunter/hawkeye-elite.html')item.image='/assets/hunter/elite/mobile.webp';
     const row=document.createElement('article');
@@ -62,7 +64,7 @@ export function showQuote(items,t,base,basket){
     function update(delta){
       const n=count(item.id)+delta;
       quantities.set(item.id,n);
-      if(delta&&basket)basket.setQty(item.id,n);
+      if(delta&&basket)basket.setQty(item.id,n,'quote');
       row.querySelector('output').value=n;
       minus.disabled=n<=1;plus.disabled=n>=999;
     }
@@ -83,6 +85,7 @@ export function showQuote(items,t,base,basket){
       const value=get('#'+key).value.trim();
       if(value)lines.push(label+': '+value);
     }
+    window.gtEquipment?.('quote_whatsapp_open',selection(),source);
     window.open('https://wa.me/37378222266?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer');
   };
   const pdf=get('#pdf'),status=get('[role=status]');
@@ -91,11 +94,14 @@ export function showQuote(items,t,base,basket){
     status.textContent=t('Готовим PDF…','Generăm PDF…');
     try{
       const {download}=await import('./selection.js');
+      const snapshot=selection();
       await download(items.map(i=>({...i,qty:count(i.id)+' '+unit})),get('#address-level2').value.trim(),t,base);
+      window.gtEquipment?.('selection_pdf_download',snapshot,source);
       status.textContent='';
     }catch{
       status.textContent=t('Не удалось создать PDF. Повторите попытку.','PDF-ul nu a putut fi creat. Încercați din nou.');
     }finally{pdf.disabled=false}
   };
   dialog.showModal();
+  window.gtEquipment?.('quote_form_open',selection(),source);
 }

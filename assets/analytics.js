@@ -2,32 +2,67 @@
   const id = window.GT_CONFIG?.gaId;
   if (!/^G-[A-Z0-9]+$/.test(id || '')) return;
   const ro = document.documentElement.lang === 'ro';
-  const key = 'gt-analytics-consent';
+  const key = 'gt-analytics-consent-v2';
   let choice;
-  try { choice = localStorage.getItem(key); } catch {}
+  try { choice = localStorage.getItem(key);
+    if(!choice && localStorage.getItem('gt-analytics-consent')==='no')choice='no'; } catch {}
+
+  const page = location.pathname.replace(/^\/ro\//,'/').slice(1);
+  const permitted = () => choice==='yes' && window.gtag && !window['ga-disable-'+id];
+  let catalog, viewed=false;
+  async function equipment(event,entries,placement){
+    if(!permitted())return;
+    try{
+      catalog??=fetch('/assets/picker/metrics.json').then(r=>r.json());
+      const lookup=await catalog;
+      if(!permitted())return;
+      // Only known product keys and quantities can enter the GA4 item array.
+      const items=[];
+      for(const [key,quantity] of entries){
+        if(!Object.hasOwn(lookup,key)||!Number.isInteger(quantity)||quantity<1)continue;
+        const [item_name,item_category]=lookup[key];
+        const brand=key.startsWith('welding.html#')?'ceegos':key.split('/')[0];
+        items.push({item_id:key.replace('.html',''),item_name,item_brand:brand.toUpperCase(),item_category,quantity});
+      }
+      if(!items.length&&event!=='view_cart')return;
+      track(event,placement,{
+        model_count:items.length,unit_count:items.reduce((n,i)=>n+i.quantity,0),
+        items:items.slice(0,200)
+      });
+    }catch{catalog=null}
+  }
+  function productView(){
+    if(viewed||!permitted()||!page.includes('/'))return;
+    viewed=true;
+    equipment('view_item',[[page,1]],'product');
+  }
+  window.gtEquipment=equipment;
 
   function start() {
     window['ga-disable-' + id] = false;
-    if (window.gtag) return;
+    if (window.gtag) return productView();
     window.dataLayer = window.dataLayer || [];
     window.gtag = function(){ window.dataLayer.push(arguments); };
     gtag('js', new Date());
-    gtag('config', id, {allow_google_signals:false, allow_ad_personalization_signals:false});
+    gtag('config', id, {page_location:location.origin+location.pathname,
+      page_referrer:document.referrer.split(/[?#]/)[0],
+      allow_google_signals:false, allow_ad_personalization_signals:false});
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(script);
+    productView();
   }
 
-  function track(event, placement) {
-    if (choice !== 'yes' || !window.gtag || window['ga-disable-' + id]) return;
+  function track(event, placement, details={}) {
+    if (!permitted()) return;
     const path = location.pathname.replace(/^\/ro\//,'/').slice(1);
     const [brand, model] = path.replace(/\.html$/, '').split('/');
     const catalog = ['hunter','maha','ceegos','trommelberg','mzb','yokistar'].includes(brand);
     // Do not pass contact URLs, WhatsApp text or customer form fields.
     gtag('event', event, {
-      send_to: id, site_language: ro ? 'ro' : 'ru', placement,
-      ...(catalog ? {equipment_brand:brand, ...(model ? {equipment_model:model} : {})} : {})
+      send_to: id, site_language: ro ? 'ro' : 'ru', placement, ...details,
+      ...(catalog && !details.items ? {equipment_brand:brand, ...(model ? {equipment_model:model} : {})} : {})
     });
   }
   document.addEventListener('click', e => {
@@ -67,8 +102,8 @@
     box.className = 'gt-cookie';
     box.setAttribute('aria-label',ro ? 'Preferințe cookie' : 'Настройки cookie');
     const p = document.createElement('p');
-    p.textContent = ro ? 'Permiteți analiza vizitelor și a clicurilor pe opțiunile de contact prin Google Analytics?' :
-      'Разрешить Google Analytics учитывать посещения сайта и нажатия на кнопки связи?';
+    p.textContent = ro ? 'Permiteți Google Analytics să măsoare vizitele, interacțiunile cu produsele, coșul, descărcările PDF și clicurile de contact?' :
+      'Разрешить Google Analytics учитывать посещения, действия с товарами и корзиной, скачивания PDF и нажатия на кнопки связи?';
     box.append(p);
     for (const [label,value] of [[ro?'Accept':'Разрешить','yes'],[ro?'Refuz':'Отклонить','no']]) {
       const button = document.createElement('button');

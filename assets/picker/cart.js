@@ -55,6 +55,7 @@ export function createDrawer(t,base,setQty){
     try{
       const {download}=await import('./selection.js');
       await download(selection,'',t,base);
+      window.gtEquipment?.('selection_pdf_download',selection.map(i=>[i.id,parseInt(i.qty,10)]),'cart');
       status.textContent='';
     }catch{status.textContent=t('Не удалось создать PDF. Попробуйте снова.','Încercați din nou pentru a genera PDF-ul.')}
     finally{pdf.disabled=false}

@@ -57,3 +57,10 @@ for lang in ('ru','ro'):
         rows['welding.html#'+card['id']]=dict(name='CEEGOS '+card.h2.text,task='Сварка' if lang=='ru' else 'Sudură',kind='',image='',specs={})
     print(lang,len(rows),sorted(set(x['task'] for x in rows.values())))
     (root/'assets/picker'/f'{lang}.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+
+# Keep item names and categories consistent across languages in GA4.
+picker=root/'assets/picker'
+catalog=json.loads((picker/'ru.json').read_text())
+(picker/'metrics.json').write_text(json.dumps({
+    key:[item['name'],item['task']] for key,item in catalog.items()
+},ensure_ascii=False,indent=2)+'\n')

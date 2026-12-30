@@ -109,19 +109,22 @@
     for(const area of [document,root])area.querySelectorAll('[data-cart-id]').forEach(paintButton);
     drawer?.render(cart,volatile);
   }
-  function setQty(id,n){
+  function setQty(id,n,placement='cart'){
+    const delta=n-(cart.get(id)||0);
+    if(delta)window.gtEquipment?.(delta>0?'add_to_cart':'remove_from_cart',[[id,Math.abs(delta)]],placement);
     if(n)cart.set(id,n);else cart.delete(id);
     try{localStorage.setItem(cartKey,JSON.stringify(Object.fromEntries(cart)))}catch{volatile=true}
     refreshCart();
   }
-  async function openCart(id){
-    if(id&&!cart.has(id))setQty(id,1);
+  async function openCart(id,source="header"){
+    if(id&&!cart.has(id))setQty(id,1,source);
     try{
       if(!drawer){
         const {createDrawer}=await import('/assets/picker/cart.js');
         if(!drawer)drawer=createDrawer(t,base,setQty);
       }
       drawer.open();
+      window.gtEquipment?.('view_cart',[...cart],source);
       refreshCart();
     }catch{alert(t('Не удалось открыть корзину. Обновите страницу.','Reîncărcați pagina pentru a deschide coșul.'))}
   }
@@ -132,7 +135,7 @@
     btn.innerHTML=icon+'<span></span>';
     btn.style.cssText='display:inline-flex;align-items:center;justify-content:center;gap:7px;vertical-align:middle;width:auto;max-width:100%;margin:6px 6px 6px 0;padding:12px 14px;border:0;border-radius:8px;background:#ff812e;color:#111;font:bold 16px Arial;cursor:pointer';
     paintButton(btn);
-    btn.onclick=()=>openCart(id);
+    btn.onclick=()=>openCart(id,btn.getRootNode()===root?mode:'product');
     return btn;
   }
   basket.onclick=()=>openCart();
@@ -162,6 +165,7 @@
     if (modal.open && data) render();
   }
   function toggle(id) {
+    window.gtEquipment?.(saved.includes(id)?'remove_from_wishlist':'add_to_wishlist',[[id,1]],modal.open?mode:'product');
     saved = saved.includes(id) ? saved.filter(x=>x!==id) : [...saved,id];
     try {localStorage.setItem(key, JSON.stringify(saved))} catch {temporary=true}
     sync();
