@@ -1,0 +1,38 @@
+.hunter-story{--orange:#ff812e;margin:clamp(38px,4vw,90px) auto 0;color:#fff;font:clamp(16px,1.15vw,23px)/1.48 Arial,sans-serif}
+.hunter-story .origin{padding:4%;background:linear-gradient(90deg,#08090b 33%,transparent 75%),url(hawkeye-banner.webp) right center/auto 100% no-repeat #08090b;border-radius:12px}
+.hunter-story .origin small{font-size:.78em;letter-spacing:.14em;font-weight:bold;text-transform:uppercase;color:var(--orange)}
+.hunter-story .origin small:before{content:'';display:inline-block;width:32px;height:2px;background:currentColor;vertical-align:middle;margin-right:12px}
+.hunter-story h2,.hunter-story h3{color:white;letter-spacing:-.045em;line-height:1.06;text-align:left;margin:0}
+.hunter-story h2{scroll-margin-top:160px;font-size:clamp(38px,4.2vw,92px);margin:.3em 0}
+.hunter-story h2 span{display:block;color:var(--orange)}
+.hunter-story p{color:#d4d7db;margin:0;font:inherit}
+.hunter-story .origin p{max-width:45%;font-size:1.1em}
+.hunter-story ol,.hunter-story .tech{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw}
+.hunter-story ol{list-style:none;padding:0;border-top:1px solid #777;margin:3em 0}
+.hunter-story li:before{content:'';display:block;background:var(--orange);width:12px;height:12px;border-radius:50%;margin:-6px 0 16px}
+.hunter-story time{display:block;font-size:2em;font-weight:bold;letter-spacing:-.04em}
+.hunter-story h3{font-size:clamp(28px,3vw,64px);margin-bottom:.65em}
+.hunter-story .tech{grid-template-columns:repeat(3,1fr)}
+.hunter-story .tech a{background:#24272b;border:1px solid #414448;border-radius:12px;overflow:hidden;text-decoration:none;color:white}
+.hunter-story .tech img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover}
+.hunter-story .tech b{display:block;font-size:1.4em;letter-spacing:-.035em;margin:5% 5% 2%}
+.hunter-story .tech b span{float:right;color:var(--orange)}
+.hunter-story .tech p{margin:0 5% 6%}
+.hunter-story .tech a:is(:hover,:focus-visible){border-color:var(--orange);color:var(--orange)}
+@media(max-width:930px){
+ .hunter-story .origin{background-size:cover,75% auto;background-position:center,right top}
+ .hunter-story .origin p{max-width:58%}
+ .hunter-story ol{grid-template-columns:1fr 1fr;border:none;gap:28px}
+ .hunter-story li{border-top:1px solid #777}
+ .hunter-story .tech b{font-size:1.16em}
+}
+@media(max-width:720px){
+ .hunter-story .origin{padding:43vw 5% 7%;background:linear-gradient(transparent 25vw,#08090b 43vw),url(hawkeye-banner.webp) right top/auto 45vw no-repeat #08090b}
+ .hunter-story .origin p{max-width:none;font-size:1em}
+ .hunter-story .origin small{font-size:10px;letter-spacing:.08em}
+ .hunter-story h2{font-size:7.35vw}
+ .hunter-story ol{display:block;margin:2em 6px;border-left:1px solid #777}
+ .hunter-story li{border:none;position:relative;padding:0 0 16px 22px}
+ .hunter-story li:before{position:absolute;top:1.5em;left:-6px}
+ .hunter-story .tech{grid-template-columns:1fr;gap:18px}
+}
