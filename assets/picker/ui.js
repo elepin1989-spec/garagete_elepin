@@ -76,6 +76,71 @@
     @media(max-width:355px){.bar{gap:6px}.logo{font-size:18px}.lang{padding:6px}}
   `;
   nav.append(css);
+  const cartKey='gt-cart-v1';
+  const cartTitle=t('Корзина','Coș');
+  const icon='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 3h3l3 13h12l2-10H6 M10 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0 M20 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg>';
+  const basket=document.createElement('button');
+  basket.className='basket';
+  basket.innerHTML=icon+'<span></span>';
+  basket.setAttribute('aria-haspopup','dialog');
+  nav.querySelector('.lang').before(basket);
+  css.textContent+=`
+    .basket{color:#ff812e;display:flex;align-items:center;justify-content:center;gap:3px;min-width:44px;min-height:44px;font-size:14px}
+    .basket:after{display:none}
+    @media(max-width:520px){.bar.bar{gap:3px;padding:0 2%}.bar .logo{font-size:19px}}
+    @media(max-width:370px){.bar.bar{gap:0}.bar .logo{font-size:17px}.bar .call,.bar .saved,.bar .basket,.bar .toggle{min-width:38px}.bar .logo{letter-spacing:-1px;font-size:16px}}
+  `;
+  let cart=new Map(),volatile=false,drawer;
+  function readCart(){
+    if(volatile)return;
+    try{
+      const values=JSON.parse(localStorage.getItem(cartKey)||'{}');
+      cart=new Map(Object.entries(values).filter(([id,n])=>Number.isInteger(n)&&n>0&&n<=999));
+    }catch{cart.clear()}
+  }
+  function paintButton(btn){
+    const n=cart.get(btn.dataset.cartId);
+    btn.querySelector('span').textContent=n?t('В корзине · ','În coș · ')+n:t('В корзину','Adaugă în coș');
+  }
+  function refreshCart(){
+    const total=[...cart.values()].reduce((a,b)=>a+b,0);
+    basket.querySelector('span').textContent=total;
+    basket.ariaLabel=cartTitle+' '+total;
+    for(const area of [document,root])area.querySelectorAll('[data-cart-id]').forEach(paintButton);
+    drawer?.render(cart,volatile);
+  }
+  function setQty(id,n){
+    if(n)cart.set(id,n);else cart.delete(id);
+    try{localStorage.setItem(cartKey,JSON.stringify(Object.fromEntries(cart)))}catch{volatile=true}
+    refreshCart();
+  }
+  async function openCart(id){
+    if(id&&!cart.has(id))setQty(id,1);
+    try{
+      if(!drawer){
+        const {createDrawer}=await import('/assets/picker/cart.js');
+        if(!drawer)drawer=createDrawer(t,base,setQty);
+      }
+      drawer.open();
+      refreshCart();
+    }catch{alert(t('Не удалось открыть корзину. Обновите страницу.','Reîncărcați pagina pentru a deschide coșul.'))}
+  }
+  function cartButton(id){
+    const btn=document.createElement('button');
+    btn.type='button';
+    btn.dataset.cartId=id;
+    btn.innerHTML=icon+'<span></span>';
+    btn.style.cssText='display:inline-flex;align-items:center;justify-content:center;gap:7px;vertical-align:middle;width:auto;max-width:100%;margin:6px 6px 6px 0;padding:12px 14px;border:0;border-radius:8px;background:#ff812e;color:#111;font:bold 16px Arial;cursor:pointer';
+    paintButton(btn);
+    btn.onclick=()=>openCart(id);
+    return btn;
+  }
+  basket.onclick=()=>openCart();
+  function reloadCart(){readCart();refreshCart()}
+  addEventListener('storage',e=>{if(!e.key||e.key===cartKey)reloadCart()});
+  addEventListener('pageshow',reloadCart);
+  reloadCart();
+
   let data, saved = [], mode, temporary = false;
   function load() {
     try {
@@ -176,7 +241,7 @@
       const info=document.createElement('div'), link=document.createElement('a'), detail=document.createElement('small');
       info.className='info';link.href=base+id;link.textContent=r.name+' →';
       detail.textContent=[r.kind||r.task,...Object.values(r.specs).slice(0,2)].join(' · ');
-      info.append(link,detail);
+      info.append(link,detail,cartButton(id));
       if(Object.keys(data).some(k=>k!==id&&data[k].task===r.task))info.append(compareButton(id));
       const btn=document.createElement('button');
       mark(btn,saved.includes(id),true);
@@ -258,6 +323,7 @@
       button.onclick=()=>open('pick');
     }
     after.after(button);
+    if(id)button.before(cartButton(id));
     if(id && !/hunter\/(ultimate-adas|hunternet)/.test(id)){
       const compare=compareButton(id);
       compare.style.marginInlineStart='6px';

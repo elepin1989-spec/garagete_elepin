@@ -1,5 +1,6 @@
-const quantities=new Map();
-export function showQuote(items,t,base){
+const favoriteQty=new Map();
+export function showQuote(items,t,base,basket){
+  const quantities=basket?new Map(basket.entries):favoriteQty;
   const host=document.createElement('div');
   const root=host.attachShadow({mode:'open'});
   const get=s=>root.querySelector(s);
@@ -37,7 +38,7 @@ export function showQuote(items,t,base){
     output{min-width:24px;text-align:center}
     @media(max-width:780px){dialog{padding:14px}main{grid-template-columns:100%;gap:16px}article{flex-wrap:wrap;gap:8px}img{width:62px;height:60px}form{padding:14px}.qty{margin-left:auto}article div:first-of-type{min-width:130px}}
   </style><dialog aria-labelledby="heading">
-  <header>GARAGETECH / ${t('ИЗБРАННОЕ','FAVORITE')}<button aria-label="${t('Закрыть','Închide')}">×</button></header>
+  <header>GARAGETECH / ${basket?t('КОРЗИНА','COȘ'):t('ИЗБРАННОЕ','FAVORITE')}<button aria-label="${t('Закрыть','Închide')}">×</button></header>
   <h2 id="heading">${title}</h2><p>${t('Проверьте количество и укажите, как с вами связаться.','Verificați cantitățile și completați datele de contact.')}</p>
   <main><section><b>${t('Оборудование','Echipamente')} · ${items.length}</b><div id="rows"></div>
   <button id="pdf">↓ &nbsp; ${t('Скачать подборку в PDF','Descarcă selecția în PDF')}</button><p role="status"></p></section>
@@ -61,6 +62,7 @@ export function showQuote(items,t,base){
     function update(delta){
       const n=count(item.id)+delta;
       quantities.set(item.id,n);
+      if(delta&&basket)basket.setQty(item.id,n);
       row.querySelector('output').value=n;
       minus.disabled=n<=1;plus.disabled=n>=999;
     }
