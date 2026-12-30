@@ -334,6 +334,9 @@
   if(row)addButton(row);
   if(/^(ceegos|maha|hunter|trommelberg|mzb|yokistar)\/[^/]+\.html$/.test(path))addButton(document.querySelector('h1'),path);
   if(path==='welding.html')document.querySelectorAll('article[id] h2').forEach(h=>addButton(h,path+'#'+h.closest('article').id));
+  if(buttons.size)import('/assets/picker/support.js')
+    .then(({addSupport})=>addSupport(path,t))
+    .catch(error=>console.warn('Service information unavailable',error));
   function refresh(){if(!temporary)load();sync()}
   addEventListener('storage',e=>{if(e.key===key||!e.key)refresh()});
   addEventListener('pageshow',refresh);
