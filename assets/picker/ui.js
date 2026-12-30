@@ -350,7 +350,8 @@
       button.style.background='#ff812e';button.style.color='#111';
       button.onclick=()=>open('pick');
     }
-    after.after(button);
+    if(id)after.after(button);
+    else after.append(button);
     if(id)button.before(cartButton(id));
     if(id && !/hunter\/(ultimate-adas|hunternet)/.test(id)){
       const compare=compareButton(id);

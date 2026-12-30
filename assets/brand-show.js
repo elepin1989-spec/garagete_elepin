@@ -1,6 +1,7 @@
 (() => {
   const root = document.querySelector('.gt-show');
   const slides = [...root.querySelectorAll('article')];
+  const counter = root.querySelector('.counter');
   let timer, warmup;
   const play = root.querySelector('#play');
   const ro = document.documentElement.lang.startsWith('ro');
@@ -10,6 +11,11 @@
 
   function show(index) {
     current = (index + slides.length) % slides.length;
+    if (counter) {
+      counter.firstElementChild.textContent = String(current + 1).padStart(2, '0');
+      counter.lastElementChild.textContent = String(slides.length).padStart(2, '0');
+      counter.style.setProperty('--progress', (current + 1) / slides.length);
+    }
     slides.forEach((slide, i) => {
       const active = current === i;
       if (active) slide.classList.add('ready');
