@@ -102,7 +102,28 @@
     const n=cart.get(btn.dataset.cartId);
     btn.querySelector('span').textContent=n?t('В корзине · ','În coș · ')+n:t('В корзину','Adaugă în coș');
   }
+  const kits=[...document.querySelectorAll('#kits [data-kit]')].map(card=>{
+    const ids=Array.from(card.querySelectorAll('li a'),link=>link.pathname.slice(base.length));
+    const button=card.querySelector('button');
+    const label=button.textContent;
+    button.hidden=false;
+    button.onclick=()=>{
+      readCart();
+      const added=ids.filter(id=>!cart.has(id));
+      for(const id of added)cart.set(id,1);
+      if(added.length){
+        persistCart();
+        window.gtEquipment?.('add_to_cart',added.map(id=>[id,1]),'kit_'+card.dataset.kit);
+      }
+      refreshCart();
+      openCart(null,'kit_'+card.dataset.kit);
+    };
+    return {button,label,ids};
+  });
   function refreshCart(){
+    for(const {button,label,ids} of kits){
+      button.textContent=ids.every(id=>cart.has(id))?t('Открыть корзину','Deschide coșul')+' →':label;
+    }
     const total=[...cart.values()].reduce((a,b)=>a+b,0);
     basket.querySelector('span').textContent=total;
     basket.ariaLabel=cartTitle+' '+total;
@@ -113,8 +134,11 @@
     const delta=n-(cart.get(id)||0);
     if(delta)window.gtEquipment?.(delta>0?'add_to_cart':'remove_from_cart',[[id,Math.abs(delta)]],placement);
     if(n)cart.set(id,n);else cart.delete(id);
-    try{localStorage.setItem(cartKey,JSON.stringify(Object.fromEntries(cart)))}catch{volatile=true}
+    persistCart();
     refreshCart();
+  }
+  function persistCart(){
+    try{localStorage.setItem(cartKey,JSON.stringify(Object.fromEntries(cart)))}catch{volatile=true}
   }
   async function openCart(id,source="header"){
     if(id&&!cart.has(id))setQty(id,1,source);
